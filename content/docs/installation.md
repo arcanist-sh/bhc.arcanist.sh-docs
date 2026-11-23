@@ -1,6 +1,6 @@
 +++
 title = "Installation"
-description = "Install bhc, the Basel Haskell Compiler, with the install script, from a release archive, or through hx."
+description = "Install bhc, the Basel Haskell Compiler, with the install script, from a release archive, through hx, or in GitHub Actions."
 weight = 1
 +++
 
@@ -53,6 +53,37 @@ backend = "bhc"
 ```
 
 See [Using bhc with hx](@/docs/quickstart.md#build-a-project-with-hx) for the bhc settings hx understands.
+
+## Use in CI
+
+In GitHub Actions, [`arcanist-sh/setup-bhc`](https://github.com/arcanist-sh/setup-bhc) installs a bhc release with its runtime libraries, checks the archive against `SHA256SUMS.txt`, and puts `bhc` on `PATH`. It runs on `ubuntu-latest` and `macos-latest`. A minimal workflow, `.github/workflows/ci.yml`:
+
+```yaml
+name: CI
+
+on: [push, pull_request]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arcanist-sh/setup-bhc@v1
+      - run: bhc Main.hs -o app && ./app
+```
+
+It installs the latest release; pin one with `version`, for example `with: { version: "0.2.32" }`.
+
+For a project with Hackage dependencies, add [`arcanist-sh/setup-hx`](https://github.com/arcanist-sh/setup-hx) and build through hx:
+
+```yaml
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arcanist-sh/setup-hx@v1
+      - uses: arcanist-sh/setup-bhc@v1
+      - run: hx lock
+      - run: hx build --backend bhc --native
+```
 
 ## Check the installation
 
