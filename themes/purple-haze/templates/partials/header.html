@@ -1,5 +1,4 @@
 {# Header / Navigation - arcanist.sh style #}
-{% import "macros/brandmark.html" as brandmark %}
 {% set mode = config.extra.mode | default(value="site") %}
 
 {% if mode == "site" or mode == "blog" %}
@@ -9,17 +8,17 @@
         <div class="flex">
             <div>
                 <a class="brand" href="{{ config.base_url | safe }}" aria-label="{{ config.title }} Home">
-                    {{ brandmark::logo() }}
+                    {{ <brandmark.logo /> }}
                 </a>
             </div>
             <nav class="flex nav-links" role="navigation" aria-label="Main navigation">
                 {% if config.extra.nav %}
                     {% for link in config.extra.nav %}
-                    <a href="{% if link.external %}{{ link.url | safe }}{% else %}{{ get_url(path=link.url | trim_start_matches(pat='/')) | safe }}{% endif %}">{{ link.name }}</a>
+                    <a href="{% if link.external %}{{ link.url | safe }}{% else %}{{ get_url(path=link.url | trim_start(pat='/')) | safe }}{% endif %}">{{ link.name }}</a>
                     {% endfor %}
                 {% elif config.extra.nav_links %}
                     {% for link in config.extra.nav_links %}
-                    <a href="{% if link.external %}{{ link.url | safe }}{% else %}{{ get_url(path=link.url | trim_start_matches(pat='/')) | safe }}{% endif %}">{{ link.name }}</a>
+                    <a href="{% if link.external %}{{ link.url | safe }}{% else %}{{ get_url(path=link.url | trim_start(pat='/')) | safe }}{% endif %}">{{ link.name }}</a>
                     {% endfor %}
                 {% endif %}
                 {% if config.build_search_index %}
@@ -80,11 +79,11 @@
     <nav class="mobile-menu-content" role="navigation" aria-label="Mobile navigation">
         {% if config.extra.nav %}
             {% for link in config.extra.nav %}
-            <a href="{% if link.external %}{{ link.url | safe }}{% else %}{{ get_url(path=link.url | trim_start_matches(pat='/')) | safe }}{% endif %}">{{ link.name }}</a>
+            <a href="{% if link.external %}{{ link.url | safe }}{% else %}{{ get_url(path=link.url | trim_start(pat='/')) | safe }}{% endif %}">{{ link.name }}</a>
             {% endfor %}
         {% elif config.extra.nav_links %}
             {% for link in config.extra.nav_links %}
-            <a href="{% if link.external %}{{ link.url | safe }}{% else %}{{ get_url(path=link.url | trim_start_matches(pat='/')) | safe }}{% endif %}">{{ link.name }}</a>
+            <a href="{% if link.external %}{{ link.url | safe }}{% else %}{{ get_url(path=link.url | trim_start(pat='/')) | safe }}{% endif %}">{{ link.name }}</a>
             {% endfor %}
         {% endif %}
         {% if config.build_search_index %}
@@ -196,7 +195,7 @@
         <a href="{{ config.base_url | safe }}" class="header__logo{% if config.extra.lockup | default(value="") in ["hx", "bhc"] %} header__logo--product{% endif %}" aria-label="{{ config.title }} - Go to homepage">
             {#- Product docs: the product lockup in its accent with an outlined "docs" key, the sibling of the arcanist.sh docs hub lockup. -#}
             {% set lockup = config.extra.lockup | default(value="") %}
-            {% if lockup == "hx" %}<span class="docs-lockup">{% include "partials/hx-lockup.html" %}<span class="docs-key">docs</span></span>{% elif lockup == "bhc" %}<span class="docs-lockup">{% include "partials/bhc-lockup.html" %}<span class="docs-key">docs</span></span>{% else %}{{ brandmark::logo() }}{% endif %}
+            {% if lockup == "hx" %}<span class="docs-lockup">{% include "partials/hx-lockup.html" %}<span class="docs-key">docs</span></span>{% elif lockup == "bhc" %}<span class="docs-lockup">{% include "partials/bhc-lockup.html" %}<span class="docs-key">docs</span></span>{% else %}{{ <brandmark.logo /> }}{% endif %}
         </a>
     </div>
 
@@ -204,7 +203,7 @@
     <nav class="header__nav" role="navigation" aria-label="Main navigation">
         {% if config.extra.nav %}
             {% for link in config.extra.nav %}
-            <a href="{% if link.external %}{{ link.url | safe }}{% else %}{{ get_url(path=link.url | trim_start_matches(pat='/')) | safe }}{% endif %}" class="header__link {% if current_path is defined and current_path == link.url %}active{% endif %}">
+            <a href="{% if link.external %}{{ link.url | safe }}{% else %}{{ get_url(path=link.url | trim_start(pat='/')) | safe }}{% endif %}" class="header__link {% if current_path is defined and current_path == link.url %}active{% endif %}">
                 {{ link.name }}
             </a>
             {% endfor %}
@@ -218,12 +217,12 @@
                 </button>
                 <div class="header__dropdown-menu" role="menu">
                     {% for child in link.children %}
-                    <a role="menuitem" class="header__dropdown-item" href="{% if child.external %}{{ child.url | safe }}{% else %}{{ get_url(path=child.url | trim_start_matches(pat='/')) | safe }}{% endif %}"{% if child.new_tab %} target="_blank" rel="noopener"{% endif %}>{{ child.name }}</a>
+                    <a role="menuitem" class="header__dropdown-item" href="{% if child.external %}{{ child.url | safe }}{% else %}{{ get_url(path=child.url | trim_start(pat='/')) | safe }}{% endif %}"{% if child.new_tab %} target="_blank" rel="noopener"{% endif %}>{{ child.name }}</a>
                     {% endfor %}
                 </div>
             </div>
             {% else %}
-            <a href="{% if link.external %}{{ link.url | safe }}{% else %}{{ get_url(path=link.url | trim_start_matches(pat='/')) | safe }}{% endif %}" class="header__link {% if current_path is defined and current_path == link.url %}active{% endif %}">
+            <a href="{% if link.external %}{{ link.url | safe }}{% else %}{{ get_url(path=link.url | trim_start(pat='/')) | safe }}{% endif %}" class="header__link {% if current_path is defined and current_path == link.url %}active{% endif %}">
                 {{ link.name }}
             </a>
             {% endif %}
@@ -257,7 +256,7 @@
 
             {# Edit on GitHub link #}
             {% if config.extra.edit_url and page %}
-            <a href="{{ config.extra.edit_url }}/{{ page.relative_path }}" class="btn btn--icon btn--ghost" aria-label="Edit this page on GitHub (opens in new tab)" target="_blank" rel="noopener noreferrer" title="Edit this page">
+            <a href="{{ config.extra.edit_url }}/{{ page?.relative_path }}" class="btn btn--icon btn--ghost" aria-label="Edit this page on GitHub (opens in new tab)" target="_blank" rel="noopener noreferrer" title="Edit this page">
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/>
                     <path d="m15 5 4 4"/>
@@ -291,17 +290,17 @@
         <div class="header__mobile-nav-inner">
             {% if config.extra.nav %}
                 {% for link in config.extra.nav %}
-                <a href="{% if link.external %}{{ link.url | safe }}{% else %}{{ get_url(path=link.url | trim_start_matches(pat='/')) | safe }}{% endif %}" class="header__mobile-link">{{ link.name }}</a>
+                <a href="{% if link.external %}{{ link.url | safe }}{% else %}{{ get_url(path=link.url | trim_start(pat='/')) | safe }}{% endif %}" class="header__mobile-link">{{ link.name }}</a>
                 {% endfor %}
             {% elif config.extra.nav_links %}
                 {% for link in config.extra.nav_links %}
                 {% if link.children %}
                 <span class="header__mobile-group">{{ link.name }}</span>
                 {% for child in link.children %}
-                <a href="{% if child.external %}{{ child.url | safe }}{% else %}{{ get_url(path=child.url | trim_start_matches(pat='/')) | safe }}{% endif %}" class="header__mobile-link header__mobile-link--child"{% if child.new_tab %} target="_blank" rel="noopener"{% endif %}>{{ child.name }}</a>
+                <a href="{% if child.external %}{{ child.url | safe }}{% else %}{{ get_url(path=child.url | trim_start(pat='/')) | safe }}{% endif %}" class="header__mobile-link header__mobile-link--child"{% if child.new_tab %} target="_blank" rel="noopener"{% endif %}>{{ child.name }}</a>
                 {% endfor %}
                 {% else %}
-                <a href="{% if link.external %}{{ link.url | safe }}{% else %}{{ get_url(path=link.url | trim_start_matches(pat='/')) | safe }}{% endif %}" class="header__mobile-link">{{ link.name }}</a>
+                <a href="{% if link.external %}{{ link.url | safe }}{% else %}{{ get_url(path=link.url | trim_start(pat='/')) | safe }}{% endif %}" class="header__mobile-link">{{ link.name }}</a>
                 {% endif %}
                 {% endfor %}
             {% endif %}

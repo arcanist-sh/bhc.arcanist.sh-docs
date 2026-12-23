@@ -19,7 +19,7 @@
                 {% if config.extra.nav %}
                     {% for link in config.extra.nav %}
                     <li class="nav-overlay__item">
-                        <a href="{% if link.external %}{{ link.url | safe }}{% else %}{{ get_url(path=link.url | trim_start_matches(pat='/')) | safe }}{% endif %}" class="nav-overlay__link {% if current_path is defined and current_path == link.url %}nav-overlay__link--active{% endif %}">
+                        <a href="{% if link.external %}{{ link.url | safe }}{% else %}{{ get_url(path=link.url | trim_start(pat='/')) | safe }}{% endif %}" class="nav-overlay__link {% if current_path is defined and current_path == link.url %}nav-overlay__link--active{% endif %}">
                             {{ link.name }}
                         </a>
                     </li>
@@ -27,7 +27,7 @@
                 {% elif config.extra.nav_links %}
                     {% for link in config.extra.nav_links %}
                     <li class="nav-overlay__item">
-                        <a href="{% if link.external %}{{ link.url | safe }}{% else %}{{ get_url(path=link.url | trim_start_matches(pat='/')) | safe }}{% endif %}" class="nav-overlay__link {% if current_path is defined and current_path == link.url %}nav-overlay__link--active{% endif %}">
+                        <a href="{% if link.external %}{{ link.url | safe }}{% else %}{{ get_url(path=link.url | trim_start(pat='/')) | safe }}{% endif %}" class="nav-overlay__link {% if current_path is defined and current_path == link.url %}nav-overlay__link--active{% endif %}">
                             {{ link.name }}
                         </a>
                     </li>

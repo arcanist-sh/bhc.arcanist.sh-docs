@@ -1,0 +1,87 @@
+{
+  "name": "arcanist",
+  "type": "dark",
+  "colors": {
+    "editor.foreground": "#000000",
+    "editor.background": "#ffffff"
+  },
+  "tokenColors": [
+    {
+      "name": "comment",
+      "scope": [
+        "comment"
+      ],
+      "settings": {
+        "foreground": "#000001"
+      }
+    },
+    {
+      "name": "string",
+      "scope": [
+        "string"
+      ],
+      "settings": {
+        "foreground": "#000002"
+      }
+    },
+    {
+      "name": "keyword",
+      "scope": [
+        "keyword",
+        "storage"
+      ],
+      "settings": {
+        "foreground": "#000003"
+      }
+    },
+    {
+      "name": "command",
+      "scope": [
+        "entity.name.function"
+      ],
+      "settings": {
+        "foreground": "#000004"
+      }
+    },
+    {
+      "name": "type",
+      "scope": [
+        "entity.name.type",
+        "support",
+        "constant"
+      ],
+      "settings": {
+        "foreground": "#000005"
+      }
+    },
+    {
+      "name": "punctuation",
+      "scope": [
+        "punctuation"
+      ],
+      "settings": {
+        "foreground": "#000006"
+      }
+    },
+    {
+      "name": "string details",
+      "scope": [
+        "constant.other.option",
+        "markup.inline.raw.string"
+      ],
+      "settings": {
+        "foreground": "#000002"
+      }
+    },
+    {
+      "name": "plain",
+      "scope": [
+        "constant.other.haskell",
+        "entity.name.tag.haskell"
+      ],
+      "settings": {
+        "foreground": "#000000"
+      }
+    }
+  ]
+}

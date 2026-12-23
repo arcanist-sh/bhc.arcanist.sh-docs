@@ -2,15 +2,16 @@
 
 {% block title %}{{ section.title }}{% endblock %}
 
-{% set mode = config.extra.mode | default(value="site") %}
 
 {% block sidebar %}
+{% set mode = config.extra.mode | default(value="site") %}
 {% if mode == "docs" %}
 {% include "partials/sidebar.html" %}
 {% endif %}
 {% endblock %}
 
 {% block content %}
+{% set mode = config.extra.mode | default(value="site") %}
 {% if mode == "site" or mode == "blog" %}
 {# arcanist.sh style articles listing #}
 <header>

@@ -5,18 +5,18 @@
     <div class="site-footer__grid">
         <div class="site-footer__brand">
             <a class="site-footer__logo" href="https://arcanist.sh/" aria-label="arcanist.sh home">{% include "partials/arcanist-wordmark.html" %}</a>
-            {% if config.extra.footer.about %}<div class="site-footer__about">{{ config.extra.footer.about | markdown | safe }}</div>{% endif %}
+            {% if config.extra.footer?.about %}<div class="site-footer__about">{{ config.extra.footer?.about | markdown | safe }}</div>{% endif %}
             <p class="site-footer__here"><span class="site-footer__here-label">You are here</span>
                 <a href="https://arcanist.sh/">Home</a><span aria-hidden="true">/</span><a href="https://docs.arcanist.sh/">Docs</a>
-                {%- if config.extra.footer.here %}<span aria-hidden="true">/</span><a href="{{ config.base_url | safe }}/">{{ config.extra.footer.here }}</a>{% endif %}
-                {%- if page is defined %}<span aria-hidden="true">/</span><span aria-current="page">{{ page.title }}</span>
-                {%- elif section is defined and section.path != "/" %}<span aria-hidden="true">/</span><span aria-current="page">{{ section.title }}</span>{% endif %}
+                {%- if config.extra.footer?.here %}<span aria-hidden="true">/</span><a href="{{ config.base_url | safe }}/">{{ config.extra.footer?.here }}</a>{% endif %}
+                {%- if page is defined %}<span aria-hidden="true">/</span><span aria-current="page">{{ page?.title }}</span>
+                {%- elif section is defined and section?.path != "/" %}<span aria-hidden="true">/</span><span aria-current="page">{{ section?.title }}</span>{% endif %}
             </p>
         </div>
 
-        {% if config.extra.footer.links %}
+        {% if config.extra.footer?.links %}
         <div class="site-footer__groups">
-            {% for group in config.extra.footer.links %}
+            {% for group in config.extra.footer?.links %}
             <nav class="site-footer__group" aria-label="{{ group.title }}">
                 <span class="site-footer__group-title">{{ group.title }}</span>
                 {% for link in group.links %}
@@ -38,7 +38,7 @@
 
     <div class="site-footer__meta">
         <span>&copy; {{ now() | date(format="%Y") }} arcanist.sh</span>
-        {% if config.extra.footer.note %}<span>{{ config.extra.footer.note | safe }}</span>{% endif %}
+        {% if config.extra.footer?.note %}<span>{{ config.extra.footer?.note | safe }}</span>{% endif %}
         <div class="scheme site-footer__meta-end" role="group" aria-label="Colour scheme" hidden>
             <button type="button" data-scheme="auto" aria-pressed="true">System</button>
             <button type="button" data-scheme="light" aria-pressed="false">Light</button>

@@ -38,7 +38,7 @@
                 <div class="toc__section-title">Getting Started</div>
                 <ul class="toc__list">
                     {% for pg in docs_section.pages %}
-                    {% if pg.extra.hide_from_toc is not defined or not pg.extra.hide_from_toc %}
+                    {% if pg.extra?.hide_from_toc is not defined or not pg.extra?.hide_from_toc %}
                     <li class="toc__item">
                         <a href="{{ pg.permalink | safe }}" class="toc__link {% if current_path is defined and current_path == pg.path %}active{% endif %}">
                             {{ pg.title }}
@@ -68,7 +68,7 @@
                     {% for nested_path in subsection.subsections %}
                     {% set nested = get_section(path=nested_path) %}
                     <li class="toc__item">
-                        <a href="{{ nested.permalink | safe }}" class="toc__link {% if current_path is defined and current_path is starting_with(nested.path) %}active{% endif %}">
+                        <a href="{{ nested.permalink | safe }}" class="toc__link {% if current_path is defined and current_path is starting_with(pat=nested.path) %}active{% endif %}">
                             {{ nested.title }}
                         </a>
                     </li>
@@ -80,11 +80,11 @@
             {% endif %}
 
             {# On this page - headings from current page #}
-            {% if page and page.toc %}
+            {% if page and page?.toc %}
             <div class="toc__section toc__section--on-page">
                 <div class="toc__section-title">On this page</div>
                 <ul class="toc__list">
-                    {% for item in page.toc %}
+                    {% for item in page?.toc %}
                     <li class="toc__item">
                         <a href="#{{ item.id }}" class="toc__link">
                             {{ item.title }}
@@ -116,9 +116,9 @@
             <div class="sidebar__action">
                 <span class="sidebar__action-label">Version</span>
                 <div class="sidebar__version">
-                    <span class="sidebar__version-current">v{{ config.extra.versions.current }}</span>
-                    {% for v in config.extra.versions.list %}
-                    {% if v.version != config.extra.versions.current %}
+                    <span class="sidebar__version-current">v{{ config.extra.versions?.current }}</span>
+                    {% for v in config.extra.versions?.list %}
+                    {% if v.version != config.extra.versions?.current %}
                     <a href="{{ v.url | safe }}" class="sidebar__version-link">v{{ v.version }}</a>
                     {% endif %}
                     {% endfor %}

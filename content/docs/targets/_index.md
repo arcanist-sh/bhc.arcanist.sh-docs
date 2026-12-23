@@ -1,6 +1,7 @@
 +++
 title = "Compilation Targets"
 description = "bhc compilation targets for different platforms"
+weight = 1
 sort_by = "weight"
 +++
 
