@@ -1,0 +1,1630 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GHC.IO.Buffer - BHC Documentation</title>
+    <link rel="stylesheet" href="&#x2F;bhc&#x2F;api/css/style.css">
+    <script defer src="&#x2F;bhc&#x2F;api/js/main.js"></script>
+</head>
+<body>
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <a href="&#x2F;bhc&#x2F;api/" class="logo">BHC</a>
+            <div class="header-controls">
+                
+                <div class="version-select">
+                    <select id="version-select" aria-label="Select version">
+                        <option value="main" selected>main</option>
+                        
+                    </select>
+                </div>
+                
+                <button class="theme-toggle" aria-label="Toggle dark mode">
+                    <span class="icon-sun">☀</span>
+                    <span class="icon-moon">☾</span>
+                </button>
+            </div>
+        </div>
+        <div class="search-box">
+            <input type="text" id="search" placeholder="Search (/)..." aria-label="Search">
+        </div>
+        
+<nav class="nav-tree">
+    <h3>Modules</h3>
+    <ul>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Accum.html">Control.Monad.Trans.Accum</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Except.html">Control.Monad.Trans.Except</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-State.html">Control.Monad.Trans.State</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Cont.html">Control.Monad.Trans.Cont</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Class.html">Control.Monad.Trans.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer.html">Control.Monad.Trans.Writer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS-CPS.html">Control.Monad.Trans.RWS.CPS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS-Lazy.html">Control.Monad.Trans.RWS.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS-Strict.html">Control.Monad.Trans.RWS.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Select.html">Control.Monad.Trans.Select</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Reader.html">Control.Monad.Trans.Reader</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Maybe.html">Control.Monad.Trans.Maybe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-State-Lazy.html">Control.Monad.Trans.State.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-State-Strict.html">Control.Monad.Trans.State.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS.html">Control.Monad.Trans.RWS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Identity.html">Control.Monad.Trans.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer-CPS.html">Control.Monad.Trans.Writer.CPS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer-Lazy.html">Control.Monad.Trans.Writer.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer-Strict.html">Control.Monad.Trans.Writer.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Reader-Class.html">Control.Monad.Reader.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans.html">Control.Monad.Trans</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Except.html">Control.Monad.Except</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-State.html">Control.Monad.State</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Cont.html">Control.Monad.Cont</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Writer.html">Control.Monad.Writer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-RWS-Strict.html">Control.Monad.RWS.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Reader.html">Control.Monad.Reader</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-State-Class.html">Control.Monad.State.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-State-Strict.html">Control.Monad.State.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-RWS.html">Control.Monad.RWS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Identity.html">Control.Monad.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Writer-Class.html">Control.Monad.Writer.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Writer-Strict.html">Control.Monad.Writer.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Error-Class.html">Control.Monad.Error.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-IO-Class.html">Control.Monad.IO.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Constant.html">Data.Functor.Constant</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Identity.html">Data.Functor.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Trans.html">BHC.Control.Monad.Trans</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Except.html">BHC.Control.Monad.Except</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-State.html">BHC.Control.Monad.State</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Cont.html">BHC.Control.Monad.Cont</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Writer.html">BHC.Control.Monad.Writer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Reader.html">BHC.Control.Monad.Reader</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Maybe.html">BHC.Control.Monad.Maybe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-RWS.html">BHC.Control.Monad.RWS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Identity.html">BHC.Control.Monad.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Einsum.html">BHC.Numeric.Einsum</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Tensor-Shaped.html">BHC.Numeric.Tensor.Shaped</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Vector.html">BHC.Numeric.Vector</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-BLAS.html">BHC.Numeric.BLAS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-SIMD.html">BHC.Numeric.SIMD</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Tensor.html">BHC.Numeric.Tensor</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Sparse.html">BHC.Numeric.Sparse</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Grad.html">BHC.Numeric.Grad</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Process.html">BHC.System.Process</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-FilePath.html">BHC.System.FilePath</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Directory.html">BHC.System.Directory</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Exit.html">BHC.System.Exit</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Environment.html">BHC.System.Environment</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-IO.html">BHC.System.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Numeric-Natural.html">Numeric.Natural</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Lift.html">Control.Monad.Lift</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Fix.html">Control.Monad.Fix</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST.html">Control.Monad.ST</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Lazy.html">Control.Monad.ST.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Strict.html">Control.Monad.ST.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Unsafe.html">Control.Monad.ST.Unsafe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Internal.html">Control.Monad.ST.Internal</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Applicative-Wrapped.html">Control.Applicative.Wrapped</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Applicative-ZipList.html">Control.Applicative.ZipList</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Async.html">Control.Exception.Async</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Catches.html">Control.Exception.Catches</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Masking.html">Control.Exception.Masking</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Assert.html">Control.Exception.Assert</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-DeepSeq-Lifted.html">Control.DeepSeq.Lifted</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-Yield.html">Control.Concurrent.Yield</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Text-ParserCombinators-ReadP.html">Text.ParserCombinators.ReadP</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Text-ParserCombinators-ReadPrec.html">Text.ParserCombinators.ReadPrec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Text-Read-Lex.html">Text.Read.Lex</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-C-Types.html">Foreign.C.Types</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-C-ConstPtr.html">Foreign.C.ConstPtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-Marshal-Utils.html">Foreign.Marshal.Utils</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-Marshal-Array.html">Foreign.Marshal.Array</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-ForeignPtr.html">Foreign.ForeignPtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-ForeignPtr-Unsafe.html">Foreign.ForeignPtr.Unsafe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-StablePtr.html">Foreign.StablePtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-PrimState.html">GHC.PrimState</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Types-Spec.html">GHC.Types.Spec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Stack-SrcLoc.html">GHC.Stack.SrcLoc</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Foreign.html">GHC.Foreign</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Fingerprint.html">GHC.Fingerprint</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Show-Prec.html">GHC.Show.Prec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IORef-Atomic.html">GHC.IORef.Atomic</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IsList.html">GHC.IsList</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-PrimOps.html">GHC.PrimOps</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-RuntimeRep.html">GHC.RuntimeRep</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Num-Natural.html">GHC.Num.Natural</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Num-Integer-View.html">GHC.Num.Integer.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Num-BigNat.html">GHC.Num.BigNat</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-ForeignPtr.html">GHC.ForeignPtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Read-Prec.html">GHC.Read.Prec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-ST.html">GHC.ST</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO.html">GHC.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Conc-Fork.html">GHC.Conc.Fork</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Conc-Sync.html">GHC.Conc.Sync</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Fingerprint-Type.html">GHC.Fingerprint.Type</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Generics.html">GHC.Generics</a>
+        </li>
+        
+        <li class="active">
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Buffer.html">GHC.IO.Buffer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-Types.html">GHC.IO.Encoding.Types</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-UTF8.html">GHC.IO.Encoding.UTF8</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-Failure.html">GHC.IO.Encoding.Failure</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-UTF16.html">GHC.IO.Encoding.UTF16</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding.html">GHC.IO.Encoding</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Unmask.html">GHC.IO.Unmask</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/System-Mem-StableName.html">System.Mem.StableName</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/System-IO-Fix.html">System.IO.Fix</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Tuple-Solo.html">Data.Tuple.Solo</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Const.html">Data.Functor.Const</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Product.html">Data.Functor.Product</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Sum.html">Data.Functor.Sum</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Classes.html">Data.Functor.Classes</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Compose.html">Data.Functor.Compose</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Ix.html">Data.Ix</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Semigroup.html">Data.Semigroup</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-STRef.html">Data.STRef</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Word-ByteSwap.html">Data.Word.ByteSwap</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Complex.html">Data.Complex</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Proxy.html">Data.Proxy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Fixed.html">Data.Fixed</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Void.html">Data.Void</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Tree.html">Data.Tree</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Monoid.html">Data.Monoid</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Ord-Down.html">Data.Ord.Down</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Bifoldable.html">Data.Bifoldable</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array.html">Data.Array</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Bits-Sized.html">Data.Bits.Sized</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Semigroup-Idempotent.html">Data.Semigroup.Idempotent</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Semigroup-Internal.html">Data.Semigroup.Internal</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Data-Rep.html">Data.Data.Rep</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Bifunctor.html">Data.Bifunctor</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array-IArray.html">Data.Array.IArray</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array-Byte.html">Data.Array.Byte</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array-Unboxed.html">Data.Array.Unboxed</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Type-Coercion.html">Data.Type.Coercion</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Category.html">BHC.Control.Category</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Arrow.html">BHC.Control.Arrow</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Exception.html">BHC.Control.Exception</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Applicative.html">BHC.Control.Applicative</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad.html">BHC.Control.Monad</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Char.html">BHC.Data.Char</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Ord.html">BHC.Data.Ord</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Either.html">BHC.Data.Either</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Function.html">BHC.Data.Function</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Tuple.html">BHC.Data.Tuple</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Maybe.html">BHC.Data.Maybe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-String.html">BHC.Data.String</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-List.html">BHC.Data.List</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Type-Reflection-Unsafe.html">Type.Reflection.Unsafe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Type-Reflection.html">Type.Reflection</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-JSON.html">BHC.Data.JSON</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Random.html">BHC.Data.Random</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Time.html">BHC.Data.Time</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Internal-View.html">Data.ByteString.Internal.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Short-View.html">Data.ByteString.Short.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Builder-Extra.html">Data.ByteString.Builder.Extra</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Builder-Prim.html">Data.ByteString.Builder.Prim</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Text-Internal-View.html">Data.Text.Internal.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Text-Lazy-Chunks.html">Data.Text.Lazy.Chunks</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Text-Array.html">Data.Text.Array</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text.html">BHC.Data.Text</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString.html">BHC.Data.ByteString</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString-Char8.html">BHC.Data.ByteString.Char8</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString-Lazy.html">BHC.Data.ByteString.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString-Builder.html">BHC.Data.ByteString.Builder</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Lazy-Encoding.html">BHC.Data.Text.Lazy.Encoding</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Lazy-IO.html">BHC.Data.Text.Lazy.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Lazy.html">BHC.Data.Text.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Encoding.html">BHC.Data.Text.Encoding</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-IO.html">BHC.Data.Text.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-STM.html">Control.Monad.STM</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-STM-Internal.html">Control.Monad.STM.Internal</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM.html">Control.Concurrent.STM</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TVar.html">Control.Concurrent.STM.TVar</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TMVar.html">Control.Concurrent.STM.TMVar</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TBQueue.html">Control.Concurrent.STM.TBQueue</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TChan.html">Control.Concurrent.STM.TChan</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TSem.html">Control.Concurrent.STM.TSem</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TQueue.html">Control.Concurrent.STM.TQueue</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Concurrent-Scope.html">BHC.Control.Concurrent.Scope</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Concurrent-STM.html">BHC.Control.Concurrent.STM</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-IntSet-Folds.html">Data.IntSet.Folds</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Set.html">BHC.Data.Set</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Map.html">BHC.Data.Map</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Sequence.html">BHC.Data.Sequence</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-IntSet.html">BHC.Data.IntSet</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-IntMap.html">BHC.Data.IntMap</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-FFI.html">H26.FFI</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Text.html">H26.Text</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Vector.html">H26.Vector</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-BLAS.html">H26.BLAS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Concurrency.html">H26.Concurrency</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Numeric.html">H26.Numeric</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-JSON.html">H26.JSON</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Prelude.html">H26.Prelude</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Tensor.html">H26.Tensor</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Bytes.html">H26.Bytes</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Random.html">H26.Random</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Time.html">H26.Time</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Prelude.html">BHC.Prelude</a>
+        </li>
+        
+    </ul>
+</nav>
+
+    </nav>
+
+    <main class="content">
+        
+<article class="module-page">
+    <!-- Module Header Frame -->
+    <div class="page-header">
+        <div class="page-header__bar">
+            <span class="page-header__label">Module</span>
+            
+            <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs" class="source-link" title="View source">
+                <span class="source-icon">{ }</span>
+                <span class="source-path">stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs</span>
+            </a>
+            
+            
+        </div>
+        <div class="page-header__content">
+            <h1>GHC.IO.Buffer</h1>
+            
+        </div>
+    </div>
+
+    
+    <!-- Types Section Frame -->
+    <div id="types" class="decl-section">
+        <div class="decl-section__header">
+            <span class="decl-section__label">Types</span>
+        </div>
+        <div class="decl-section__content">
+            
+            <div id="t:RawBuffer" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type RawBuffer e = ForeignPtr e</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L63" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:RawBuffer" class="anchor">#</a>
+                </div>
+                
+                
+                <div class="decl-doc">
+                    The storage of a buffer of @e@.
+                </div>
+                
+            </div>
+            
+            <div id="t:CharBufElem" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type CharBufElem = Char</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L66" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CharBufElem" class="anchor">#</a>
+                </div>
+                
+                
+                <div class="decl-doc">
+                    The element of a character buffer.
+                </div>
+                
+            </div>
+            
+            <div id="t:RawCharBuffer" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type RawCharBuffer = RawBuffer CharBufElem</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L69" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:RawCharBuffer" class="anchor">#</a>
+                </div>
+                
+                
+                <div class="decl-doc">
+                    The storage of a character buffer.
+                </div>
+                
+            </div>
+            
+            <div id="t:CharBuffer" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type CharBuffer = Buffer Char</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L72" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CharBuffer" class="anchor">#</a>
+                </div>
+                
+                
+                <div class="decl-doc">
+                    A buffer of characters.
+                </div>
+                
+            </div>
+            
+            <div id="t:BufferState" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">data BufferState</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L75" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:BufferState" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>ReadBuffer</code>
+                        
+                    </div>
+                    
+                    <div class="constructor">
+                        <code>WriteBuffer</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    Whether a buffer is being read from or written to.
+                </div>
+                
+            </div>
+            
+            <div id="t:Buffer" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">data Buffer e</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L84" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:Buffer" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>Buffer { bufRaw :: RawBuffer e, bufState :: BufferState, bufSize :: Int, bufOffset :: Word, bufL :: Int, bufR :: Int }</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    A block of elements with a read end and a write end.
+                </div>
+                
+            </div>
+            
+        </div>
+    </div>
+    
+
+    
+
+    
+    <!-- Functions Section Frame -->
+    <div id="functions" class="decl-section">
+        <div class="decl-section__header">
+            <span class="decl-section__label">Functions</span>
+        </div>
+        <div class="decl-section__content">
+            
+            <div id="v:charSize" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">charSize :: Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L95" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:charSize" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    The bytes one buffered <a href="#Char">Char</a> takes.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:emptyBuffer" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">emptyBuffer :: (RawBuffer e) -&gt; Int -&gt; BufferState -&gt; Buffer e</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L99" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:emptyBuffer" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    An empty buffer over the storage.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:newBuffer" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newBuffer :: Int -&gt; Int -&gt; BufferState -&gt; IO (Buffer e)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L104" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:newBuffer" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    A new empty buffer of @n@ elements of @bytes@ bytes each.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:newByteBuffer" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newByteBuffer :: Int -&gt; BufferState -&gt; IO (Buffer Word8)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L110" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:newByteBuffer" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    A new empty byte buffer of @n@ bytes.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:newCharBuffer" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newCharBuffer :: Int -&gt; BufferState -&gt; IO CharBuffer</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L114" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:newCharBuffer" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    A new empty character buffer of @n@ characters.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:isEmptyBuffer" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">isEmptyBuffer :: (Buffer e) -&gt; Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L118" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:isEmptyBuffer" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Whether the buffer holds nothing.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:isFullBuffer" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">isFullBuffer :: (Buffer e) -&gt; Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L122" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:isFullBuffer" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Whether nothing more can be written to the buffer.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:isFullCharBuffer" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">isFullCharBuffer :: (Buffer e) -&gt; Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L126" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:isFullCharBuffer" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Whether a character buffer has no room for another character.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:isWriteBuffer" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">isWriteBuffer :: (Buffer e) -&gt; Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L130" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:isWriteBuffer" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Whether the buffer is being written to.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:bufferElems" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">bufferElems :: (Buffer e) -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L134" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:bufferElems" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    The number of elements the buffer holds.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:bufferAvailable" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">bufferAvailable :: (Buffer e) -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L138" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:bufferAvailable" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    The number of elements that can still be written.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:bufferRemove" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">bufferRemove :: Int -&gt; (Buffer e) -&gt; Buffer e</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L142" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:bufferRemove" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    The buffer with @n@ elements taken from its read end.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:bufferAdjustL" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">bufferAdjustL :: Int -&gt; (Buffer e) -&gt; Buffer e</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L146" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:bufferAdjustL" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    The buffer with its read end at @l@ (emptied when that is its write end).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:bufferAdd" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">bufferAdd :: Int -&gt; (Buffer e) -&gt; Buffer e</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L152" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:bufferAdd" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    The buffer with @n@ more elements written.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:slideContents" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">slideContents :: (Buffer Word8) -&gt; IO (Buffer Word8)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L156" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:slideContents" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Move a byte buffer's contents to its start.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:withBuffer" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">withBuffer :: (Buffer e) -&gt; ((Ptr e) -&gt; IO a) -&gt; IO a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L163" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:withBuffer" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Run an action with the address of the buffer's storage.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:withRawBuffer" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">withRawBuffer :: (RawBuffer e) -&gt; ((Ptr e) -&gt; IO a) -&gt; IO a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L167" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:withRawBuffer" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Run an action with the address of the storage.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:readWord8Buf" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">readWord8Buf :: (RawBuffer Word8) -&gt; Int -&gt; IO Word8</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L171" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:readWord8Buf" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    The byte at the index.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:writeWord8Buf" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">writeWord8Buf :: (RawBuffer Word8) -&gt; Int -&gt; Word8 -&gt; IO ()</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L175" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:writeWord8Buf" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Write the byte at the index.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:readCharBuf" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">readCharBuf :: RawCharBuffer -&gt; Int -&gt; IO (Char, Int)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L179" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:readCharBuf" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    The character at the index, and the index after it.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:writeCharBuf" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">writeCharBuf :: RawCharBuffer -&gt; Int -&gt; Char -&gt; IO Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L183" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:writeCharBuf" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Write the character at the index; the index after it.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:readCharBufPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">readCharBufPtr :: (Ptr Word32) -&gt; Int -&gt; IO (Char, Int)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L187" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:readCharBufPtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    The character at the index, and the index after it.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:writeCharBufPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">writeCharBufPtr :: (Ptr Word32) -&gt; Int -&gt; Char -&gt; IO Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L193" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:writeCharBufPtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Write the character at the index; the index after it.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:peekCharBuf" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">peekCharBuf :: RawCharBuffer -&gt; Int -&gt; IO Char</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;IO&#x2F;Buffer.hs#L199" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:peekCharBuf" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    The character at the index.
+                </div>
+                
+                
+            </div>
+            
+        </div>
+    </div>
+    
+
+    
+</article>
+
+    </main>
+
+    
+<!-- Right sidebar: On this page -->
+<aside class="toc-sidebar" id="toc-sidebar">
+    <div class="toc-header">
+        <span class="toc-label">On this page</span>
+        <button class="toc-toggle" id="toc-toggle" aria-label="Toggle table of contents">
+            <span class="toc-toggle-icon">▼</span>
+        </button>
+    </div>
+    <nav class="toc-content" id="toc-content">
+        <ul class="toc-list">
+            
+            <li class="toc-section">
+                <a href="#types" class="toc-section-link">Types</a>
+                <ul class="toc-items">
+                    
+                    <li><a href="#t:RawBuffer">RawBuffer</a></li>
+                    
+                    <li><a href="#t:CharBufElem">CharBufElem</a></li>
+                    
+                    <li><a href="#t:RawCharBuffer">RawCharBuffer</a></li>
+                    
+                    <li><a href="#t:CharBuffer">CharBuffer</a></li>
+                    
+                    <li><a href="#t:BufferState">BufferState</a></li>
+                    
+                    <li><a href="#t:Buffer">Buffer</a></li>
+                    
+                </ul>
+            </li>
+            
+            
+            
+            <li class="toc-section">
+                <a href="#functions" class="toc-section-link">Functions</a>
+                <ul class="toc-items">
+                    
+                    <li><a href="#v:charSize">charSize</a></li>
+                    
+                    <li><a href="#v:emptyBuffer">emptyBuffer</a></li>
+                    
+                    <li><a href="#v:newBuffer">newBuffer</a></li>
+                    
+                    <li><a href="#v:newByteBuffer">newByteBuffer</a></li>
+                    
+                    <li><a href="#v:newCharBuffer">newCharBuffer</a></li>
+                    
+                    <li><a href="#v:isEmptyBuffer">isEmptyBuffer</a></li>
+                    
+                    <li><a href="#v:isFullBuffer">isFullBuffer</a></li>
+                    
+                    <li><a href="#v:isFullCharBuffer">isFullCharBuffer</a></li>
+                    
+                    <li><a href="#v:isWriteBuffer">isWriteBuffer</a></li>
+                    
+                    <li><a href="#v:bufferElems">bufferElems</a></li>
+                    
+                    <li><a href="#v:bufferAvailable">bufferAvailable</a></li>
+                    
+                    <li><a href="#v:bufferRemove">bufferRemove</a></li>
+                    
+                    <li><a href="#v:bufferAdjustL">bufferAdjustL</a></li>
+                    
+                    <li><a href="#v:bufferAdd">bufferAdd</a></li>
+                    
+                    <li><a href="#v:slideContents">slideContents</a></li>
+                    
+                    <li><a href="#v:withBuffer">withBuffer</a></li>
+                    
+                    <li><a href="#v:withRawBuffer">withRawBuffer</a></li>
+                    
+                    <li><a href="#v:readWord8Buf">readWord8Buf</a></li>
+                    
+                    <li><a href="#v:writeWord8Buf">writeWord8Buf</a></li>
+                    
+                    <li><a href="#v:readCharBuf">readCharBuf</a></li>
+                    
+                    <li><a href="#v:writeCharBuf">writeCharBuf</a></li>
+                    
+                    <li><a href="#v:readCharBufPtr">readCharBufPtr</a></li>
+                    
+                    <li><a href="#v:writeCharBufPtr">writeCharBufPtr</a></li>
+                    
+                    <li><a href="#v:peekCharBuf">peekCharBuf</a></li>
+                    
+                </ul>
+            </li>
+            
+            
+        </ul>
+    </nav>
+</aside>
+
+
+    <div class="search-modal" id="search-modal" hidden>
+        <div class="search-modal-content">
+            <div class="search-modal__header">
+                <span class="search-modal__dot"></span>
+                <span class="search-modal__dot"></span>
+                <span class="search-modal__dot"></span>
+                <span class="search-modal__title">Search</span>
+            </div>
+            <input type="text" id="search-input" placeholder="Type to search...">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+</body>
+</html>

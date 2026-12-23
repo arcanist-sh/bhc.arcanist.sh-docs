@@ -1,0 +1,3570 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H26.Vector - BHC Documentation</title>
+    <link rel="stylesheet" href="&#x2F;bhc&#x2F;api/css/style.css">
+    <script defer src="&#x2F;bhc&#x2F;api/js/main.js"></script>
+</head>
+<body>
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <a href="&#x2F;bhc&#x2F;api/" class="logo">BHC</a>
+            <div class="header-controls">
+                
+                <div class="version-select">
+                    <select id="version-select" aria-label="Select version">
+                        <option value="main" selected>main</option>
+                        
+                    </select>
+                </div>
+                
+                <button class="theme-toggle" aria-label="Toggle dark mode">
+                    <span class="icon-sun">☀</span>
+                    <span class="icon-moon">☾</span>
+                </button>
+            </div>
+        </div>
+        <div class="search-box">
+            <input type="text" id="search" placeholder="Search (/)..." aria-label="Search">
+        </div>
+        
+<nav class="nav-tree">
+    <h3>Modules</h3>
+    <ul>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Accum.html">Control.Monad.Trans.Accum</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Except.html">Control.Monad.Trans.Except</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-State.html">Control.Monad.Trans.State</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Cont.html">Control.Monad.Trans.Cont</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Class.html">Control.Monad.Trans.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer.html">Control.Monad.Trans.Writer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS-CPS.html">Control.Monad.Trans.RWS.CPS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS-Lazy.html">Control.Monad.Trans.RWS.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS-Strict.html">Control.Monad.Trans.RWS.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Select.html">Control.Monad.Trans.Select</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Reader.html">Control.Monad.Trans.Reader</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Maybe.html">Control.Monad.Trans.Maybe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-State-Lazy.html">Control.Monad.Trans.State.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-State-Strict.html">Control.Monad.Trans.State.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS.html">Control.Monad.Trans.RWS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Identity.html">Control.Monad.Trans.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer-CPS.html">Control.Monad.Trans.Writer.CPS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer-Lazy.html">Control.Monad.Trans.Writer.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer-Strict.html">Control.Monad.Trans.Writer.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Reader-Class.html">Control.Monad.Reader.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans.html">Control.Monad.Trans</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Except.html">Control.Monad.Except</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-State.html">Control.Monad.State</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Cont.html">Control.Monad.Cont</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Writer.html">Control.Monad.Writer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-RWS-Strict.html">Control.Monad.RWS.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Reader.html">Control.Monad.Reader</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-State-Class.html">Control.Monad.State.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-State-Strict.html">Control.Monad.State.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-RWS.html">Control.Monad.RWS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Identity.html">Control.Monad.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Writer-Class.html">Control.Monad.Writer.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Writer-Strict.html">Control.Monad.Writer.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Error-Class.html">Control.Monad.Error.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-IO-Class.html">Control.Monad.IO.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Constant.html">Data.Functor.Constant</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Identity.html">Data.Functor.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Trans.html">BHC.Control.Monad.Trans</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Except.html">BHC.Control.Monad.Except</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-State.html">BHC.Control.Monad.State</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Cont.html">BHC.Control.Monad.Cont</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Writer.html">BHC.Control.Monad.Writer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Reader.html">BHC.Control.Monad.Reader</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Maybe.html">BHC.Control.Monad.Maybe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-RWS.html">BHC.Control.Monad.RWS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Identity.html">BHC.Control.Monad.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Einsum.html">BHC.Numeric.Einsum</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Tensor-Shaped.html">BHC.Numeric.Tensor.Shaped</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Vector.html">BHC.Numeric.Vector</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-BLAS.html">BHC.Numeric.BLAS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-SIMD.html">BHC.Numeric.SIMD</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Tensor.html">BHC.Numeric.Tensor</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Sparse.html">BHC.Numeric.Sparse</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Grad.html">BHC.Numeric.Grad</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Process.html">BHC.System.Process</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-FilePath.html">BHC.System.FilePath</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Directory.html">BHC.System.Directory</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Exit.html">BHC.System.Exit</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Environment.html">BHC.System.Environment</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-IO.html">BHC.System.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Numeric-Natural.html">Numeric.Natural</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Lift.html">Control.Monad.Lift</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Fix.html">Control.Monad.Fix</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST.html">Control.Monad.ST</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Lazy.html">Control.Monad.ST.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Strict.html">Control.Monad.ST.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Unsafe.html">Control.Monad.ST.Unsafe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Internal.html">Control.Monad.ST.Internal</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Applicative-Wrapped.html">Control.Applicative.Wrapped</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Applicative-ZipList.html">Control.Applicative.ZipList</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Async.html">Control.Exception.Async</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Catches.html">Control.Exception.Catches</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Masking.html">Control.Exception.Masking</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Assert.html">Control.Exception.Assert</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-DeepSeq-Lifted.html">Control.DeepSeq.Lifted</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-Yield.html">Control.Concurrent.Yield</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Text-ParserCombinators-ReadP.html">Text.ParserCombinators.ReadP</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Text-ParserCombinators-ReadPrec.html">Text.ParserCombinators.ReadPrec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Text-Read-Lex.html">Text.Read.Lex</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-C-Types.html">Foreign.C.Types</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-C-ConstPtr.html">Foreign.C.ConstPtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-Marshal-Utils.html">Foreign.Marshal.Utils</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-Marshal-Array.html">Foreign.Marshal.Array</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-ForeignPtr.html">Foreign.ForeignPtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-ForeignPtr-Unsafe.html">Foreign.ForeignPtr.Unsafe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-StablePtr.html">Foreign.StablePtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-PrimState.html">GHC.PrimState</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Types-Spec.html">GHC.Types.Spec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Stack-SrcLoc.html">GHC.Stack.SrcLoc</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Foreign.html">GHC.Foreign</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Fingerprint.html">GHC.Fingerprint</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Show-Prec.html">GHC.Show.Prec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IORef-Atomic.html">GHC.IORef.Atomic</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IsList.html">GHC.IsList</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-PrimOps.html">GHC.PrimOps</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-RuntimeRep.html">GHC.RuntimeRep</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Num-Natural.html">GHC.Num.Natural</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Num-Integer-View.html">GHC.Num.Integer.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Num-BigNat.html">GHC.Num.BigNat</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-ForeignPtr.html">GHC.ForeignPtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Read-Prec.html">GHC.Read.Prec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-ST.html">GHC.ST</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO.html">GHC.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Conc-Fork.html">GHC.Conc.Fork</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Conc-Sync.html">GHC.Conc.Sync</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Fingerprint-Type.html">GHC.Fingerprint.Type</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Generics.html">GHC.Generics</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Buffer.html">GHC.IO.Buffer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-Types.html">GHC.IO.Encoding.Types</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-UTF8.html">GHC.IO.Encoding.UTF8</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-Failure.html">GHC.IO.Encoding.Failure</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-UTF16.html">GHC.IO.Encoding.UTF16</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding.html">GHC.IO.Encoding</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Unmask.html">GHC.IO.Unmask</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/System-Mem-StableName.html">System.Mem.StableName</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/System-IO-Fix.html">System.IO.Fix</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Tuple-Solo.html">Data.Tuple.Solo</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Const.html">Data.Functor.Const</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Product.html">Data.Functor.Product</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Sum.html">Data.Functor.Sum</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Classes.html">Data.Functor.Classes</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Compose.html">Data.Functor.Compose</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Ix.html">Data.Ix</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Semigroup.html">Data.Semigroup</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-STRef.html">Data.STRef</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Word-ByteSwap.html">Data.Word.ByteSwap</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Complex.html">Data.Complex</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Proxy.html">Data.Proxy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Fixed.html">Data.Fixed</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Void.html">Data.Void</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Tree.html">Data.Tree</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Monoid.html">Data.Monoid</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Ord-Down.html">Data.Ord.Down</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Bifoldable.html">Data.Bifoldable</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array.html">Data.Array</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Bits-Sized.html">Data.Bits.Sized</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Semigroup-Idempotent.html">Data.Semigroup.Idempotent</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Semigroup-Internal.html">Data.Semigroup.Internal</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Data-Rep.html">Data.Data.Rep</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Bifunctor.html">Data.Bifunctor</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array-IArray.html">Data.Array.IArray</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array-Byte.html">Data.Array.Byte</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array-Unboxed.html">Data.Array.Unboxed</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Type-Coercion.html">Data.Type.Coercion</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Category.html">BHC.Control.Category</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Arrow.html">BHC.Control.Arrow</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Exception.html">BHC.Control.Exception</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Applicative.html">BHC.Control.Applicative</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad.html">BHC.Control.Monad</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Char.html">BHC.Data.Char</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Ord.html">BHC.Data.Ord</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Either.html">BHC.Data.Either</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Function.html">BHC.Data.Function</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Tuple.html">BHC.Data.Tuple</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Maybe.html">BHC.Data.Maybe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-String.html">BHC.Data.String</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-List.html">BHC.Data.List</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Type-Reflection-Unsafe.html">Type.Reflection.Unsafe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Type-Reflection.html">Type.Reflection</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-JSON.html">BHC.Data.JSON</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Random.html">BHC.Data.Random</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Time.html">BHC.Data.Time</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Internal-View.html">Data.ByteString.Internal.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Short-View.html">Data.ByteString.Short.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Builder-Extra.html">Data.ByteString.Builder.Extra</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Builder-Prim.html">Data.ByteString.Builder.Prim</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Text-Internal-View.html">Data.Text.Internal.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Text-Lazy-Chunks.html">Data.Text.Lazy.Chunks</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Text-Array.html">Data.Text.Array</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text.html">BHC.Data.Text</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString.html">BHC.Data.ByteString</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString-Char8.html">BHC.Data.ByteString.Char8</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString-Lazy.html">BHC.Data.ByteString.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString-Builder.html">BHC.Data.ByteString.Builder</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Lazy-Encoding.html">BHC.Data.Text.Lazy.Encoding</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Lazy-IO.html">BHC.Data.Text.Lazy.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Lazy.html">BHC.Data.Text.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Encoding.html">BHC.Data.Text.Encoding</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-IO.html">BHC.Data.Text.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-STM.html">Control.Monad.STM</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-STM-Internal.html">Control.Monad.STM.Internal</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM.html">Control.Concurrent.STM</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TVar.html">Control.Concurrent.STM.TVar</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TMVar.html">Control.Concurrent.STM.TMVar</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TBQueue.html">Control.Concurrent.STM.TBQueue</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TChan.html">Control.Concurrent.STM.TChan</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TSem.html">Control.Concurrent.STM.TSem</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TQueue.html">Control.Concurrent.STM.TQueue</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Concurrent-Scope.html">BHC.Control.Concurrent.Scope</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Concurrent-STM.html">BHC.Control.Concurrent.STM</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-IntSet-Folds.html">Data.IntSet.Folds</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Set.html">BHC.Data.Set</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Map.html">BHC.Data.Map</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Sequence.html">BHC.Data.Sequence</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-IntSet.html">BHC.Data.IntSet</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-IntMap.html">BHC.Data.IntMap</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-FFI.html">H26.FFI</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Text.html">H26.Text</a>
+        </li>
+        
+        <li class="active">
+            <a href="&#x2F;bhc&#x2F;api/H26-Vector.html">H26.Vector</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-BLAS.html">H26.BLAS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Concurrency.html">H26.Concurrency</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Numeric.html">H26.Numeric</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-JSON.html">H26.JSON</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Prelude.html">H26.Prelude</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Tensor.html">H26.Tensor</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Bytes.html">H26.Bytes</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Random.html">H26.Random</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Time.html">H26.Time</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Prelude.html">BHC.Prelude</a>
+        </li>
+        
+    </ul>
+</nav>
+
+    </nav>
+
+    <main class="content">
+        
+<article class="module-page">
+    <!-- Module Header Frame -->
+    <div class="page-header">
+        <div class="page-header__bar">
+            <span class="page-header__label">Module</span>
+            
+            <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs" class="source-link" title="View source">
+                <span class="source-icon">{ }</span>
+                <span class="source-path">stdlib&#x2F;H26&#x2F;Vector.hs</span>
+            </a>
+            
+            
+        </div>
+        <div class="page-header__content">
+            <h1>H26.Vector</h1>
+            
+        </div>
+    </div>
+
+    
+    <!-- Types Section Frame -->
+    <div id="types" class="decl-section">
+        <div class="decl-section__header">
+            <span class="decl-section__label">Types</span>
+        </div>
+        <div class="decl-section__content">
+            
+            <div id="t:Vector" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">data Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L254" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:Vector" class="anchor">#</a>
+                </div>
+                
+                
+                <div class="decl-doc">
+                    Boxed vector - can contain any type.
+                </div>
+                
+            </div>
+            
+            <div id="t:UVector" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">data UVector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L260" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:UVector" class="anchor">#</a>
+                </div>
+                
+                
+                <div class="decl-doc">
+                    Unboxed vector - elements stored without indirection.
+                </div>
+                
+            </div>
+            
+            <div id="t:MVector" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">data MVector s a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L263" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:MVector" class="anchor">#</a>
+                </div>
+                
+                
+                <div class="decl-doc">
+                    Mutable boxed vector.
+                </div>
+                
+            </div>
+            
+            <div id="t:MUVector" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">data MUVector s a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L266" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:MUVector" class="anchor">#</a>
+                </div>
+                
+                
+                <div class="decl-doc">
+                    Mutable unboxed vector.
+                </div>
+                
+            </div>
+            
+        </div>
+    </div>
+    
+
+    
+    <!-- Type Classes Section Frame -->
+    <div id="classes" class="decl-section">
+        <div class="decl-section__header">
+            <span class="decl-section__label">Type Classes</span>
+        </div>
+        <div class="decl-section__content">
+            
+            <div id="c:Unbox" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">class Unbox a</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L269" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#c:Unbox" class="anchor">#</a>
+                </div>
+                
+                <div class="class-methods">
+                    <h4>Methods</h4>
+                    
+                    <div class="method">
+                        <code>sizeOf :: (proxy a) -&gt; Int</code>
+                        
+                    </div>
+                    
+                    <div class="method">
+                        <code>alignment :: (proxy a) -&gt; Int</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    Class for types that can be stored in unboxed vectors.
+                </div>
+                
+            </div>
+            
+        </div>
+    </div>
+    
+
+    
+    <!-- Functions Section Frame -->
+    <div id="functions" class="decl-section">
+        <div class="decl-section__header">
+            <span class="decl-section__label">Functions</span>
+        </div>
+        <div class="decl-section__content">
+            
+            <div id="v:empty" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">empty :: Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L276" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:empty" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(1). Empty vector.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:singleton" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">singleton :: a -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L279" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:singleton" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(1). Single element vector.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:replicate" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">replicate :: Int -&gt; a -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L282" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:replicate" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Replicate element n times.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:generate" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">generate :: Int -&gt; (Int -&gt; a) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L285" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:generate" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Generate using index function.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:iterateN" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">iterateN :: Int -&gt; (a -&gt; a) -&gt; a -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L288" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:iterateN" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Iterate function n times.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:replicateM" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">replicateM :: (Monad m) =&gt; Int -&gt; (m a) -&gt; m (Vector a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L291" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:replicateM" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Monadic replicate.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:generateM" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">generateM :: (Monad m) =&gt; Int -&gt; (Int -&gt; m a) -&gt; m (Vector a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L294" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:generateM" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Monadic generate.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:fromList" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">fromList :: [a] -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L297" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:fromList" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Convert list to vector.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:fromListN" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">fromListN :: Int -&gt; [a] -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L300" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:fromListN" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Convert list with known length.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:length" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">length :: (Vector a) -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L303" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:length" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(1). Length of vector.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:null" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">null :: (Vector a) -&gt; Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L306" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:null" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(1). Test for empty.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:!" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">! :: (Vector a) -&gt; Int -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L309" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:!" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(1). Index (unsafe).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:!?" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">!? :: (Vector a) -&gt; Int -&gt; Maybe a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L312" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:!?" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(1). Safe indexing.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:head" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">head :: (Vector a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L315" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:head" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(1). First element (unsafe).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:last" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">last :: (Vector a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L318" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:last" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(1). Last element (unsafe).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:unsafeIndex" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">unsafeIndex :: (Vector a) -&gt; Int -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L321" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:unsafeIndex" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(1). Unsafe index.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:unsafeHead" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">unsafeHead :: (Vector a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L324" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:unsafeHead" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(1). Unsafe head.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:unsafeLast" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">unsafeLast :: (Vector a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L327" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:unsafeLast" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(1). Unsafe last.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:slice" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">slice :: Int -&gt; Int -&gt; (Vector a) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L330" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:slice" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(1). Slice from offset with length (view).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:init" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">init :: (Vector a) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L333" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:init" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(1). All but last element (view).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tail" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tail :: (Vector a) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L336" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tail" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(1). All but first element (view).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:take" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">take :: Int -&gt; (Vector a) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L339" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:take" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(1). First n elements (view).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:drop" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">drop :: Int -&gt; (Vector a) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L342" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:drop" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(1). Drop first n elements (view).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:splitAt" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">splitAt :: Int -&gt; (Vector a) -&gt; (Vector a, Vector a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L345" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:splitAt" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(1). Split at position.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:cons" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">cons :: a -&gt; (Vector a) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L348" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:cons" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Prepend element.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:snoc" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">snoc :: (Vector a) -&gt; a -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L351" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:snoc" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Append element.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:++" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">++ :: (Vector a) -&gt; (Vector a) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L354" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:++" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Append vectors.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:concat" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">concat :: [Vector a] -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L357" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:concat" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Concatenate vectors.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:force" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">force :: (Vector a) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L360" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:force" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Force evaluation and compaction.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:map" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">map :: (a -&gt; b) -&gt; (Vector a) -&gt; Vector b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L363" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:map" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Map function over elements.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:imap" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">imap :: (Int -&gt; a -&gt; b) -&gt; (Vector a) -&gt; Vector b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L366" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:imap" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Map with index.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:concatMap" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">concatMap :: (a -&gt; Vector b) -&gt; (Vector a) -&gt; Vector b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L369" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:concatMap" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Map and concatenate.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:mapM" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">mapM :: (Monad m) =&gt; (a -&gt; m b) -&gt; (Vector a) -&gt; m (Vector b)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L372" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:mapM" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Monadic map.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:mapM_" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">mapM_ :: (Monad m) =&gt; (a -&gt; m b) -&gt; (Vector a) -&gt; m ()</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L375" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:mapM_" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Monadic map, discarding results.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:forM" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">forM :: (Monad m) =&gt; (Vector a) -&gt; (a -&gt; m b) -&gt; m (Vector b)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L378" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:forM" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Flipped monadic map.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:forM_" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">forM_ :: (Monad m) =&gt; (Vector a) -&gt; (a -&gt; m b) -&gt; m ()</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L381" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:forM_" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Flipped monadic map, discarding results.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:zipWith" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">zipWith :: (a -&gt; b -&gt; c) -&gt; (Vector a) -&gt; (Vector b) -&gt; Vector c</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L384" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:zipWith" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Zip with function.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:zipWith3" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">zipWith3 :: (a -&gt; b -&gt; c -&gt; d) -&gt; (Vector a) -&gt; (Vector b) -&gt; (Vector c) -&gt; Vector d</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L387" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:zipWith3" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Zip three vectors.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:zipWith4" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">zipWith4 :: (a -&gt; b -&gt; c -&gt; d -&gt; e) -&gt; (Vector a) -&gt; (Vector b) -&gt; (Vector c) -&gt; (Vector d) -&gt; Vector e</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L390" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:zipWith4" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Zip four vectors.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:zipWithM" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">zipWithM :: (Monad m) =&gt; (a -&gt; b -&gt; m c) -&gt; (Vector a) -&gt; (Vector b) -&gt; m (Vector c)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L393" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:zipWithM" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Monadic zipWith.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:zipWithM_" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">zipWithM_ :: (Monad m) =&gt; (a -&gt; b -&gt; m c) -&gt; (Vector a) -&gt; (Vector b) -&gt; m ()</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L396" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:zipWithM_" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Monadic zipWith, discarding results.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:zip" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">zip :: (Vector a) -&gt; (Vector b) -&gt; Vector (a, b)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L399" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:zip" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Zip to pairs.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:zip3" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">zip3 :: (Vector a) -&gt; (Vector b) -&gt; (Vector c) -&gt; Vector (a, b, c)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L402" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:zip3" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Zip three vectors.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:zip4" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">zip4 :: (Vector a) -&gt; (Vector b) -&gt; (Vector c) -&gt; (Vector d) -&gt; Vector (a, b, c, d)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L405" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:zip4" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Zip four vectors.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:unzip" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">unzip :: (Vector (a, b)) -&gt; (Vector a, Vector b)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L408" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:unzip" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Unzip pairs.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:unzip3" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">unzip3 :: (Vector (a, b, c)) -&gt; (Vector a, Vector b, Vector c)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L411" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:unzip3" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Unzip triples.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:unzip4" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">unzip4 :: (Vector (a, b, c, d)) -&gt; (Vector a, Vector b, Vector c, Vector d)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L414" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:unzip4" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Unzip quadruples.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:filter" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">filter :: (a -&gt; Bool) -&gt; (Vector a) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L417" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:filter" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Filter by predicate.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:ifilter" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">ifilter :: (Int -&gt; a -&gt; Bool) -&gt; (Vector a) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L420" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:ifilter" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Filter with index.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:filterM" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">filterM :: (Monad m) =&gt; (a -&gt; m Bool) -&gt; (Vector a) -&gt; m (Vector a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L423" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:filterM" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Monadic filter.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:takeWhile" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">takeWhile :: (a -&gt; Bool) -&gt; (Vector a) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L426" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:takeWhile" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Take while predicate holds.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:dropWhile" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">dropWhile :: (a -&gt; Bool) -&gt; (Vector a) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L429" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:dropWhile" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Drop while predicate holds.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:partition" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">partition :: (a -&gt; Bool) -&gt; (Vector a) -&gt; (Vector a, Vector a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L432" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:partition" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Partition by predicate.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:span" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">span :: (a -&gt; Bool) -&gt; (Vector a) -&gt; (Vector a, Vector a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L435" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:span" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Span while predicate holds.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:break" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">break :: (a -&gt; Bool) -&gt; (Vector a) -&gt; (Vector a, Vector a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L438" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:break" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Break at first failure.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:elem" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">elem :: (Eq a) =&gt; a -&gt; (Vector a) -&gt; Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L441" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:elem" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Test membership.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:notElem" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">notElem :: (Eq a) =&gt; a -&gt; (Vector a) -&gt; Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L444" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:notElem" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Test non-membership.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:find" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">find :: (a -&gt; Bool) -&gt; (Vector a) -&gt; Maybe a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L447" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:find" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Find first match.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:findIndex" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">findIndex :: (a -&gt; Bool) -&gt; (Vector a) -&gt; Maybe Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L450" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:findIndex" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Find index of first match.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:findIndices" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">findIndices :: (a -&gt; Bool) -&gt; (Vector a) -&gt; Vector Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L453" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:findIndices" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Find all matching indices.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:elemIndex" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">elemIndex :: (Eq a) =&gt; a -&gt; (Vector a) -&gt; Maybe Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L456" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:elemIndex" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Find index of element.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:elemIndices" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">elemIndices :: (Eq a) =&gt; a -&gt; (Vector a) -&gt; Vector Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L459" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:elemIndices" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Find all indices of element.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:foldl" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">foldl :: (b -&gt; a -&gt; b) -&gt; b -&gt; (Vector a) -&gt; b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L462" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:foldl" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Left fold.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:foldl&#x27;" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">foldl&#x27; :: (b -&gt; a -&gt; b) -&gt; b -&gt; (Vector a) -&gt; b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L465" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:foldl&#x27;" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Strict left fold.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:foldl1" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">foldl1 :: (a -&gt; a -&gt; a) -&gt; (Vector a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L468" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:foldl1" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Left fold without starting value.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:foldl1&#x27;" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">foldl1&#x27; :: (a -&gt; a -&gt; a) -&gt; (Vector a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L471" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:foldl1&#x27;" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Strict left fold without starting value.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:foldr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">foldr :: (a -&gt; b -&gt; b) -&gt; b -&gt; (Vector a) -&gt; b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L474" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:foldr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Right fold.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:foldr&#x27;" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">foldr&#x27; :: (a -&gt; b -&gt; b) -&gt; b -&gt; (Vector a) -&gt; b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L477" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:foldr&#x27;" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Strict right fold.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:foldr1" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">foldr1 :: (a -&gt; a -&gt; a) -&gt; (Vector a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L480" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:foldr1" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Right fold without starting value.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:foldr1&#x27;" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">foldr1&#x27; :: (a -&gt; a -&gt; a) -&gt; (Vector a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L483" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:foldr1&#x27;" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Strict right fold without starting value.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:ifoldl" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">ifoldl :: (b -&gt; Int -&gt; a -&gt; b) -&gt; b -&gt; (Vector a) -&gt; b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L486" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:ifoldl" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Indexed left fold.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:ifoldl&#x27;" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">ifoldl&#x27; :: (b -&gt; Int -&gt; a -&gt; b) -&gt; b -&gt; (Vector a) -&gt; b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L489" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:ifoldl&#x27;" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Strict indexed left fold.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:ifoldr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">ifoldr :: (Int -&gt; a -&gt; b -&gt; b) -&gt; b -&gt; (Vector a) -&gt; b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L492" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:ifoldr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Indexed right fold.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:ifoldr&#x27;" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">ifoldr&#x27; :: (Int -&gt; a -&gt; b -&gt; b) -&gt; b -&gt; (Vector a) -&gt; b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L495" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:ifoldr&#x27;" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Strict indexed right fold.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:all" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">all :: (a -&gt; Bool) -&gt; (Vector a) -&gt; Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L498" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:all" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). All elements satisfy predicate.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:any" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">any :: (a -&gt; Bool) -&gt; (Vector a) -&gt; Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L501" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:any" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Any element satisfies predicate.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:sum" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">sum :: (Num a) =&gt; (Vector a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L504" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:sum" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Sum of elements.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:product" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">product :: (Num a) =&gt; (Vector a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L507" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:product" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Product of elements.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:maximum" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">maximum :: (Ord a) =&gt; (Vector a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L510" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:maximum" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Maximum element.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:minimum" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">minimum :: (Ord a) =&gt; (Vector a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L513" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:minimum" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Minimum element.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:maximumBy" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">maximumBy :: (a -&gt; a -&gt; Ordering) -&gt; (Vector a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L516" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:maximumBy" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Maximum by comparison function.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:minimumBy" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">minimumBy :: (a -&gt; a -&gt; Ordering) -&gt; (Vector a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L519" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:minimumBy" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Minimum by comparison function.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:maxIndex" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">maxIndex :: (Ord a) =&gt; (Vector a) -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L522" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:maxIndex" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Index of maximum element.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:minIndex" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">minIndex :: (Ord a) =&gt; (Vector a) -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L525" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:minIndex" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Index of minimum element.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:prescanl" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">prescanl :: (a -&gt; b -&gt; a) -&gt; a -&gt; (Vector b) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L528" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:prescanl" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Prefix scan (exclusive).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:prescanl&#x27;" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">prescanl&#x27; :: (a -&gt; b -&gt; a) -&gt; a -&gt; (Vector b) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L531" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:prescanl&#x27;" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Strict prefix scan (exclusive).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:postscanl" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">postscanl :: (a -&gt; b -&gt; a) -&gt; a -&gt; (Vector b) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L534" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:postscanl" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Suffix scan (exclusive).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:postscanl&#x27;" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">postscanl&#x27; :: (a -&gt; b -&gt; a) -&gt; a -&gt; (Vector b) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L537" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:postscanl&#x27;" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Strict suffix scan (exclusive).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:scanl" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">scanl :: (a -&gt; b -&gt; a) -&gt; a -&gt; (Vector b) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L540" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:scanl" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Left scan (inclusive).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:scanl&#x27;" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">scanl&#x27; :: (a -&gt; b -&gt; a) -&gt; a -&gt; (Vector b) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L543" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:scanl&#x27;" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Strict left scan (inclusive).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:scanl1" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">scanl1 :: (a -&gt; a -&gt; a) -&gt; (Vector a) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L546" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:scanl1" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Left scan without starting value.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:scanl1&#x27;" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">scanl1&#x27; :: (a -&gt; a -&gt; a) -&gt; (Vector a) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L549" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:scanl1&#x27;" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Strict left scan without starting value.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:prescanr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">prescanr :: (a -&gt; b -&gt; b) -&gt; b -&gt; (Vector a) -&gt; Vector b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L552" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:prescanr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Right prefix scan.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:prescanr&#x27;" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">prescanr&#x27; :: (a -&gt; b -&gt; b) -&gt; b -&gt; (Vector a) -&gt; Vector b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L555" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:prescanr&#x27;" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Strict right prefix scan.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:postscanr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">postscanr :: (a -&gt; b -&gt; b) -&gt; b -&gt; (Vector a) -&gt; Vector b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L558" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:postscanr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Right suffix scan.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:postscanr&#x27;" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">postscanr&#x27; :: (a -&gt; b -&gt; b) -&gt; b -&gt; (Vector a) -&gt; Vector b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L561" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:postscanr&#x27;" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Strict right suffix scan.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:scanr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">scanr :: (a -&gt; b -&gt; b) -&gt; b -&gt; (Vector a) -&gt; Vector b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L564" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:scanr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Right scan (inclusive).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:scanr&#x27;" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">scanr&#x27; :: (a -&gt; b -&gt; b) -&gt; b -&gt; (Vector a) -&gt; Vector b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L567" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:scanr&#x27;" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Strict right scan (inclusive).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:scanr1" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">scanr1 :: (a -&gt; a -&gt; a) -&gt; (Vector a) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L570" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:scanr1" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Right scan without starting value.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:scanr1&#x27;" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">scanr1&#x27; :: (a -&gt; a -&gt; a) -&gt; (Vector a) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L573" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:scanr1&#x27;" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Strict right scan without starting value.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:toList" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">toList :: (Vector a) -&gt; [a]</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L576" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:toList" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Convert to list.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:convert" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">convert :: ((Vector a) -&gt; Vector b)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L579" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:convert" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Convert between vector types.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:new" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">new :: Int -&gt; IO (MVector RealWorld a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L582" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:new" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Allocate new mutable vector.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:newWith" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newWith :: Int -&gt; a -&gt; IO (MVector RealWorld a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L585" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:newWith" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Allocate with initial value.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:read" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">read :: (MVector s a) -&gt; Int -&gt; ST s a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L588" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:read" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(1). Read element.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:write" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">write :: (MVector s a) -&gt; Int -&gt; a -&gt; ST s ()</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L591" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:write" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(1). Write element.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:modify" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">modify :: (MVector s a) -&gt; (a -&gt; a) -&gt; Int -&gt; ST s ()</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L594" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:modify" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(1). Modify element.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:swap" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">swap :: (MVector s a) -&gt; Int -&gt; Int -&gt; ST s ()</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L597" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:swap" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(1). Swap two elements.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:grow" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">grow :: (MVector s a) -&gt; Int -&gt; ST s (MVector s a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L600" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:grow" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Grow vector capacity.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:freeze" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">freeze :: (MVector s a) -&gt; ST s (Vector a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L603" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:freeze" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Freeze mutable to immutable.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:thaw" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">thaw :: (Vector a) -&gt; ST s (MVector s a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L606" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:thaw" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Thaw immutable to mutable.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:copy" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">copy :: (MVector s a) -&gt; (MVector s a) -&gt; ST s ()</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L609" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:copy" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n). Copy between mutable vectors.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:unsafeFreeze" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">unsafeFreeze :: (MVector s a) -&gt; ST s (Vector a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L612" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:unsafeFreeze" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(1). Unsafe freeze (no copy).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:unsafeThaw" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">unsafeThaw :: (Vector a) -&gt; ST s (MVector s a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L615" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:unsafeThaw" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(1). Unsafe thaw (no copy).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:sort" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">sort :: (Ord a) =&gt; (Vector a) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L618" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:sort" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n log n). Sort elements.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:sortBy" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">sortBy :: (a -&gt; a -&gt; Ordering) -&gt; (Vector a) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L621" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:sortBy" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n log n). Sort by comparison function.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:sortOn" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">sortOn :: (Ord b) =&gt; (a -&gt; b) -&gt; (Vector a) -&gt; Vector a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;Vector.hs#L624" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:sortOn" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    O(n log n). Sort by key extraction.
+                </div>
+                
+                
+            </div>
+            
+        </div>
+    </div>
+    
+
+    
+</article>
+
+    </main>
+
+    
+<!-- Right sidebar: On this page -->
+<aside class="toc-sidebar" id="toc-sidebar">
+    <div class="toc-header">
+        <span class="toc-label">On this page</span>
+        <button class="toc-toggle" id="toc-toggle" aria-label="Toggle table of contents">
+            <span class="toc-toggle-icon">▼</span>
+        </button>
+    </div>
+    <nav class="toc-content" id="toc-content">
+        <ul class="toc-list">
+            
+            <li class="toc-section">
+                <a href="#types" class="toc-section-link">Types</a>
+                <ul class="toc-items">
+                    
+                    <li><a href="#t:Vector">Vector</a></li>
+                    
+                    <li><a href="#t:UVector">UVector</a></li>
+                    
+                    <li><a href="#t:MVector">MVector</a></li>
+                    
+                    <li><a href="#t:MUVector">MUVector</a></li>
+                    
+                </ul>
+            </li>
+            
+            
+            <li class="toc-section">
+                <a href="#classes" class="toc-section-link">Classes</a>
+                <ul class="toc-items">
+                    
+                    <li><a href="#c:Unbox">Unbox</a></li>
+                    
+                </ul>
+            </li>
+            
+            
+            <li class="toc-section">
+                <a href="#functions" class="toc-section-link">Functions</a>
+                <ul class="toc-items">
+                    
+                    <li><a href="#v:empty">empty</a></li>
+                    
+                    <li><a href="#v:singleton">singleton</a></li>
+                    
+                    <li><a href="#v:replicate">replicate</a></li>
+                    
+                    <li><a href="#v:generate">generate</a></li>
+                    
+                    <li><a href="#v:iterateN">iterateN</a></li>
+                    
+                    <li><a href="#v:replicateM">replicateM</a></li>
+                    
+                    <li><a href="#v:generateM">generateM</a></li>
+                    
+                    <li><a href="#v:fromList">fromList</a></li>
+                    
+                    <li><a href="#v:fromListN">fromListN</a></li>
+                    
+                    <li><a href="#v:length">length</a></li>
+                    
+                    <li><a href="#v:null">null</a></li>
+                    
+                    <li><a href="#v:!">!</a></li>
+                    
+                    <li><a href="#v:!?">!?</a></li>
+                    
+                    <li><a href="#v:head">head</a></li>
+                    
+                    <li><a href="#v:last">last</a></li>
+                    
+                    <li><a href="#v:unsafeIndex">unsafeIndex</a></li>
+                    
+                    <li><a href="#v:unsafeHead">unsafeHead</a></li>
+                    
+                    <li><a href="#v:unsafeLast">unsafeLast</a></li>
+                    
+                    <li><a href="#v:slice">slice</a></li>
+                    
+                    <li><a href="#v:init">init</a></li>
+                    
+                    <li><a href="#v:tail">tail</a></li>
+                    
+                    <li><a href="#v:take">take</a></li>
+                    
+                    <li><a href="#v:drop">drop</a></li>
+                    
+                    <li><a href="#v:splitAt">splitAt</a></li>
+                    
+                    <li><a href="#v:cons">cons</a></li>
+                    
+                    <li><a href="#v:snoc">snoc</a></li>
+                    
+                    <li><a href="#v:++">++</a></li>
+                    
+                    <li><a href="#v:concat">concat</a></li>
+                    
+                    <li><a href="#v:force">force</a></li>
+                    
+                    <li><a href="#v:map">map</a></li>
+                    
+                    <li><a href="#v:imap">imap</a></li>
+                    
+                    <li><a href="#v:concatMap">concatMap</a></li>
+                    
+                    <li><a href="#v:mapM">mapM</a></li>
+                    
+                    <li><a href="#v:mapM_">mapM_</a></li>
+                    
+                    <li><a href="#v:forM">forM</a></li>
+                    
+                    <li><a href="#v:forM_">forM_</a></li>
+                    
+                    <li><a href="#v:zipWith">zipWith</a></li>
+                    
+                    <li><a href="#v:zipWith3">zipWith3</a></li>
+                    
+                    <li><a href="#v:zipWith4">zipWith4</a></li>
+                    
+                    <li><a href="#v:zipWithM">zipWithM</a></li>
+                    
+                    <li><a href="#v:zipWithM_">zipWithM_</a></li>
+                    
+                    <li><a href="#v:zip">zip</a></li>
+                    
+                    <li><a href="#v:zip3">zip3</a></li>
+                    
+                    <li><a href="#v:zip4">zip4</a></li>
+                    
+                    <li><a href="#v:unzip">unzip</a></li>
+                    
+                    <li><a href="#v:unzip3">unzip3</a></li>
+                    
+                    <li><a href="#v:unzip4">unzip4</a></li>
+                    
+                    <li><a href="#v:filter">filter</a></li>
+                    
+                    <li><a href="#v:ifilter">ifilter</a></li>
+                    
+                    <li><a href="#v:filterM">filterM</a></li>
+                    
+                    <li><a href="#v:takeWhile">takeWhile</a></li>
+                    
+                    <li><a href="#v:dropWhile">dropWhile</a></li>
+                    
+                    <li><a href="#v:partition">partition</a></li>
+                    
+                    <li><a href="#v:span">span</a></li>
+                    
+                    <li><a href="#v:break">break</a></li>
+                    
+                    <li><a href="#v:elem">elem</a></li>
+                    
+                    <li><a href="#v:notElem">notElem</a></li>
+                    
+                    <li><a href="#v:find">find</a></li>
+                    
+                    <li><a href="#v:findIndex">findIndex</a></li>
+                    
+                    <li><a href="#v:findIndices">findIndices</a></li>
+                    
+                    <li><a href="#v:elemIndex">elemIndex</a></li>
+                    
+                    <li><a href="#v:elemIndices">elemIndices</a></li>
+                    
+                    <li><a href="#v:foldl">foldl</a></li>
+                    
+                    <li><a href="#v:foldl&#x27;">foldl&#x27;</a></li>
+                    
+                    <li><a href="#v:foldl1">foldl1</a></li>
+                    
+                    <li><a href="#v:foldl1&#x27;">foldl1&#x27;</a></li>
+                    
+                    <li><a href="#v:foldr">foldr</a></li>
+                    
+                    <li><a href="#v:foldr&#x27;">foldr&#x27;</a></li>
+                    
+                    <li><a href="#v:foldr1">foldr1</a></li>
+                    
+                    <li><a href="#v:foldr1&#x27;">foldr1&#x27;</a></li>
+                    
+                    <li><a href="#v:ifoldl">ifoldl</a></li>
+                    
+                    <li><a href="#v:ifoldl&#x27;">ifoldl&#x27;</a></li>
+                    
+                    <li><a href="#v:ifoldr">ifoldr</a></li>
+                    
+                    <li><a href="#v:ifoldr&#x27;">ifoldr&#x27;</a></li>
+                    
+                    <li><a href="#v:all">all</a></li>
+                    
+                    <li><a href="#v:any">any</a></li>
+                    
+                    <li><a href="#v:sum">sum</a></li>
+                    
+                    <li><a href="#v:product">product</a></li>
+                    
+                    <li><a href="#v:maximum">maximum</a></li>
+                    
+                    <li><a href="#v:minimum">minimum</a></li>
+                    
+                    <li><a href="#v:maximumBy">maximumBy</a></li>
+                    
+                    <li><a href="#v:minimumBy">minimumBy</a></li>
+                    
+                    <li><a href="#v:maxIndex">maxIndex</a></li>
+                    
+                    <li><a href="#v:minIndex">minIndex</a></li>
+                    
+                    <li><a href="#v:prescanl">prescanl</a></li>
+                    
+                    <li><a href="#v:prescanl&#x27;">prescanl&#x27;</a></li>
+                    
+                    <li><a href="#v:postscanl">postscanl</a></li>
+                    
+                    <li><a href="#v:postscanl&#x27;">postscanl&#x27;</a></li>
+                    
+                    <li><a href="#v:scanl">scanl</a></li>
+                    
+                    <li><a href="#v:scanl&#x27;">scanl&#x27;</a></li>
+                    
+                    <li><a href="#v:scanl1">scanl1</a></li>
+                    
+                    <li><a href="#v:scanl1&#x27;">scanl1&#x27;</a></li>
+                    
+                    <li><a href="#v:prescanr">prescanr</a></li>
+                    
+                    <li><a href="#v:prescanr&#x27;">prescanr&#x27;</a></li>
+                    
+                    <li><a href="#v:postscanr">postscanr</a></li>
+                    
+                    <li><a href="#v:postscanr&#x27;">postscanr&#x27;</a></li>
+                    
+                    <li><a href="#v:scanr">scanr</a></li>
+                    
+                    <li><a href="#v:scanr&#x27;">scanr&#x27;</a></li>
+                    
+                    <li><a href="#v:scanr1">scanr1</a></li>
+                    
+                    <li><a href="#v:scanr1&#x27;">scanr1&#x27;</a></li>
+                    
+                    <li><a href="#v:toList">toList</a></li>
+                    
+                    <li><a href="#v:convert">convert</a></li>
+                    
+                    <li><a href="#v:new">new</a></li>
+                    
+                    <li><a href="#v:newWith">newWith</a></li>
+                    
+                    <li><a href="#v:read">read</a></li>
+                    
+                    <li><a href="#v:write">write</a></li>
+                    
+                    <li><a href="#v:modify">modify</a></li>
+                    
+                    <li><a href="#v:swap">swap</a></li>
+                    
+                    <li><a href="#v:grow">grow</a></li>
+                    
+                    <li><a href="#v:freeze">freeze</a></li>
+                    
+                    <li><a href="#v:thaw">thaw</a></li>
+                    
+                    <li><a href="#v:copy">copy</a></li>
+                    
+                    <li><a href="#v:unsafeFreeze">unsafeFreeze</a></li>
+                    
+                    <li><a href="#v:unsafeThaw">unsafeThaw</a></li>
+                    
+                    <li><a href="#v:sort">sort</a></li>
+                    
+                    <li><a href="#v:sortBy">sortBy</a></li>
+                    
+                    <li><a href="#v:sortOn">sortOn</a></li>
+                    
+                </ul>
+            </li>
+            
+            
+        </ul>
+    </nav>
+</aside>
+
+
+    <div class="search-modal" id="search-modal" hidden>
+        <div class="search-modal-content">
+            <div class="search-modal__header">
+                <span class="search-modal__dot"></span>
+                <span class="search-modal__dot"></span>
+                <span class="search-modal__dot"></span>
+                <span class="search-modal__title">Search</span>
+            </div>
+            <input type="text" id="search-input" placeholder="Type to search...">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+</body>
+</html>

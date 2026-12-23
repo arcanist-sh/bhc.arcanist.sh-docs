@@ -1,0 +1,3322 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BHC.Data.IntMap - BHC Documentation</title>
+    <link rel="stylesheet" href="&#x2F;bhc&#x2F;api/css/style.css">
+    <script defer src="&#x2F;bhc&#x2F;api/js/main.js"></script>
+</head>
+<body>
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <a href="&#x2F;bhc&#x2F;api/" class="logo">BHC</a>
+            <div class="header-controls">
+                
+                <div class="version-select">
+                    <select id="version-select" aria-label="Select version">
+                        <option value="main" selected>main</option>
+                        
+                    </select>
+                </div>
+                
+                <button class="theme-toggle" aria-label="Toggle dark mode">
+                    <span class="icon-sun">☀</span>
+                    <span class="icon-moon">☾</span>
+                </button>
+            </div>
+        </div>
+        <div class="search-box">
+            <input type="text" id="search" placeholder="Search (/)..." aria-label="Search">
+        </div>
+        
+<nav class="nav-tree">
+    <h3>Modules</h3>
+    <ul>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Accum.html">Control.Monad.Trans.Accum</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Except.html">Control.Monad.Trans.Except</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-State.html">Control.Monad.Trans.State</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Cont.html">Control.Monad.Trans.Cont</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Class.html">Control.Monad.Trans.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer.html">Control.Monad.Trans.Writer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS-CPS.html">Control.Monad.Trans.RWS.CPS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS-Lazy.html">Control.Monad.Trans.RWS.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS-Strict.html">Control.Monad.Trans.RWS.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Select.html">Control.Monad.Trans.Select</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Reader.html">Control.Monad.Trans.Reader</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Maybe.html">Control.Monad.Trans.Maybe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-State-Lazy.html">Control.Monad.Trans.State.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-State-Strict.html">Control.Monad.Trans.State.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS.html">Control.Monad.Trans.RWS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Identity.html">Control.Monad.Trans.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer-CPS.html">Control.Monad.Trans.Writer.CPS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer-Lazy.html">Control.Monad.Trans.Writer.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer-Strict.html">Control.Monad.Trans.Writer.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Reader-Class.html">Control.Monad.Reader.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans.html">Control.Monad.Trans</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Except.html">Control.Monad.Except</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-State.html">Control.Monad.State</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Cont.html">Control.Monad.Cont</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Writer.html">Control.Monad.Writer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-RWS-Strict.html">Control.Monad.RWS.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Reader.html">Control.Monad.Reader</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-State-Class.html">Control.Monad.State.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-State-Strict.html">Control.Monad.State.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-RWS.html">Control.Monad.RWS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Identity.html">Control.Monad.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Writer-Class.html">Control.Monad.Writer.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Writer-Strict.html">Control.Monad.Writer.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Error-Class.html">Control.Monad.Error.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-IO-Class.html">Control.Monad.IO.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Constant.html">Data.Functor.Constant</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Identity.html">Data.Functor.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Trans.html">BHC.Control.Monad.Trans</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Except.html">BHC.Control.Monad.Except</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-State.html">BHC.Control.Monad.State</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Cont.html">BHC.Control.Monad.Cont</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Writer.html">BHC.Control.Monad.Writer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Reader.html">BHC.Control.Monad.Reader</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Maybe.html">BHC.Control.Monad.Maybe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-RWS.html">BHC.Control.Monad.RWS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Identity.html">BHC.Control.Monad.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Einsum.html">BHC.Numeric.Einsum</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Tensor-Shaped.html">BHC.Numeric.Tensor.Shaped</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Vector.html">BHC.Numeric.Vector</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-BLAS.html">BHC.Numeric.BLAS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-SIMD.html">BHC.Numeric.SIMD</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Tensor.html">BHC.Numeric.Tensor</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Sparse.html">BHC.Numeric.Sparse</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Grad.html">BHC.Numeric.Grad</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Process.html">BHC.System.Process</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-FilePath.html">BHC.System.FilePath</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Directory.html">BHC.System.Directory</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Exit.html">BHC.System.Exit</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Environment.html">BHC.System.Environment</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-IO.html">BHC.System.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Numeric-Natural.html">Numeric.Natural</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Lift.html">Control.Monad.Lift</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Fix.html">Control.Monad.Fix</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST.html">Control.Monad.ST</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Lazy.html">Control.Monad.ST.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Strict.html">Control.Monad.ST.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Unsafe.html">Control.Monad.ST.Unsafe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Internal.html">Control.Monad.ST.Internal</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Applicative-Wrapped.html">Control.Applicative.Wrapped</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Applicative-ZipList.html">Control.Applicative.ZipList</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Async.html">Control.Exception.Async</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Catches.html">Control.Exception.Catches</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Masking.html">Control.Exception.Masking</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Assert.html">Control.Exception.Assert</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-DeepSeq-Lifted.html">Control.DeepSeq.Lifted</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-Yield.html">Control.Concurrent.Yield</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Text-ParserCombinators-ReadP.html">Text.ParserCombinators.ReadP</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Text-ParserCombinators-ReadPrec.html">Text.ParserCombinators.ReadPrec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Text-Read-Lex.html">Text.Read.Lex</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-C-Types.html">Foreign.C.Types</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-C-ConstPtr.html">Foreign.C.ConstPtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-Marshal-Utils.html">Foreign.Marshal.Utils</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-Marshal-Array.html">Foreign.Marshal.Array</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-ForeignPtr.html">Foreign.ForeignPtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-ForeignPtr-Unsafe.html">Foreign.ForeignPtr.Unsafe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-StablePtr.html">Foreign.StablePtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-PrimState.html">GHC.PrimState</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Types-Spec.html">GHC.Types.Spec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Stack-SrcLoc.html">GHC.Stack.SrcLoc</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Foreign.html">GHC.Foreign</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Fingerprint.html">GHC.Fingerprint</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Show-Prec.html">GHC.Show.Prec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IORef-Atomic.html">GHC.IORef.Atomic</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IsList.html">GHC.IsList</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-PrimOps.html">GHC.PrimOps</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-RuntimeRep.html">GHC.RuntimeRep</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Num-Natural.html">GHC.Num.Natural</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Num-Integer-View.html">GHC.Num.Integer.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Num-BigNat.html">GHC.Num.BigNat</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-ForeignPtr.html">GHC.ForeignPtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Read-Prec.html">GHC.Read.Prec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-ST.html">GHC.ST</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO.html">GHC.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Conc-Fork.html">GHC.Conc.Fork</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Conc-Sync.html">GHC.Conc.Sync</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Fingerprint-Type.html">GHC.Fingerprint.Type</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Generics.html">GHC.Generics</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Buffer.html">GHC.IO.Buffer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-Types.html">GHC.IO.Encoding.Types</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-UTF8.html">GHC.IO.Encoding.UTF8</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-Failure.html">GHC.IO.Encoding.Failure</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-UTF16.html">GHC.IO.Encoding.UTF16</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding.html">GHC.IO.Encoding</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Unmask.html">GHC.IO.Unmask</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/System-Mem-StableName.html">System.Mem.StableName</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/System-IO-Fix.html">System.IO.Fix</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Tuple-Solo.html">Data.Tuple.Solo</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Const.html">Data.Functor.Const</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Product.html">Data.Functor.Product</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Sum.html">Data.Functor.Sum</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Classes.html">Data.Functor.Classes</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Compose.html">Data.Functor.Compose</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Ix.html">Data.Ix</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Semigroup.html">Data.Semigroup</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-STRef.html">Data.STRef</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Word-ByteSwap.html">Data.Word.ByteSwap</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Complex.html">Data.Complex</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Proxy.html">Data.Proxy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Fixed.html">Data.Fixed</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Void.html">Data.Void</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Tree.html">Data.Tree</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Monoid.html">Data.Monoid</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Ord-Down.html">Data.Ord.Down</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Bifoldable.html">Data.Bifoldable</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array.html">Data.Array</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Bits-Sized.html">Data.Bits.Sized</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Semigroup-Idempotent.html">Data.Semigroup.Idempotent</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Semigroup-Internal.html">Data.Semigroup.Internal</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Data-Rep.html">Data.Data.Rep</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Bifunctor.html">Data.Bifunctor</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array-IArray.html">Data.Array.IArray</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array-Byte.html">Data.Array.Byte</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array-Unboxed.html">Data.Array.Unboxed</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Type-Coercion.html">Data.Type.Coercion</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Category.html">BHC.Control.Category</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Arrow.html">BHC.Control.Arrow</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Exception.html">BHC.Control.Exception</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Applicative.html">BHC.Control.Applicative</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad.html">BHC.Control.Monad</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Char.html">BHC.Data.Char</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Ord.html">BHC.Data.Ord</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Either.html">BHC.Data.Either</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Function.html">BHC.Data.Function</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Tuple.html">BHC.Data.Tuple</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Maybe.html">BHC.Data.Maybe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-String.html">BHC.Data.String</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-List.html">BHC.Data.List</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Type-Reflection-Unsafe.html">Type.Reflection.Unsafe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Type-Reflection.html">Type.Reflection</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-JSON.html">BHC.Data.JSON</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Random.html">BHC.Data.Random</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Time.html">BHC.Data.Time</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Internal-View.html">Data.ByteString.Internal.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Short-View.html">Data.ByteString.Short.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Builder-Extra.html">Data.ByteString.Builder.Extra</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Builder-Prim.html">Data.ByteString.Builder.Prim</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Text-Internal-View.html">Data.Text.Internal.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Text-Lazy-Chunks.html">Data.Text.Lazy.Chunks</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Text-Array.html">Data.Text.Array</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text.html">BHC.Data.Text</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString.html">BHC.Data.ByteString</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString-Char8.html">BHC.Data.ByteString.Char8</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString-Lazy.html">BHC.Data.ByteString.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString-Builder.html">BHC.Data.ByteString.Builder</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Lazy-Encoding.html">BHC.Data.Text.Lazy.Encoding</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Lazy-IO.html">BHC.Data.Text.Lazy.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Lazy.html">BHC.Data.Text.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Encoding.html">BHC.Data.Text.Encoding</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-IO.html">BHC.Data.Text.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-STM.html">Control.Monad.STM</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-STM-Internal.html">Control.Monad.STM.Internal</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM.html">Control.Concurrent.STM</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TVar.html">Control.Concurrent.STM.TVar</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TMVar.html">Control.Concurrent.STM.TMVar</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TBQueue.html">Control.Concurrent.STM.TBQueue</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TChan.html">Control.Concurrent.STM.TChan</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TSem.html">Control.Concurrent.STM.TSem</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TQueue.html">Control.Concurrent.STM.TQueue</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Concurrent-Scope.html">BHC.Control.Concurrent.Scope</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Concurrent-STM.html">BHC.Control.Concurrent.STM</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-IntSet-Folds.html">Data.IntSet.Folds</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Set.html">BHC.Data.Set</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Map.html">BHC.Data.Map</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Sequence.html">BHC.Data.Sequence</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-IntSet.html">BHC.Data.IntSet</a>
+        </li>
+        
+        <li class="active">
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-IntMap.html">BHC.Data.IntMap</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-FFI.html">H26.FFI</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Text.html">H26.Text</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Vector.html">H26.Vector</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-BLAS.html">H26.BLAS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Concurrency.html">H26.Concurrency</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Numeric.html">H26.Numeric</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-JSON.html">H26.JSON</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Prelude.html">H26.Prelude</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Tensor.html">H26.Tensor</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Bytes.html">H26.Bytes</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Random.html">H26.Random</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Time.html">H26.Time</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Prelude.html">BHC.Prelude</a>
+        </li>
+        
+    </ul>
+</nav>
+
+    </nav>
+
+    <main class="content">
+        
+<article class="module-page">
+    <!-- Module Header Frame -->
+    <div class="page-header">
+        <div class="page-header__bar">
+            <span class="page-header__label">Module</span>
+            
+            <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs" class="source-link" title="View source">
+                <span class="source-icon">{ }</span>
+                <span class="source-path">stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs</span>
+            </a>
+            
+            
+        </div>
+        <div class="page-header__content">
+            <h1>BHC.Data.IntMap</h1>
+            
+            <div class="module-doc">
+                Operation | Time Complexity |
+-----------|-----------------|
+lookup    | O(min(n, W))    |
+insert    | O(min(n, W))    |
+delete    | O(min(n, W))    |
+union     | O(n + m)        |
+            </div>
+            
+        </div>
+    </div>
+
+    
+    <!-- Types Section Frame -->
+    <div id="types" class="decl-section">
+        <div class="decl-section__header">
+            <span class="decl-section__label">Types</span>
+        </div>
+        <div class="decl-section__content">
+            
+            <div id="t:IntMap" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">data IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L184" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:IntMap" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>Nil</code>
+                        
+                    </div>
+                    
+                    <div class="constructor">
+                        <code>Tip !Key !a</code>
+                        
+                    </div>
+                    
+                    <div class="constructor">
+                        <code>Bin !Prefix !Mask !(IntMap a) !(IntMap a)</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    A map from <a href="#Int">Int</a> keys to values.
+                </div>
+                
+            </div>
+            
+            <div id="t:Key" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type Key = Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L193" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:Key" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="t:Prefix" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type Prefix = Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L194" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:Prefix" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="t:Mask" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type Mask = Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L195" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:Mask" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+        </div>
+    </div>
+    
+
+    
+
+    
+    <!-- Functions Section Frame -->
+    <div id="functions" class="decl-section">
+        <div class="decl-section__header">
+            <span class="decl-section__label">Functions</span>
+        </div>
+        <div class="decl-section__content">
+            
+            <div id="v:empty" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">empty :: IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L229" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:empty" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    The empty map.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:singleton" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">singleton :: Key -&gt; a -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L236" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:singleton" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    A map with a single element.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:fromList" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">fromList :: [(Key, a)] -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L245" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:fromList" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Build a map from a list of key/value pairs.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:fromListWith" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">fromListWith :: (a -&gt; a -&gt; a) -&gt; [(Key, a)] -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L249" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:fromListWith" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Build a map from a list with a combining function.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:fromListWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">fromListWithKey :: (Key -&gt; a -&gt; a -&gt; a) -&gt; [(Key, a)] -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L253" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:fromListWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Build a map from a list with a combining function.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:fromAscList" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">fromAscList :: [(Key, a)] -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L257" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:fromAscList" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Build a map from an ascending list.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:fromDistinctAscList" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">fromDistinctAscList :: [(Key, a)] -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L261" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:fromDistinctAscList" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Build a map from an ascending list of distinct keys.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:insert" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">insert :: Key -&gt; a -&gt; (IntMap a) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L271" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:insert" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Insert a new key/value pair.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:insertWith" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">insertWith :: (a -&gt; a -&gt; a) -&gt; Key -&gt; a -&gt; (IntMap a) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L275" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:insertWith" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Insert with a combining function.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:insertWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">insertWithKey :: (Key -&gt; a -&gt; a -&gt; a) -&gt; Key -&gt; a -&gt; (IntMap a) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L279" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:insertWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Insert with a combining function that has access to the key.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:insertLookupWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">insertLookupWithKey :: (Key -&gt; a -&gt; a -&gt; a) -&gt; Key -&gt; a -&gt; (IntMap a) -&gt; (Maybe a, IntMap a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L291" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:insertLookupWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Insert with a combining function, also returning the old value if present.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:delete" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">delete :: Key -&gt; (IntMap a) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L309" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:delete" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Delete a key from the map.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:adjust" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">adjust :: (a -&gt; a) -&gt; Key -&gt; (IntMap a) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L321" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:adjust" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Adjust a value at a specific key.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:adjustWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">adjustWithKey :: (Key -&gt; a -&gt; a) -&gt; Key -&gt; (IntMap a) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L325" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:adjustWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Adjust a value with access to the key.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:update" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">update :: (a -&gt; Maybe a) -&gt; Key -&gt; (IntMap a) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L329" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:update" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Update a value at a specific key.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:updateWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">updateWithKey :: (Key -&gt; a -&gt; Maybe a) -&gt; Key -&gt; (IntMap a) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L333" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:updateWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Update with access to the key.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:updateLookupWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">updateLookupWithKey :: (Key -&gt; a -&gt; Maybe a) -&gt; Key -&gt; (IntMap a) -&gt; (Maybe a, IntMap a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L347" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:updateLookupWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Update with access to the key, also returning the old value.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:alter" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">alter :: ((Maybe a) -&gt; Maybe a) -&gt; Key -&gt; (IntMap a) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L363" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:alter" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Alter a value at a key.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:alterF" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">alterF :: (Functor f) =&gt; ((Maybe a) -&gt; f (Maybe a)) -&gt; Key -&gt; (IntMap a) -&gt; f (IntMap a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L383" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:alterF" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Alter with a functor.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:lookup" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">lookup :: Key -&gt; (IntMap a) -&gt; Maybe a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L393" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:lookup" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Lookup a value at a key.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:!?" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">!? :: (IntMap a) -&gt; Key -&gt; Maybe a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L404" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:!?" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Lookup operator.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:!" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">! :: (IntMap a) -&gt; Key -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L407" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:!" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Lookup operator that throws on missing key.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:m" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">m :: </code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L408" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:m" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:findWithDefault" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">findWithDefault :: a -&gt; Key -&gt; (IntMap a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L412" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:findWithDefault" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Lookup with a default value.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:member" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">member :: Key -&gt; (IntMap a) -&gt; Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L416" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:member" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Is the key a member of the map?
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:notMember" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">notMember :: Key -&gt; (IntMap a) -&gt; Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L422" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:notMember" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Is the key not a member of the map?
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:null" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">null :: (IntMap a) -&gt; Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L426" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:null" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Is the map empty?
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:size" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">size :: (IntMap a) -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L431" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:size" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Number of elements in the map.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:union" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">union :: (IntMap a) -&gt; (IntMap a) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L443" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:union" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Left-biased union.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:unionWith" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">unionWith :: (a -&gt; a -&gt; a) -&gt; (IntMap a) -&gt; (IntMap a) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L447" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:unionWith" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Union with a combining function.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:unionWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">unionWithKey :: (Key -&gt; a -&gt; a -&gt; a) -&gt; (IntMap a) -&gt; (IntMap a) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L451" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:unionWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Union with a combining function.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:unions" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">unions :: [IntMap a] -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L473" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:unions" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Union of a list of maps.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:unionsWith" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">unionsWith :: (a -&gt; a -&gt; a) -&gt; [IntMap a] -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L477" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:unionsWith" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Union of a list with a combining function.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:difference" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">difference :: (IntMap a) -&gt; (IntMap b) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L481" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:difference" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Difference of two maps.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:differenceWith" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">differenceWith :: (a -&gt; b -&gt; Maybe a) -&gt; (IntMap a) -&gt; (IntMap b) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L485" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:differenceWith" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Difference with a combining function.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:differenceWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">differenceWithKey :: (Key -&gt; a -&gt; b -&gt; Maybe a) -&gt; (IntMap a) -&gt; (IntMap b) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L489" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:differenceWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Difference with a combining function.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:intersection" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">intersection :: (IntMap a) -&gt; (IntMap b) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L515" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:intersection" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Intersection of two maps.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:intersectionWith" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">intersectionWith :: (a -&gt; b -&gt; c) -&gt; (IntMap a) -&gt; (IntMap b) -&gt; IntMap c</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L519" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:intersectionWith" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Intersection with a combining function.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:intersectionWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">intersectionWithKey :: (Key -&gt; a -&gt; b -&gt; c) -&gt; (IntMap a) -&gt; (IntMap b) -&gt; IntMap c</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L523" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:intersectionWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Intersection with a combining function.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:map" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">map :: (a -&gt; b) -&gt; (IntMap a) -&gt; IntMap b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L553" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:map" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Map a function over values.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:mapWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">mapWithKey :: (Key -&gt; a -&gt; b) -&gt; (IntMap a) -&gt; IntMap b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L557" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:mapWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Map with access to the key.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:traverseWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">traverseWithKey :: (Applicative f) =&gt; (Key -&gt; a -&gt; f b) -&gt; (IntMap a) -&gt; f (IntMap b)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L564" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:traverseWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Traverse with access to keys.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:mapAccum" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">mapAccum :: (a -&gt; b -&gt; (a, c)) -&gt; a -&gt; (IntMap b) -&gt; (a, IntMap c)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L571" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:mapAccum" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Map with an accumulator.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:mapAccumWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">mapAccumWithKey :: (a -&gt; Key -&gt; b -&gt; (a, c)) -&gt; a -&gt; (IntMap b) -&gt; (a, IntMap c)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L575" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:mapAccumWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Map with an accumulator and key access.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:mapAccumRWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">mapAccumRWithKey :: (a -&gt; Key -&gt; b -&gt; (a, c)) -&gt; a -&gt; (IntMap b) -&gt; (a, IntMap c)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L584" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:mapAccumRWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Map accumulating right-to-left.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:foldr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">foldr :: (a -&gt; b -&gt; b) -&gt; b -&gt; (IntMap a) -&gt; b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L597" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:foldr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Lazy right fold.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:foldl" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">foldl :: (b -&gt; a -&gt; b) -&gt; b -&gt; (IntMap a) -&gt; b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L601" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:foldl" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Lazy left fold.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:foldrWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">foldrWithKey :: (Key -&gt; a -&gt; b -&gt; b) -&gt; b -&gt; (IntMap a) -&gt; b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L605" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:foldrWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Lazy right fold with key.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:foldlWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">foldlWithKey :: (b -&gt; Key -&gt; a -&gt; b) -&gt; b -&gt; (IntMap a) -&gt; b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L612" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:foldlWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Lazy left fold with key.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:foldMapWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">foldMapWithKey :: (Monoid m) =&gt; (Key -&gt; a -&gt; m) -&gt; (IntMap a) -&gt; m</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L619" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:foldMapWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Fold to a monoid with key.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:foldr&#x27;" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">foldr&#x27; :: (a -&gt; b -&gt; b) -&gt; b -&gt; (IntMap a) -&gt; b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L623" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:foldr&#x27;" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Strict right fold.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:foldl&#x27;" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">foldl&#x27; :: (b -&gt; a -&gt; b) -&gt; b -&gt; (IntMap a) -&gt; b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L627" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:foldl&#x27;" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Strict left fold.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:foldrWithKey&#x27;" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">foldrWithKey&#x27; :: (Key -&gt; a -&gt; b -&gt; b) -&gt; b -&gt; (IntMap a) -&gt; b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L631" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:foldrWithKey&#x27;" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Strict right fold with key.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:foldlWithKey&#x27;" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">foldlWithKey&#x27; :: (b -&gt; Key -&gt; a -&gt; b) -&gt; b -&gt; (IntMap a) -&gt; b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L639" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:foldlWithKey&#x27;" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Strict left fold with key.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:elems" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">elems :: (IntMap a) -&gt; [a]</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L651" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:elems" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    All values in ascending key order.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:keys" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">keys :: (IntMap a) -&gt; [Key]</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L655" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:keys" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    All keys in ascending order.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:assocs" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">assocs :: (IntMap a) -&gt; [(Key, a)]</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L659" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:assocs" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    All key/value pairs in ascending key order.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:keysSet" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">keysSet :: (IntMap a) -&gt; IntSet.IntSet</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L663" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:keysSet" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Convert keys to an IntSet.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:toList" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">toList :: (IntMap a) -&gt; [(Key, a)]</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L667" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:toList" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Convert to a list.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:toAscList" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">toAscList :: (IntMap a) -&gt; [(Key, a)]</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L671" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:toAscList" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Convert to an ascending list.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:toDescList" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">toDescList :: (IntMap a) -&gt; [(Key, a)]</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L675" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:toDescList" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Convert to a descending list.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:filter" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">filter :: (a -&gt; Bool) -&gt; (IntMap a) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L683" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:filter" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Filter values satisfying a predicate.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:filterWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">filterWithKey :: (Key -&gt; a -&gt; Bool) -&gt; (IntMap a) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L687" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:filterWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Filter with key access.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:restrictKeys" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">restrictKeys :: (IntMap a) -&gt; IntSet.IntSet -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L696" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:restrictKeys" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Restrict to keys in a set.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:withoutKeys" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">withoutKeys :: (IntMap a) -&gt; IntSet.IntSet -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L700" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:withoutKeys" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Remove keys in a set.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:partition" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">partition :: (a -&gt; Bool) -&gt; (IntMap a) -&gt; (IntMap a, IntMap a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L704" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:partition" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Partition by a predicate.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:partitionWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">partitionWithKey :: (Key -&gt; a -&gt; Bool) -&gt; (IntMap a) -&gt; (IntMap a, IntMap a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L708" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:partitionWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Partition with key access.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:mapMaybe" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">mapMaybe :: (a -&gt; Maybe b) -&gt; (IntMap a) -&gt; IntMap b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L712" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:mapMaybe" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Map and collect Just results.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:mapMaybeWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">mapMaybeWithKey :: (Key -&gt; a -&gt; Maybe b) -&gt; (IntMap a) -&gt; IntMap b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L716" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:mapMaybeWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Map and collect Just results with key access.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:mapEither" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">mapEither :: (a -&gt; Either b c) -&gt; (IntMap a) -&gt; (IntMap b, IntMap c)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L725" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:mapEither" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Map and partition by Left/Right.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:mapEitherWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">mapEitherWithKey :: (Key -&gt; a -&gt; Either b c) -&gt; (IntMap a) -&gt; (IntMap b, IntMap c)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L729" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:mapEitherWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Map and partition with key access.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:isSubmapOf" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">isSubmapOf :: (Eq a) =&gt; (IntMap a) -&gt; (IntMap a) -&gt; Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L738" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:isSubmapOf" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Is the first map a submap of the second?
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:isSubmapOfBy" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">isSubmapOfBy :: (a -&gt; b -&gt; Bool) -&gt; (IntMap a) -&gt; (IntMap b) -&gt; Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L742" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:isSubmapOfBy" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Submap with custom equality.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:isProperSubmapOf" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">isProperSubmapOf :: (Eq a) =&gt; (IntMap a) -&gt; (IntMap a) -&gt; Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L758" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:isProperSubmapOf" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Is the first map a proper submap of the second?
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:isProperSubmapOfBy" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">isProperSubmapOfBy :: (a -&gt; b -&gt; Bool) -&gt; (IntMap a) -&gt; (IntMap b) -&gt; Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L762" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:isProperSubmapOfBy" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Proper submap with custom equality.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:lookupMin" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">lookupMin :: (IntMap a) -&gt; Maybe (Key, a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L770" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:lookupMin" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Lookup minimum key and value.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:lookupMax" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">lookupMax :: (IntMap a) -&gt; Maybe (Key, a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L776" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:lookupMax" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Lookup maximum key and value.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:findMin" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">findMin :: (IntMap a) -&gt; (Key, a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L782" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:findMin" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Find minimum (partial).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:findMax" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">findMax :: (IntMap a) -&gt; (Key, a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L786" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:findMax" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Find maximum (partial).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:deleteMin" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">deleteMin :: (IntMap a) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L790" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:deleteMin" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Delete minimum.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:deleteMax" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">deleteMax :: (IntMap a) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L794" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:deleteMax" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Delete maximum.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:deleteFindMin" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">deleteFindMin :: (IntMap a) -&gt; ((Key, a), IntMap a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L798" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:deleteFindMin" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Delete and return minimum.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:deleteFindMax" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">deleteFindMax :: (IntMap a) -&gt; ((Key, a), IntMap a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L804" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:deleteFindMax" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Delete and return maximum.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:updateMin" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">updateMin :: (a -&gt; Maybe a) -&gt; (IntMap a) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L810" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:updateMin" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Update minimum value.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:updateMax" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">updateMax :: (a -&gt; Maybe a) -&gt; (IntMap a) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L814" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:updateMax" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Update maximum value.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:updateMinWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">updateMinWithKey :: (Key -&gt; a -&gt; Maybe a) -&gt; (IntMap a) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L818" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:updateMinWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Update minimum with key.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:updateMaxWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">updateMaxWithKey :: (Key -&gt; a -&gt; Maybe a) -&gt; (IntMap a) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L827" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:updateMaxWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Update maximum with key.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:minView" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">minView :: (IntMap a) -&gt; Maybe (a, IntMap a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L836" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:minView" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    View with minimum removed.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:maxView" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">maxView :: (IntMap a) -&gt; Maybe (a, IntMap a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L840" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:maxView" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    View with maximum removed.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:minViewWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">minViewWithKey :: (IntMap a) -&gt; Maybe ((Key, a), IntMap a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L844" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:minViewWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    View with minimum key/value removed.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:maxViewWithKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">maxViewWithKey :: (IntMap a) -&gt; Maybe ((Key, a), IntMap a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L853" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:maxViewWithKey" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    View with maximum key/value removed.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:split" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">split :: Key -&gt; (IntMap a) -&gt; (IntMap a, IntMap a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L866" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:split" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Split at a key.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:splitLookup" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">splitLookup :: Key -&gt; (IntMap a) -&gt; (IntMap a, Maybe a, IntMap a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L871" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:splitLookup" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Split at a key, also returning the value if present.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:splitRoot" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">splitRoot :: (IntMap a) -&gt; [IntMap a]</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L886" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:splitRoot" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Decompose into pieces based on structure.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:link" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">link :: Prefix -&gt; (IntMap a) -&gt; Prefix -&gt; (IntMap a) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L896" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:link" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Link two disjoint trees.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:bin" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">bin :: Prefix -&gt; Mask -&gt; (IntMap a) -&gt; (IntMap a) -&gt; IntMap a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L905" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:bin" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Smart constructor.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:zero" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">zero :: Key -&gt; Mask -&gt; Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L911" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:zero" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Check if bit is zero.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:nomatch" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">nomatch :: Key -&gt; Prefix -&gt; Mask -&gt; Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L915" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:nomatch" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Check for match with prefix.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:match" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">match :: Key -&gt; Prefix -&gt; Mask -&gt; Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L919" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:match" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Check for match.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:mask" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">mask :: Key -&gt; Mask -&gt; Prefix</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L923" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:mask" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Get prefix.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:shorter" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">shorter :: Mask -&gt; Mask -&gt; Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L927" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:shorter" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Is the first mask shorter (higher bit)?
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:branchMask" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">branchMask :: Prefix -&gt; Prefix -&gt; Mask</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L931" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:branchMask" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Find branching bit.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:highestBitMask" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">highestBitMask :: Int -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L935" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:highestBitMask" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Get highest set bit as mask.
+                </div>
+                
+                
+            </div>
+            
+        </div>
+    </div>
+    
+
+    
+    <!-- Instances Section Frame -->
+    <div id="instances" class="decl-section">
+        <div class="decl-section__header">
+            <span class="decl-section__label">Instances</span>
+        </div>
+        <div class="decl-section__content">
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show a => Show (IntMap a)</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L197" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Functor IntMap</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L201" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Foldable IntMap</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L204" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Traversable IntMap</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L210" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Semigroup (IntMap a)</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L213" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Monoid (IntMap a)</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-containers&#x2F;hs&#x2F;BHC&#x2F;Data&#x2F;IntMap.hs#L216" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+        </div>
+    </div>
+    
+</article>
+
+    </main>
+
+    
+<!-- Right sidebar: On this page -->
+<aside class="toc-sidebar" id="toc-sidebar">
+    <div class="toc-header">
+        <span class="toc-label">On this page</span>
+        <button class="toc-toggle" id="toc-toggle" aria-label="Toggle table of contents">
+            <span class="toc-toggle-icon">▼</span>
+        </button>
+    </div>
+    <nav class="toc-content" id="toc-content">
+        <ul class="toc-list">
+            
+            <li class="toc-section">
+                <a href="#types" class="toc-section-link">Types</a>
+                <ul class="toc-items">
+                    
+                    <li><a href="#t:IntMap">IntMap</a></li>
+                    
+                    <li><a href="#t:Key">Key</a></li>
+                    
+                    <li><a href="#t:Prefix">Prefix</a></li>
+                    
+                    <li><a href="#t:Mask">Mask</a></li>
+                    
+                </ul>
+            </li>
+            
+            
+            
+            <li class="toc-section">
+                <a href="#functions" class="toc-section-link">Functions</a>
+                <ul class="toc-items">
+                    
+                    <li><a href="#v:empty">empty</a></li>
+                    
+                    <li><a href="#v:singleton">singleton</a></li>
+                    
+                    <li><a href="#v:fromList">fromList</a></li>
+                    
+                    <li><a href="#v:fromListWith">fromListWith</a></li>
+                    
+                    <li><a href="#v:fromListWithKey">fromListWithKey</a></li>
+                    
+                    <li><a href="#v:fromAscList">fromAscList</a></li>
+                    
+                    <li><a href="#v:fromDistinctAscList">fromDistinctAscList</a></li>
+                    
+                    <li><a href="#v:insert">insert</a></li>
+                    
+                    <li><a href="#v:insertWith">insertWith</a></li>
+                    
+                    <li><a href="#v:insertWithKey">insertWithKey</a></li>
+                    
+                    <li><a href="#v:insertLookupWithKey">insertLookupWithKey</a></li>
+                    
+                    <li><a href="#v:delete">delete</a></li>
+                    
+                    <li><a href="#v:adjust">adjust</a></li>
+                    
+                    <li><a href="#v:adjustWithKey">adjustWithKey</a></li>
+                    
+                    <li><a href="#v:update">update</a></li>
+                    
+                    <li><a href="#v:updateWithKey">updateWithKey</a></li>
+                    
+                    <li><a href="#v:updateLookupWithKey">updateLookupWithKey</a></li>
+                    
+                    <li><a href="#v:alter">alter</a></li>
+                    
+                    <li><a href="#v:alterF">alterF</a></li>
+                    
+                    <li><a href="#v:lookup">lookup</a></li>
+                    
+                    <li><a href="#v:!?">!?</a></li>
+                    
+                    <li><a href="#v:!">!</a></li>
+                    
+                    <li><a href="#v:m">m</a></li>
+                    
+                    <li><a href="#v:findWithDefault">findWithDefault</a></li>
+                    
+                    <li><a href="#v:member">member</a></li>
+                    
+                    <li><a href="#v:notMember">notMember</a></li>
+                    
+                    <li><a href="#v:null">null</a></li>
+                    
+                    <li><a href="#v:size">size</a></li>
+                    
+                    <li><a href="#v:union">union</a></li>
+                    
+                    <li><a href="#v:unionWith">unionWith</a></li>
+                    
+                    <li><a href="#v:unionWithKey">unionWithKey</a></li>
+                    
+                    <li><a href="#v:unions">unions</a></li>
+                    
+                    <li><a href="#v:unionsWith">unionsWith</a></li>
+                    
+                    <li><a href="#v:difference">difference</a></li>
+                    
+                    <li><a href="#v:differenceWith">differenceWith</a></li>
+                    
+                    <li><a href="#v:differenceWithKey">differenceWithKey</a></li>
+                    
+                    <li><a href="#v:intersection">intersection</a></li>
+                    
+                    <li><a href="#v:intersectionWith">intersectionWith</a></li>
+                    
+                    <li><a href="#v:intersectionWithKey">intersectionWithKey</a></li>
+                    
+                    <li><a href="#v:map">map</a></li>
+                    
+                    <li><a href="#v:mapWithKey">mapWithKey</a></li>
+                    
+                    <li><a href="#v:traverseWithKey">traverseWithKey</a></li>
+                    
+                    <li><a href="#v:mapAccum">mapAccum</a></li>
+                    
+                    <li><a href="#v:mapAccumWithKey">mapAccumWithKey</a></li>
+                    
+                    <li><a href="#v:mapAccumRWithKey">mapAccumRWithKey</a></li>
+                    
+                    <li><a href="#v:foldr">foldr</a></li>
+                    
+                    <li><a href="#v:foldl">foldl</a></li>
+                    
+                    <li><a href="#v:foldrWithKey">foldrWithKey</a></li>
+                    
+                    <li><a href="#v:foldlWithKey">foldlWithKey</a></li>
+                    
+                    <li><a href="#v:foldMapWithKey">foldMapWithKey</a></li>
+                    
+                    <li><a href="#v:foldr&#x27;">foldr&#x27;</a></li>
+                    
+                    <li><a href="#v:foldl&#x27;">foldl&#x27;</a></li>
+                    
+                    <li><a href="#v:foldrWithKey&#x27;">foldrWithKey&#x27;</a></li>
+                    
+                    <li><a href="#v:foldlWithKey&#x27;">foldlWithKey&#x27;</a></li>
+                    
+                    <li><a href="#v:elems">elems</a></li>
+                    
+                    <li><a href="#v:keys">keys</a></li>
+                    
+                    <li><a href="#v:assocs">assocs</a></li>
+                    
+                    <li><a href="#v:keysSet">keysSet</a></li>
+                    
+                    <li><a href="#v:toList">toList</a></li>
+                    
+                    <li><a href="#v:toAscList">toAscList</a></li>
+                    
+                    <li><a href="#v:toDescList">toDescList</a></li>
+                    
+                    <li><a href="#v:filter">filter</a></li>
+                    
+                    <li><a href="#v:filterWithKey">filterWithKey</a></li>
+                    
+                    <li><a href="#v:restrictKeys">restrictKeys</a></li>
+                    
+                    <li><a href="#v:withoutKeys">withoutKeys</a></li>
+                    
+                    <li><a href="#v:partition">partition</a></li>
+                    
+                    <li><a href="#v:partitionWithKey">partitionWithKey</a></li>
+                    
+                    <li><a href="#v:mapMaybe">mapMaybe</a></li>
+                    
+                    <li><a href="#v:mapMaybeWithKey">mapMaybeWithKey</a></li>
+                    
+                    <li><a href="#v:mapEither">mapEither</a></li>
+                    
+                    <li><a href="#v:mapEitherWithKey">mapEitherWithKey</a></li>
+                    
+                    <li><a href="#v:isSubmapOf">isSubmapOf</a></li>
+                    
+                    <li><a href="#v:isSubmapOfBy">isSubmapOfBy</a></li>
+                    
+                    <li><a href="#v:isProperSubmapOf">isProperSubmapOf</a></li>
+                    
+                    <li><a href="#v:isProperSubmapOfBy">isProperSubmapOfBy</a></li>
+                    
+                    <li><a href="#v:lookupMin">lookupMin</a></li>
+                    
+                    <li><a href="#v:lookupMax">lookupMax</a></li>
+                    
+                    <li><a href="#v:findMin">findMin</a></li>
+                    
+                    <li><a href="#v:findMax">findMax</a></li>
+                    
+                    <li><a href="#v:deleteMin">deleteMin</a></li>
+                    
+                    <li><a href="#v:deleteMax">deleteMax</a></li>
+                    
+                    <li><a href="#v:deleteFindMin">deleteFindMin</a></li>
+                    
+                    <li><a href="#v:deleteFindMax">deleteFindMax</a></li>
+                    
+                    <li><a href="#v:updateMin">updateMin</a></li>
+                    
+                    <li><a href="#v:updateMax">updateMax</a></li>
+                    
+                    <li><a href="#v:updateMinWithKey">updateMinWithKey</a></li>
+                    
+                    <li><a href="#v:updateMaxWithKey">updateMaxWithKey</a></li>
+                    
+                    <li><a href="#v:minView">minView</a></li>
+                    
+                    <li><a href="#v:maxView">maxView</a></li>
+                    
+                    <li><a href="#v:minViewWithKey">minViewWithKey</a></li>
+                    
+                    <li><a href="#v:maxViewWithKey">maxViewWithKey</a></li>
+                    
+                    <li><a href="#v:split">split</a></li>
+                    
+                    <li><a href="#v:splitLookup">splitLookup</a></li>
+                    
+                    <li><a href="#v:splitRoot">splitRoot</a></li>
+                    
+                    <li><a href="#v:link">link</a></li>
+                    
+                    <li><a href="#v:bin">bin</a></li>
+                    
+                    <li><a href="#v:zero">zero</a></li>
+                    
+                    <li><a href="#v:nomatch">nomatch</a></li>
+                    
+                    <li><a href="#v:match">match</a></li>
+                    
+                    <li><a href="#v:mask">mask</a></li>
+                    
+                    <li><a href="#v:shorter">shorter</a></li>
+                    
+                    <li><a href="#v:branchMask">branchMask</a></li>
+                    
+                    <li><a href="#v:highestBitMask">highestBitMask</a></li>
+                    
+                </ul>
+            </li>
+            
+            
+            <li class="toc-section">
+                <a href="#instances" class="toc-section-link">Instances</a>
+            </li>
+            
+        </ul>
+    </nav>
+</aside>
+
+
+    <div class="search-modal" id="search-modal" hidden>
+        <div class="search-modal-content">
+            <div class="search-modal__header">
+                <span class="search-modal__dot"></span>
+                <span class="search-modal__dot"></span>
+                <span class="search-modal__dot"></span>
+                <span class="search-modal__title">Search</span>
+            </div>
+            <input type="text" id="search-input" placeholder="Type to search...">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,3543 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H26.FFI - BHC Documentation</title>
+    <link rel="stylesheet" href="&#x2F;bhc&#x2F;api/css/style.css">
+    <script defer src="&#x2F;bhc&#x2F;api/js/main.js"></script>
+</head>
+<body>
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <a href="&#x2F;bhc&#x2F;api/" class="logo">BHC</a>
+            <div class="header-controls">
+                
+                <div class="version-select">
+                    <select id="version-select" aria-label="Select version">
+                        <option value="main" selected>main</option>
+                        
+                    </select>
+                </div>
+                
+                <button class="theme-toggle" aria-label="Toggle dark mode">
+                    <span class="icon-sun">☀</span>
+                    <span class="icon-moon">☾</span>
+                </button>
+            </div>
+        </div>
+        <div class="search-box">
+            <input type="text" id="search" placeholder="Search (/)..." aria-label="Search">
+        </div>
+        
+<nav class="nav-tree">
+    <h3>Modules</h3>
+    <ul>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Accum.html">Control.Monad.Trans.Accum</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Except.html">Control.Monad.Trans.Except</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-State.html">Control.Monad.Trans.State</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Cont.html">Control.Monad.Trans.Cont</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Class.html">Control.Monad.Trans.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer.html">Control.Monad.Trans.Writer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS-CPS.html">Control.Monad.Trans.RWS.CPS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS-Lazy.html">Control.Monad.Trans.RWS.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS-Strict.html">Control.Monad.Trans.RWS.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Select.html">Control.Monad.Trans.Select</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Reader.html">Control.Monad.Trans.Reader</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Maybe.html">Control.Monad.Trans.Maybe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-State-Lazy.html">Control.Monad.Trans.State.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-State-Strict.html">Control.Monad.Trans.State.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS.html">Control.Monad.Trans.RWS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Identity.html">Control.Monad.Trans.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer-CPS.html">Control.Monad.Trans.Writer.CPS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer-Lazy.html">Control.Monad.Trans.Writer.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer-Strict.html">Control.Monad.Trans.Writer.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Reader-Class.html">Control.Monad.Reader.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans.html">Control.Monad.Trans</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Except.html">Control.Monad.Except</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-State.html">Control.Monad.State</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Cont.html">Control.Monad.Cont</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Writer.html">Control.Monad.Writer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-RWS-Strict.html">Control.Monad.RWS.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Reader.html">Control.Monad.Reader</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-State-Class.html">Control.Monad.State.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-State-Strict.html">Control.Monad.State.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-RWS.html">Control.Monad.RWS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Identity.html">Control.Monad.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Writer-Class.html">Control.Monad.Writer.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Writer-Strict.html">Control.Monad.Writer.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Error-Class.html">Control.Monad.Error.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-IO-Class.html">Control.Monad.IO.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Constant.html">Data.Functor.Constant</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Identity.html">Data.Functor.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Trans.html">BHC.Control.Monad.Trans</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Except.html">BHC.Control.Monad.Except</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-State.html">BHC.Control.Monad.State</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Cont.html">BHC.Control.Monad.Cont</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Writer.html">BHC.Control.Monad.Writer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Reader.html">BHC.Control.Monad.Reader</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Maybe.html">BHC.Control.Monad.Maybe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-RWS.html">BHC.Control.Monad.RWS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Identity.html">BHC.Control.Monad.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Einsum.html">BHC.Numeric.Einsum</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Tensor-Shaped.html">BHC.Numeric.Tensor.Shaped</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Vector.html">BHC.Numeric.Vector</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-BLAS.html">BHC.Numeric.BLAS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-SIMD.html">BHC.Numeric.SIMD</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Tensor.html">BHC.Numeric.Tensor</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Sparse.html">BHC.Numeric.Sparse</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Grad.html">BHC.Numeric.Grad</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Process.html">BHC.System.Process</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-FilePath.html">BHC.System.FilePath</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Directory.html">BHC.System.Directory</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Exit.html">BHC.System.Exit</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Environment.html">BHC.System.Environment</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-IO.html">BHC.System.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Numeric-Natural.html">Numeric.Natural</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Lift.html">Control.Monad.Lift</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Fix.html">Control.Monad.Fix</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST.html">Control.Monad.ST</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Lazy.html">Control.Monad.ST.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Strict.html">Control.Monad.ST.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Unsafe.html">Control.Monad.ST.Unsafe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Internal.html">Control.Monad.ST.Internal</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Applicative-Wrapped.html">Control.Applicative.Wrapped</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Applicative-ZipList.html">Control.Applicative.ZipList</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Async.html">Control.Exception.Async</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Catches.html">Control.Exception.Catches</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Masking.html">Control.Exception.Masking</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Assert.html">Control.Exception.Assert</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-DeepSeq-Lifted.html">Control.DeepSeq.Lifted</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-Yield.html">Control.Concurrent.Yield</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Text-ParserCombinators-ReadP.html">Text.ParserCombinators.ReadP</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Text-ParserCombinators-ReadPrec.html">Text.ParserCombinators.ReadPrec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Text-Read-Lex.html">Text.Read.Lex</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-C-Types.html">Foreign.C.Types</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-C-ConstPtr.html">Foreign.C.ConstPtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-Marshal-Utils.html">Foreign.Marshal.Utils</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-Marshal-Array.html">Foreign.Marshal.Array</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-ForeignPtr.html">Foreign.ForeignPtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-ForeignPtr-Unsafe.html">Foreign.ForeignPtr.Unsafe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-StablePtr.html">Foreign.StablePtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-PrimState.html">GHC.PrimState</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Types-Spec.html">GHC.Types.Spec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Stack-SrcLoc.html">GHC.Stack.SrcLoc</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Foreign.html">GHC.Foreign</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Fingerprint.html">GHC.Fingerprint</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Show-Prec.html">GHC.Show.Prec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IORef-Atomic.html">GHC.IORef.Atomic</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IsList.html">GHC.IsList</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-PrimOps.html">GHC.PrimOps</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-RuntimeRep.html">GHC.RuntimeRep</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Num-Natural.html">GHC.Num.Natural</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Num-Integer-View.html">GHC.Num.Integer.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Num-BigNat.html">GHC.Num.BigNat</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-ForeignPtr.html">GHC.ForeignPtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Read-Prec.html">GHC.Read.Prec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-ST.html">GHC.ST</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO.html">GHC.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Conc-Fork.html">GHC.Conc.Fork</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Conc-Sync.html">GHC.Conc.Sync</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Fingerprint-Type.html">GHC.Fingerprint.Type</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Generics.html">GHC.Generics</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Buffer.html">GHC.IO.Buffer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-Types.html">GHC.IO.Encoding.Types</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-UTF8.html">GHC.IO.Encoding.UTF8</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-Failure.html">GHC.IO.Encoding.Failure</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-UTF16.html">GHC.IO.Encoding.UTF16</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding.html">GHC.IO.Encoding</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Unmask.html">GHC.IO.Unmask</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/System-Mem-StableName.html">System.Mem.StableName</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/System-IO-Fix.html">System.IO.Fix</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Tuple-Solo.html">Data.Tuple.Solo</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Const.html">Data.Functor.Const</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Product.html">Data.Functor.Product</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Sum.html">Data.Functor.Sum</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Classes.html">Data.Functor.Classes</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Compose.html">Data.Functor.Compose</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Ix.html">Data.Ix</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Semigroup.html">Data.Semigroup</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-STRef.html">Data.STRef</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Word-ByteSwap.html">Data.Word.ByteSwap</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Complex.html">Data.Complex</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Proxy.html">Data.Proxy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Fixed.html">Data.Fixed</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Void.html">Data.Void</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Tree.html">Data.Tree</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Monoid.html">Data.Monoid</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Ord-Down.html">Data.Ord.Down</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Bifoldable.html">Data.Bifoldable</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array.html">Data.Array</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Bits-Sized.html">Data.Bits.Sized</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Semigroup-Idempotent.html">Data.Semigroup.Idempotent</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Semigroup-Internal.html">Data.Semigroup.Internal</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Data-Rep.html">Data.Data.Rep</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Bifunctor.html">Data.Bifunctor</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array-IArray.html">Data.Array.IArray</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array-Byte.html">Data.Array.Byte</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array-Unboxed.html">Data.Array.Unboxed</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Type-Coercion.html">Data.Type.Coercion</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Category.html">BHC.Control.Category</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Arrow.html">BHC.Control.Arrow</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Exception.html">BHC.Control.Exception</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Applicative.html">BHC.Control.Applicative</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad.html">BHC.Control.Monad</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Char.html">BHC.Data.Char</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Ord.html">BHC.Data.Ord</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Either.html">BHC.Data.Either</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Function.html">BHC.Data.Function</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Tuple.html">BHC.Data.Tuple</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Maybe.html">BHC.Data.Maybe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-String.html">BHC.Data.String</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-List.html">BHC.Data.List</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Type-Reflection-Unsafe.html">Type.Reflection.Unsafe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Type-Reflection.html">Type.Reflection</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-JSON.html">BHC.Data.JSON</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Random.html">BHC.Data.Random</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Time.html">BHC.Data.Time</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Internal-View.html">Data.ByteString.Internal.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Short-View.html">Data.ByteString.Short.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Builder-Extra.html">Data.ByteString.Builder.Extra</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Builder-Prim.html">Data.ByteString.Builder.Prim</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Text-Internal-View.html">Data.Text.Internal.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Text-Lazy-Chunks.html">Data.Text.Lazy.Chunks</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Text-Array.html">Data.Text.Array</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text.html">BHC.Data.Text</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString.html">BHC.Data.ByteString</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString-Char8.html">BHC.Data.ByteString.Char8</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString-Lazy.html">BHC.Data.ByteString.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString-Builder.html">BHC.Data.ByteString.Builder</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Lazy-Encoding.html">BHC.Data.Text.Lazy.Encoding</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Lazy-IO.html">BHC.Data.Text.Lazy.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Lazy.html">BHC.Data.Text.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Encoding.html">BHC.Data.Text.Encoding</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-IO.html">BHC.Data.Text.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-STM.html">Control.Monad.STM</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-STM-Internal.html">Control.Monad.STM.Internal</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM.html">Control.Concurrent.STM</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TVar.html">Control.Concurrent.STM.TVar</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TMVar.html">Control.Concurrent.STM.TMVar</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TBQueue.html">Control.Concurrent.STM.TBQueue</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TChan.html">Control.Concurrent.STM.TChan</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TSem.html">Control.Concurrent.STM.TSem</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TQueue.html">Control.Concurrent.STM.TQueue</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Concurrent-Scope.html">BHC.Control.Concurrent.Scope</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Concurrent-STM.html">BHC.Control.Concurrent.STM</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-IntSet-Folds.html">Data.IntSet.Folds</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Set.html">BHC.Data.Set</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Map.html">BHC.Data.Map</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Sequence.html">BHC.Data.Sequence</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-IntSet.html">BHC.Data.IntSet</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-IntMap.html">BHC.Data.IntMap</a>
+        </li>
+        
+        <li class="active">
+            <a href="&#x2F;bhc&#x2F;api/H26-FFI.html">H26.FFI</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Text.html">H26.Text</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Vector.html">H26.Vector</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-BLAS.html">H26.BLAS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Concurrency.html">H26.Concurrency</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Numeric.html">H26.Numeric</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-JSON.html">H26.JSON</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Prelude.html">H26.Prelude</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Tensor.html">H26.Tensor</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Bytes.html">H26.Bytes</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Random.html">H26.Random</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Time.html">H26.Time</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Prelude.html">BHC.Prelude</a>
+        </li>
+        
+    </ul>
+</nav>
+
+    </nav>
+
+    <main class="content">
+        
+<article class="module-page">
+    <!-- Module Header Frame -->
+    <div class="page-header">
+        <div class="page-header__bar">
+            <span class="page-header__label">Module</span>
+            
+            <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs" class="source-link" title="View source">
+                <span class="source-icon">{ }</span>
+                <span class="source-path">stdlib&#x2F;H26&#x2F;FFI.hs</span>
+            </a>
+            
+            
+        </div>
+        <div class="page-header__content">
+            <h1>H26.FFI</h1>
+            
+        </div>
+    </div>
+
+    
+    <!-- Types Section Frame -->
+    <div id="types" class="decl-section">
+        <div class="decl-section__header">
+            <span class="decl-section__label">Types</span>
+        </div>
+        <div class="decl-section__content">
+            
+            <div id="t:Ptr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">data Ptr a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L234" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:Ptr" class="anchor">#</a>
+                </div>
+                
+                
+                <div class="decl-doc">
+                    Raw memory pointer.
+                </div>
+                
+            </div>
+            
+            <div id="t:FunPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">data FunPtr a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L237" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:FunPtr" class="anchor">#</a>
+                </div>
+                
+                
+                <div class="decl-doc">
+                    Function pointer.
+                </div>
+                
+            </div>
+            
+            <div id="t:ForeignPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">data ForeignPtr a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L240" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:ForeignPtr" class="anchor">#</a>
+                </div>
+                
+                
+                <div class="decl-doc">
+                    Garbage-collected foreign pointer.
+                </div>
+                
+            </div>
+            
+            <div id="t:StablePtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">data StablePtr a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L243" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:StablePtr" class="anchor">#</a>
+                </div>
+                
+                
+                <div class="decl-doc">
+                    Stable pointer (prevents GC of Haskell value).
+                </div>
+                
+            </div>
+            
+            <div id="t:CString" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type CString = Ptr CChar</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L422" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CString" class="anchor">#</a>
+                </div>
+                
+                
+                <div class="decl-doc">
+                    C string (null-terminated).
+                </div>
+                
+            </div>
+            
+            <div id="t:CStringLen" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type CStringLen = (Ptr CChar, Int)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L425" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CStringLen" class="anchor">#</a>
+                </div>
+                
+                
+                <div class="decl-doc">
+                    C string with length.
+                </div>
+                
+            </div>
+            
+            <div id="t:CChar" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CChar</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L452" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CChar" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CChar Int8</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    C signed char.
+                </div>
+                
+            </div>
+            
+            <div id="t:CSChar" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CSChar</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L455" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CSChar" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CSChar Int8</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    C signed char (explicit).
+                </div>
+                
+            </div>
+            
+            <div id="t:CUChar" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CUChar</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L458" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CUChar" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CUChar Word8</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    C unsigned char.
+                </div>
+                
+            </div>
+            
+            <div id="t:CShort" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CShort</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L461" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CShort" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CShort Int16</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    C short.
+                </div>
+                
+            </div>
+            
+            <div id="t:CUShort" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CUShort</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L464" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CUShort" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CUShort Word16</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    C unsigned short.
+                </div>
+                
+            </div>
+            
+            <div id="t:CInt" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CInt</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L467" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CInt" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CInt Int32</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    C int.
+                </div>
+                
+            </div>
+            
+            <div id="t:CUInt" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CUInt</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L470" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CUInt" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CUInt Word32</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    C unsigned int.
+                </div>
+                
+            </div>
+            
+            <div id="t:CLong" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CLong</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L473" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CLong" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CLong Int64</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    C long.
+                </div>
+                
+            </div>
+            
+            <div id="t:CULong" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CULong</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L476" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CULong" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CULong Word64</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    C unsigned long.
+                </div>
+                
+            </div>
+            
+            <div id="t:CLLong" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CLLong</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L479" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CLLong" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CLLong Int64</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    C long long.
+                </div>
+                
+            </div>
+            
+            <div id="t:CULLong" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CULLong</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L482" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CULLong" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CULLong Word64</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    C unsigned long long.
+                </div>
+                
+            </div>
+            
+            <div id="t:CFloat" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CFloat</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L485" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CFloat" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CFloat Float</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    C float.
+                </div>
+                
+            </div>
+            
+            <div id="t:CDouble" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CDouble</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L488" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CDouble" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CDouble Double</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    C double.
+                </div>
+                
+            </div>
+            
+            <div id="t:CSize" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CSize</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L491" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CSize" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CSize Word64</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    C size_t.
+                </div>
+                
+            </div>
+            
+            <div id="t:CSSize" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CSSize</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L494" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CSSize" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CSSize Int64</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    C ssize_t.
+                </div>
+                
+            </div>
+            
+            <div id="t:CPtrdiff" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CPtrdiff</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L497" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CPtrdiff" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CPtrdiff Int64</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    C ptrdiff_t.
+                </div>
+                
+            </div>
+            
+            <div id="t:CIntPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CIntPtr</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L500" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CIntPtr" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CIntPtr Int64</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    C intptr_t.
+                </div>
+                
+            </div>
+            
+            <div id="t:CUIntPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CUIntPtr</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L503" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CUIntPtr" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CUIntPtr Word64</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    C uintptr_t.
+                </div>
+                
+            </div>
+            
+            <div id="t:CBool" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CBool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L506" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CBool" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CBool Word8</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    C bool.
+                </div>
+                
+            </div>
+            
+            <div id="t:FunPtrWrapper" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">data FunPtrWrapper a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L524" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:FunPtrWrapper" class="anchor">#</a>
+                </div>
+                
+                
+                <div class="decl-doc">
+                    Wrapper for exportable function pointers.
+                </div>
+                
+            </div>
+            
+            <div id="t:Errno" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype Errno</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L536" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:Errno" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>Errno CInt</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    C errno value.
+                </div>
+                
+            </div>
+            
+            <div id="t:FinalizerPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type FinalizerPtr a = FunPtr ((Ptr a) -&gt; IO ())</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L601" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:FinalizerPtr" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+        </div>
+    </div>
+    
+
+    
+    <!-- Type Classes Section Frame -->
+    <div id="classes" class="decl-section">
+        <div class="decl-section__header">
+            <span class="decl-section__label">Type Classes</span>
+        </div>
+        <div class="decl-section__content">
+            
+            <div id="c:Storable" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">class Storable a</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L297" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#c:Storable" class="anchor">#</a>
+                </div>
+                
+                <div class="class-methods">
+                    <h4>Methods</h4>
+                    
+                    <div class="method">
+                        <code>sizeOf :: a -&gt; Int</code>
+                        
+                    </div>
+                    
+                    <div class="method">
+                        <code>alignment :: a -&gt; Int</code>
+                        
+                    </div>
+                    
+                    <div class="method">
+                        <code>peek :: (Ptr a) -&gt; IO a</code>
+                        
+                    </div>
+                    
+                    <div class="method">
+                        <code>poke :: (Ptr a) -&gt; a -&gt; IO ()</code>
+                        
+                    </div>
+                    
+                    <div class="method">
+                        <code>peekByteOff :: (Ptr b) -&gt; Int -&gt; IO a</code>
+                        
+                    </div>
+                    
+                    <div class="method">
+                        <code>pokeByteOff :: (Ptr b) -&gt; Int -&gt; a -&gt; IO ()</code>
+                        
+                    </div>
+                    
+                    <div class="method">
+                        <code>peekElemOff :: (Ptr a) -&gt; Int -&gt; IO a</code>
+                        
+                    </div>
+                    
+                    <div class="method">
+                        <code>pokeElemOff :: (Ptr a) -&gt; Int -&gt; a -&gt; IO ()</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    Class for types that can be stored in memory.
+                </div>
+                
+            </div>
+            
+            <div id="c:CCallable" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">class CCallable a</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L564" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#c:CCallable" class="anchor">#</a>
+                </div>
+                
+                
+                <div class="decl-doc">
+                    Constraint for types callable from C.
+                </div>
+                
+            </div>
+            
+            <div id="c:CReturnable" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">class CReturnable a</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L567" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#c:CReturnable" class="anchor">#</a>
+                </div>
+                
+                
+                <div class="decl-doc">
+                    Constraint for types returnable to C.
+                </div>
+                
+            </div>
+            
+        </div>
+    </div>
+    
+
+    
+    <!-- Functions Section Frame -->
+    <div id="functions" class="decl-section">
+        <div class="decl-section__header">
+            <span class="decl-section__label">Functions</span>
+        </div>
+        <div class="decl-section__content">
+            
+            <div id="v:nullPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">nullPtr :: Ptr a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L246" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:nullPtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    The null pointer.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:nullFunPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">nullFunPtr :: FunPtr a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L249" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:nullFunPtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    The null function pointer.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:castPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">castPtr :: (Ptr a) -&gt; Ptr b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L252" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:castPtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Cast pointer to different type.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:castFunPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">castFunPtr :: (FunPtr a) -&gt; FunPtr b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L255" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:castFunPtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Cast function pointer to different type.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:plusPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">plusPtr :: (Ptr a) -&gt; Int -&gt; Ptr b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L258" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:plusPtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Advance pointer by offset bytes.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:minusPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">minusPtr :: (Ptr a) -&gt; (Ptr b) -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L261" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:minusPtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Compute byte difference between pointers.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:alignPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">alignPtr :: (Ptr a) -&gt; Int -&gt; Ptr a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L264" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:alignPtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Align pointer to alignment boundary.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:newForeignPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newForeignPtr :: (FinalizerPtr a) -&gt; (Ptr a) -&gt; IO (ForeignPtr a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L267" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:newForeignPtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Create foreign pointer with finalizer.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:newForeignPtr_" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newForeignPtr_ :: (Ptr a) -&gt; IO (ForeignPtr a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L270" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:newForeignPtr_" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Create foreign pointer without finalizer.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:withForeignPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">withForeignPtr :: (ForeignPtr a) -&gt; ((Ptr a) -&gt; IO b) -&gt; IO b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L273" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:withForeignPtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Execute action with foreign pointer.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:touchForeignPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">touchForeignPtr :: (ForeignPtr a) -&gt; IO ()</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L276" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:touchForeignPtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Keep foreign pointer alive.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:castForeignPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">castForeignPtr :: (ForeignPtr a) -&gt; ForeignPtr b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L279" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:castForeignPtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Cast foreign pointer to different type.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:mallocForeignPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">mallocForeignPtr :: (Storable a) =&gt; IO (ForeignPtr a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L282" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:mallocForeignPtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Allocate foreign memory for Storable value.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:mallocForeignPtrBytes" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">mallocForeignPtrBytes :: Int -&gt; IO (ForeignPtr a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L285" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:mallocForeignPtrBytes" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Allocate foreign memory of given size.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:mallocForeignPtrArray" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">mallocForeignPtrArray :: (Storable a) =&gt; Int -&gt; IO (ForeignPtr a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L288" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:mallocForeignPtrArray" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Allocate foreign array.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:addForeignPtrFinalizer" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">addForeignPtrFinalizer :: (FinalizerPtr a) -&gt; (ForeignPtr a) -&gt; IO ()</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L291" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:addForeignPtrFinalizer" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Add finalizer to foreign pointer.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:finalizeForeignPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">finalizeForeignPtr :: (ForeignPtr a) -&gt; IO ()</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L294" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:finalizeForeignPtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Run finalizers immediately.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:malloc" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">malloc :: (Storable a) =&gt; IO (Ptr a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L323" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:malloc" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Allocate memory for a Storable value.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:mallocBytes" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">mallocBytes :: Int -&gt; IO (Ptr a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L326" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:mallocBytes" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Allocate memory of given size.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:mallocArray" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">mallocArray :: (Storable a) =&gt; Int -&gt; IO (Ptr a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L329" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:mallocArray" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Allocate array of Storable values.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:calloc" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">calloc :: (Storable a) =&gt; IO (Ptr a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L332" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:calloc" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Allocate zero-initialized memory.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:callocBytes" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">callocBytes :: Int -&gt; IO (Ptr a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L335" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:callocBytes" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Allocate zero-initialized bytes.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:callocArray" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">callocArray :: (Storable a) =&gt; Int -&gt; IO (Ptr a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L338" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:callocArray" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Allocate zero-initialized array.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:realloc" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">realloc :: (Storable b) =&gt; (Ptr a) -&gt; IO (Ptr b)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L341" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:realloc" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Resize allocated memory.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:reallocBytes" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">reallocBytes :: (Ptr a) -&gt; Int -&gt; IO (Ptr a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L344" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:reallocBytes" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Resize to given size.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:reallocArray" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">reallocArray :: (Storable a) =&gt; (Ptr a) -&gt; Int -&gt; IO (Ptr a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L347" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:reallocArray" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Resize array.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:free" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">free :: (Ptr a) -&gt; IO ()</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L350" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:free" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Free allocated memory.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:freeBytes" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">freeBytes :: (Ptr a) -&gt; IO ()</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L353" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:freeBytes" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Free allocated bytes.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:mallocPinned" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">mallocPinned :: (Storable a) =&gt; IO (Ptr a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L356" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:mallocPinned" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Allocate pinned memory (won't be moved by GC).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:mallocPinnedBytes" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">mallocPinnedBytes :: Int -&gt; IO (Ptr a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L359" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:mallocPinnedBytes" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Allocate pinned bytes.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:mallocPinnedArray" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">mallocPinnedArray :: (Storable a) =&gt; Int -&gt; IO (Ptr a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L362" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:mallocPinnedArray" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Allocate pinned array.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:mallocAligned" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">mallocAligned :: Int -&gt; Int -&gt; IO (Ptr a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L365" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:mallocAligned" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Allocate with specific alignment.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:isPinned" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">isPinned :: (Ptr a) -&gt; IO Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L368" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:isPinned" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Check if memory is pinned.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:alloca" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">alloca :: (Storable a) =&gt; ((Ptr a) -&gt; IO b) -&gt; IO b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L371" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:alloca" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Allocate temporary memory for Storable.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:allocaBytes" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">allocaBytes :: Int -&gt; ((Ptr a) -&gt; IO b) -&gt; IO b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L374" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:allocaBytes" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Allocate temporary bytes.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:allocaArray" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">allocaArray :: (Storable a) =&gt; Int -&gt; ((Ptr a) -&gt; IO b) -&gt; IO b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L377" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:allocaArray" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Allocate temporary array.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:with" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">with :: (Storable a) =&gt; a -&gt; ((Ptr a) -&gt; IO b) -&gt; IO b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L380" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:with" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Allocate and initialize with value.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:withArray" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">withArray :: (Storable a) =&gt; [a] -&gt; ((Ptr a) -&gt; IO b) -&gt; IO b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L383" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:withArray" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Allocate and initialize array.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:withArrayLen" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">withArrayLen :: (Storable a) =&gt; [a] -&gt; (Int -&gt; (Ptr a) -&gt; IO b) -&gt; IO b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L386" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:withArrayLen" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Allocate array with length.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:withArray0" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">withArray0 :: (Storable a) =&gt; a -&gt; [a] -&gt; ((Ptr a) -&gt; IO b) -&gt; IO b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L389" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:withArray0" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Allocate null-terminated array.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:copyArray" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">copyArray :: (Storable a) =&gt; (Ptr a) -&gt; (Ptr a) -&gt; Int -&gt; IO ()</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L392" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:copyArray" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Copy array elements.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:moveArray" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">moveArray :: (Storable a) =&gt; (Ptr a) -&gt; (Ptr a) -&gt; Int -&gt; IO ()</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L395" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:moveArray" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Move array elements (may overlap).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:lengthArray0" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">lengthArray0 :: (Storable a, Eq a) =&gt; a -&gt; (Ptr a) -&gt; IO Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L398" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:lengthArray0" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Find length of null-terminated array.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:advancePtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">advancePtr :: (Storable a) =&gt; (Ptr a) -&gt; Int -&gt; Ptr a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L401" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:advancePtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Advance pointer by element count.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:peekArray" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">peekArray :: (Storable a) =&gt; Int -&gt; (Ptr a) -&gt; IO [a]</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L404" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:peekArray" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Read array from memory.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:peekArray0" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">peekArray0 :: (Storable a, Eq a) =&gt; a -&gt; (Ptr a) -&gt; IO [a]</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L407" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:peekArray0" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Read null-terminated array.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:pokeArray" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">pokeArray :: (Storable a) =&gt; (Ptr a) -&gt; [a] -&gt; IO ()</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L410" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:pokeArray" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Write array to memory.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:pokeArray0" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">pokeArray0 :: (Storable a) =&gt; a -&gt; (Ptr a) -&gt; [a] -&gt; IO ()</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L413" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:pokeArray0" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Write null-terminated array.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:newArray" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newArray :: (Storable a) =&gt; [a] -&gt; IO (Ptr a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L416" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:newArray" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Allocate and initialize new array.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:newArray0" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newArray0 :: (Storable a) =&gt; a -&gt; [a] -&gt; IO (Ptr a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L419" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:newArray0" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Allocate null-terminated array.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:peekCString" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">peekCString :: CString -&gt; IO String</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L428" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:peekCString" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Read C string to Haskell String.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:peekCStringLen" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">peekCStringLen :: CStringLen -&gt; IO String</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L431" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:peekCStringLen" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Read C string with length.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:newCString" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newCString :: String -&gt; IO CString</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L434" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:newCString" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Create new C string.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:newCStringLen" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newCStringLen :: String -&gt; IO CStringLen</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L437" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:newCStringLen" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Create C string with length.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:withCString" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">withCString :: String -&gt; (CString -&gt; IO a) -&gt; IO a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L440" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:withCString" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Execute with temporary C string.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:withCStringLen" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">withCStringLen :: String -&gt; (CStringLen -&gt; IO a) -&gt; IO a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L443" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:withCStringLen" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Execute with temporary C string and length.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:castCharToCChar" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">castCharToCChar :: Char -&gt; CChar</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L446" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:castCharToCChar" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Convert Char to CChar.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:castCCharToChar" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">castCCharToChar :: CChar -&gt; Char</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L449" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:castCCharToChar" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Convert CChar to Char.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:newStablePtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newStablePtr :: a -&gt; IO (StablePtr a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L509" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:newStablePtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Create stable pointer.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:deRefStablePtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">deRefStablePtr :: (StablePtr a) -&gt; IO a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L512" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:deRefStablePtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Dereference stable pointer.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:freeStablePtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">freeStablePtr :: (StablePtr a) -&gt; IO ()</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L515" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:freeStablePtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Free stable pointer.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:castStablePtrToPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">castStablePtrToPtr :: (StablePtr a) -&gt; Ptr ()</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L518" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:castStablePtrToPtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Cast stable pointer to raw pointer.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:castPtrToStablePtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">castPtrToStablePtr :: (Ptr ()) -&gt; StablePtr a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L521" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:castPtrToStablePtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Cast raw pointer to stable pointer.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:wrapFunPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">wrapFunPtr :: a -&gt; IO (FunPtr a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L527" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:wrapFunPtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Create function pointer from Haskell function.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:freeFunPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">freeFunPtr :: (FunPtr a) -&gt; IO ()</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L530" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:freeFunPtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Free function pointer wrapper.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:dynamicFunPtr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">dynamicFunPtr :: (FunPtr a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L533" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:dynamicFunPtr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Call function pointer dynamically.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:getErrno" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">getErrno :: IO Errno</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L540" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:getErrno" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Get current errno.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:resetErrno" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">resetErrno :: IO ()</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L543" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:resetErrno" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Reset errno to zero.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:throwErrno" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">throwErrno :: String -&gt; IO a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L546" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:throwErrno" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Throw IO error based on errno.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:throwErrnoIf" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">throwErrnoIf :: (a -&gt; Bool) -&gt; String -&gt; (IO a) -&gt; IO a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L549" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:throwErrnoIf" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Throw if predicate holds.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:throwErrnoIfMinus1" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">throwErrnoIfMinus1 :: (Eq a, Num a) =&gt; String -&gt; (IO a) -&gt; IO a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L552" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:throwErrnoIfMinus1" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Throw if result is -1.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:throwErrnoIfNull" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">throwErrnoIfNull :: String -&gt; (IO (Ptr a)) -&gt; IO (Ptr a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L555" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:throwErrnoIfNull" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Throw if result is null.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:throwErrnoPath" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">throwErrnoPath :: String -&gt; FilePath -&gt; IO a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L558" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:throwErrnoPath" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Throw with path information.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:throwErrnoPathIf" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">throwErrnoPathIf :: (a -&gt; Bool) -&gt; String -&gt; FilePath -&gt; (IO a) -&gt; IO a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L561" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:throwErrnoPathIf" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Throw with path if predicate holds.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:importC" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">importC :: String -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L572" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:importC" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Import C function (compile-time).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:exportC" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">exportC :: String -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L577" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:exportC" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Export Haskell function to C (compile-time).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:unsafePerformIO" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">unsafePerformIO :: (IO a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L585" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:unsafePerformIO" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Perform IO unsafely.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:unsafeInterleaveIO" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">unsafeInterleaveIO :: (IO a) -&gt; IO a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L590" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:unsafeInterleaveIO" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Interleave IO lazily.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:unsafeDupablePerformIO" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">unsafeDupablePerformIO :: (IO a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L595" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:unsafeDupablePerformIO" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Perform IO unsafely (may be duplicated).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:unsafeLocalState" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">unsafeLocalState :: (IO a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;H26&#x2F;FFI.hs#L598" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:unsafeLocalState" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Create local mutable state.
+                </div>
+                
+                
+            </div>
+            
+        </div>
+    </div>
+    
+
+    
+</article>
+
+    </main>
+
+    
+<!-- Right sidebar: On this page -->
+<aside class="toc-sidebar" id="toc-sidebar">
+    <div class="toc-header">
+        <span class="toc-label">On this page</span>
+        <button class="toc-toggle" id="toc-toggle" aria-label="Toggle table of contents">
+            <span class="toc-toggle-icon">▼</span>
+        </button>
+    </div>
+    <nav class="toc-content" id="toc-content">
+        <ul class="toc-list">
+            
+            <li class="toc-section">
+                <a href="#types" class="toc-section-link">Types</a>
+                <ul class="toc-items">
+                    
+                    <li><a href="#t:Ptr">Ptr</a></li>
+                    
+                    <li><a href="#t:FunPtr">FunPtr</a></li>
+                    
+                    <li><a href="#t:ForeignPtr">ForeignPtr</a></li>
+                    
+                    <li><a href="#t:StablePtr">StablePtr</a></li>
+                    
+                    <li><a href="#t:CString">CString</a></li>
+                    
+                    <li><a href="#t:CStringLen">CStringLen</a></li>
+                    
+                    <li><a href="#t:CChar">CChar</a></li>
+                    
+                    <li><a href="#t:CSChar">CSChar</a></li>
+                    
+                    <li><a href="#t:CUChar">CUChar</a></li>
+                    
+                    <li><a href="#t:CShort">CShort</a></li>
+                    
+                    <li><a href="#t:CUShort">CUShort</a></li>
+                    
+                    <li><a href="#t:CInt">CInt</a></li>
+                    
+                    <li><a href="#t:CUInt">CUInt</a></li>
+                    
+                    <li><a href="#t:CLong">CLong</a></li>
+                    
+                    <li><a href="#t:CULong">CULong</a></li>
+                    
+                    <li><a href="#t:CLLong">CLLong</a></li>
+                    
+                    <li><a href="#t:CULLong">CULLong</a></li>
+                    
+                    <li><a href="#t:CFloat">CFloat</a></li>
+                    
+                    <li><a href="#t:CDouble">CDouble</a></li>
+                    
+                    <li><a href="#t:CSize">CSize</a></li>
+                    
+                    <li><a href="#t:CSSize">CSSize</a></li>
+                    
+                    <li><a href="#t:CPtrdiff">CPtrdiff</a></li>
+                    
+                    <li><a href="#t:CIntPtr">CIntPtr</a></li>
+                    
+                    <li><a href="#t:CUIntPtr">CUIntPtr</a></li>
+                    
+                    <li><a href="#t:CBool">CBool</a></li>
+                    
+                    <li><a href="#t:FunPtrWrapper">FunPtrWrapper</a></li>
+                    
+                    <li><a href="#t:Errno">Errno</a></li>
+                    
+                    <li><a href="#t:FinalizerPtr">FinalizerPtr</a></li>
+                    
+                </ul>
+            </li>
+            
+            
+            <li class="toc-section">
+                <a href="#classes" class="toc-section-link">Classes</a>
+                <ul class="toc-items">
+                    
+                    <li><a href="#c:Storable">Storable</a></li>
+                    
+                    <li><a href="#c:CCallable">CCallable</a></li>
+                    
+                    <li><a href="#c:CReturnable">CReturnable</a></li>
+                    
+                </ul>
+            </li>
+            
+            
+            <li class="toc-section">
+                <a href="#functions" class="toc-section-link">Functions</a>
+                <ul class="toc-items">
+                    
+                    <li><a href="#v:nullPtr">nullPtr</a></li>
+                    
+                    <li><a href="#v:nullFunPtr">nullFunPtr</a></li>
+                    
+                    <li><a href="#v:castPtr">castPtr</a></li>
+                    
+                    <li><a href="#v:castFunPtr">castFunPtr</a></li>
+                    
+                    <li><a href="#v:plusPtr">plusPtr</a></li>
+                    
+                    <li><a href="#v:minusPtr">minusPtr</a></li>
+                    
+                    <li><a href="#v:alignPtr">alignPtr</a></li>
+                    
+                    <li><a href="#v:newForeignPtr">newForeignPtr</a></li>
+                    
+                    <li><a href="#v:newForeignPtr_">newForeignPtr_</a></li>
+                    
+                    <li><a href="#v:withForeignPtr">withForeignPtr</a></li>
+                    
+                    <li><a href="#v:touchForeignPtr">touchForeignPtr</a></li>
+                    
+                    <li><a href="#v:castForeignPtr">castForeignPtr</a></li>
+                    
+                    <li><a href="#v:mallocForeignPtr">mallocForeignPtr</a></li>
+                    
+                    <li><a href="#v:mallocForeignPtrBytes">mallocForeignPtrBytes</a></li>
+                    
+                    <li><a href="#v:mallocForeignPtrArray">mallocForeignPtrArray</a></li>
+                    
+                    <li><a href="#v:addForeignPtrFinalizer">addForeignPtrFinalizer</a></li>
+                    
+                    <li><a href="#v:finalizeForeignPtr">finalizeForeignPtr</a></li>
+                    
+                    <li><a href="#v:malloc">malloc</a></li>
+                    
+                    <li><a href="#v:mallocBytes">mallocBytes</a></li>
+                    
+                    <li><a href="#v:mallocArray">mallocArray</a></li>
+                    
+                    <li><a href="#v:calloc">calloc</a></li>
+                    
+                    <li><a href="#v:callocBytes">callocBytes</a></li>
+                    
+                    <li><a href="#v:callocArray">callocArray</a></li>
+                    
+                    <li><a href="#v:realloc">realloc</a></li>
+                    
+                    <li><a href="#v:reallocBytes">reallocBytes</a></li>
+                    
+                    <li><a href="#v:reallocArray">reallocArray</a></li>
+                    
+                    <li><a href="#v:free">free</a></li>
+                    
+                    <li><a href="#v:freeBytes">freeBytes</a></li>
+                    
+                    <li><a href="#v:mallocPinned">mallocPinned</a></li>
+                    
+                    <li><a href="#v:mallocPinnedBytes">mallocPinnedBytes</a></li>
+                    
+                    <li><a href="#v:mallocPinnedArray">mallocPinnedArray</a></li>
+                    
+                    <li><a href="#v:mallocAligned">mallocAligned</a></li>
+                    
+                    <li><a href="#v:isPinned">isPinned</a></li>
+                    
+                    <li><a href="#v:alloca">alloca</a></li>
+                    
+                    <li><a href="#v:allocaBytes">allocaBytes</a></li>
+                    
+                    <li><a href="#v:allocaArray">allocaArray</a></li>
+                    
+                    <li><a href="#v:with">with</a></li>
+                    
+                    <li><a href="#v:withArray">withArray</a></li>
+                    
+                    <li><a href="#v:withArrayLen">withArrayLen</a></li>
+                    
+                    <li><a href="#v:withArray0">withArray0</a></li>
+                    
+                    <li><a href="#v:copyArray">copyArray</a></li>
+                    
+                    <li><a href="#v:moveArray">moveArray</a></li>
+                    
+                    <li><a href="#v:lengthArray0">lengthArray0</a></li>
+                    
+                    <li><a href="#v:advancePtr">advancePtr</a></li>
+                    
+                    <li><a href="#v:peekArray">peekArray</a></li>
+                    
+                    <li><a href="#v:peekArray0">peekArray0</a></li>
+                    
+                    <li><a href="#v:pokeArray">pokeArray</a></li>
+                    
+                    <li><a href="#v:pokeArray0">pokeArray0</a></li>
+                    
+                    <li><a href="#v:newArray">newArray</a></li>
+                    
+                    <li><a href="#v:newArray0">newArray0</a></li>
+                    
+                    <li><a href="#v:peekCString">peekCString</a></li>
+                    
+                    <li><a href="#v:peekCStringLen">peekCStringLen</a></li>
+                    
+                    <li><a href="#v:newCString">newCString</a></li>
+                    
+                    <li><a href="#v:newCStringLen">newCStringLen</a></li>
+                    
+                    <li><a href="#v:withCString">withCString</a></li>
+                    
+                    <li><a href="#v:withCStringLen">withCStringLen</a></li>
+                    
+                    <li><a href="#v:castCharToCChar">castCharToCChar</a></li>
+                    
+                    <li><a href="#v:castCCharToChar">castCCharToChar</a></li>
+                    
+                    <li><a href="#v:newStablePtr">newStablePtr</a></li>
+                    
+                    <li><a href="#v:deRefStablePtr">deRefStablePtr</a></li>
+                    
+                    <li><a href="#v:freeStablePtr">freeStablePtr</a></li>
+                    
+                    <li><a href="#v:castStablePtrToPtr">castStablePtrToPtr</a></li>
+                    
+                    <li><a href="#v:castPtrToStablePtr">castPtrToStablePtr</a></li>
+                    
+                    <li><a href="#v:wrapFunPtr">wrapFunPtr</a></li>
+                    
+                    <li><a href="#v:freeFunPtr">freeFunPtr</a></li>
+                    
+                    <li><a href="#v:dynamicFunPtr">dynamicFunPtr</a></li>
+                    
+                    <li><a href="#v:getErrno">getErrno</a></li>
+                    
+                    <li><a href="#v:resetErrno">resetErrno</a></li>
+                    
+                    <li><a href="#v:throwErrno">throwErrno</a></li>
+                    
+                    <li><a href="#v:throwErrnoIf">throwErrnoIf</a></li>
+                    
+                    <li><a href="#v:throwErrnoIfMinus1">throwErrnoIfMinus1</a></li>
+                    
+                    <li><a href="#v:throwErrnoIfNull">throwErrnoIfNull</a></li>
+                    
+                    <li><a href="#v:throwErrnoPath">throwErrnoPath</a></li>
+                    
+                    <li><a href="#v:throwErrnoPathIf">throwErrnoPathIf</a></li>
+                    
+                    <li><a href="#v:importC">importC</a></li>
+                    
+                    <li><a href="#v:exportC">exportC</a></li>
+                    
+                    <li><a href="#v:unsafePerformIO">unsafePerformIO</a></li>
+                    
+                    <li><a href="#v:unsafeInterleaveIO">unsafeInterleaveIO</a></li>
+                    
+                    <li><a href="#v:unsafeDupablePerformIO">unsafeDupablePerformIO</a></li>
+                    
+                    <li><a href="#v:unsafeLocalState">unsafeLocalState</a></li>
+                    
+                </ul>
+            </li>
+            
+            
+        </ul>
+    </nav>
+</aside>
+
+
+    <div class="search-modal" id="search-modal" hidden>
+        <div class="search-modal-content">
+            <div class="search-modal__header">
+                <span class="search-modal__dot"></span>
+                <span class="search-modal__dot"></span>
+                <span class="search-modal__dot"></span>
+                <span class="search-modal__title">Search</span>
+            </div>
+            <input type="text" id="search-input" placeholder="Type to search...">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+</body>
+</html>

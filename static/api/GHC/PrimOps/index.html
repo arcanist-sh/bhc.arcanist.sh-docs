@@ -1,0 +1,2589 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GHC.PrimOps - BHC Documentation</title>
+    <link rel="stylesheet" href="&#x2F;bhc&#x2F;api/css/style.css">
+    <script defer src="&#x2F;bhc&#x2F;api/js/main.js"></script>
+</head>
+<body>
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <a href="&#x2F;bhc&#x2F;api/" class="logo">BHC</a>
+            <div class="header-controls">
+                
+                <div class="version-select">
+                    <select id="version-select" aria-label="Select version">
+                        <option value="main" selected>main</option>
+                        
+                    </select>
+                </div>
+                
+                <button class="theme-toggle" aria-label="Toggle dark mode">
+                    <span class="icon-sun">☀</span>
+                    <span class="icon-moon">☾</span>
+                </button>
+            </div>
+        </div>
+        <div class="search-box">
+            <input type="text" id="search" placeholder="Search (/)..." aria-label="Search">
+        </div>
+        
+<nav class="nav-tree">
+    <h3>Modules</h3>
+    <ul>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Accum.html">Control.Monad.Trans.Accum</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Except.html">Control.Monad.Trans.Except</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-State.html">Control.Monad.Trans.State</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Cont.html">Control.Monad.Trans.Cont</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Class.html">Control.Monad.Trans.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer.html">Control.Monad.Trans.Writer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS-CPS.html">Control.Monad.Trans.RWS.CPS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS-Lazy.html">Control.Monad.Trans.RWS.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS-Strict.html">Control.Monad.Trans.RWS.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Select.html">Control.Monad.Trans.Select</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Reader.html">Control.Monad.Trans.Reader</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Maybe.html">Control.Monad.Trans.Maybe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-State-Lazy.html">Control.Monad.Trans.State.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-State-Strict.html">Control.Monad.Trans.State.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS.html">Control.Monad.Trans.RWS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Identity.html">Control.Monad.Trans.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer-CPS.html">Control.Monad.Trans.Writer.CPS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer-Lazy.html">Control.Monad.Trans.Writer.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer-Strict.html">Control.Monad.Trans.Writer.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Reader-Class.html">Control.Monad.Reader.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans.html">Control.Monad.Trans</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Except.html">Control.Monad.Except</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-State.html">Control.Monad.State</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Cont.html">Control.Monad.Cont</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Writer.html">Control.Monad.Writer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-RWS-Strict.html">Control.Monad.RWS.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Reader.html">Control.Monad.Reader</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-State-Class.html">Control.Monad.State.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-State-Strict.html">Control.Monad.State.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-RWS.html">Control.Monad.RWS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Identity.html">Control.Monad.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Writer-Class.html">Control.Monad.Writer.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Writer-Strict.html">Control.Monad.Writer.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Error-Class.html">Control.Monad.Error.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-IO-Class.html">Control.Monad.IO.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Constant.html">Data.Functor.Constant</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Identity.html">Data.Functor.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Trans.html">BHC.Control.Monad.Trans</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Except.html">BHC.Control.Monad.Except</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-State.html">BHC.Control.Monad.State</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Cont.html">BHC.Control.Monad.Cont</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Writer.html">BHC.Control.Monad.Writer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Reader.html">BHC.Control.Monad.Reader</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Maybe.html">BHC.Control.Monad.Maybe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-RWS.html">BHC.Control.Monad.RWS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Identity.html">BHC.Control.Monad.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Einsum.html">BHC.Numeric.Einsum</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Tensor-Shaped.html">BHC.Numeric.Tensor.Shaped</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Vector.html">BHC.Numeric.Vector</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-BLAS.html">BHC.Numeric.BLAS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-SIMD.html">BHC.Numeric.SIMD</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Tensor.html">BHC.Numeric.Tensor</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Sparse.html">BHC.Numeric.Sparse</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Grad.html">BHC.Numeric.Grad</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Process.html">BHC.System.Process</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-FilePath.html">BHC.System.FilePath</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Directory.html">BHC.System.Directory</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Exit.html">BHC.System.Exit</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Environment.html">BHC.System.Environment</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-IO.html">BHC.System.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Numeric-Natural.html">Numeric.Natural</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Lift.html">Control.Monad.Lift</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Fix.html">Control.Monad.Fix</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST.html">Control.Monad.ST</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Lazy.html">Control.Monad.ST.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Strict.html">Control.Monad.ST.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Unsafe.html">Control.Monad.ST.Unsafe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Internal.html">Control.Monad.ST.Internal</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Applicative-Wrapped.html">Control.Applicative.Wrapped</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Applicative-ZipList.html">Control.Applicative.ZipList</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Async.html">Control.Exception.Async</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Catches.html">Control.Exception.Catches</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Masking.html">Control.Exception.Masking</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Assert.html">Control.Exception.Assert</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-DeepSeq-Lifted.html">Control.DeepSeq.Lifted</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-Yield.html">Control.Concurrent.Yield</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Text-ParserCombinators-ReadP.html">Text.ParserCombinators.ReadP</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Text-ParserCombinators-ReadPrec.html">Text.ParserCombinators.ReadPrec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Text-Read-Lex.html">Text.Read.Lex</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-C-Types.html">Foreign.C.Types</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-C-ConstPtr.html">Foreign.C.ConstPtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-Marshal-Utils.html">Foreign.Marshal.Utils</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-Marshal-Array.html">Foreign.Marshal.Array</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-ForeignPtr.html">Foreign.ForeignPtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-ForeignPtr-Unsafe.html">Foreign.ForeignPtr.Unsafe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-StablePtr.html">Foreign.StablePtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-PrimState.html">GHC.PrimState</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Types-Spec.html">GHC.Types.Spec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Stack-SrcLoc.html">GHC.Stack.SrcLoc</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Foreign.html">GHC.Foreign</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Fingerprint.html">GHC.Fingerprint</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Show-Prec.html">GHC.Show.Prec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IORef-Atomic.html">GHC.IORef.Atomic</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IsList.html">GHC.IsList</a>
+        </li>
+        
+        <li class="active">
+            <a href="&#x2F;bhc&#x2F;api/GHC-PrimOps.html">GHC.PrimOps</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-RuntimeRep.html">GHC.RuntimeRep</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Num-Natural.html">GHC.Num.Natural</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Num-Integer-View.html">GHC.Num.Integer.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Num-BigNat.html">GHC.Num.BigNat</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-ForeignPtr.html">GHC.ForeignPtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Read-Prec.html">GHC.Read.Prec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-ST.html">GHC.ST</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO.html">GHC.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Conc-Fork.html">GHC.Conc.Fork</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Conc-Sync.html">GHC.Conc.Sync</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Fingerprint-Type.html">GHC.Fingerprint.Type</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Generics.html">GHC.Generics</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Buffer.html">GHC.IO.Buffer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-Types.html">GHC.IO.Encoding.Types</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-UTF8.html">GHC.IO.Encoding.UTF8</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-Failure.html">GHC.IO.Encoding.Failure</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-UTF16.html">GHC.IO.Encoding.UTF16</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding.html">GHC.IO.Encoding</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Unmask.html">GHC.IO.Unmask</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/System-Mem-StableName.html">System.Mem.StableName</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/System-IO-Fix.html">System.IO.Fix</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Tuple-Solo.html">Data.Tuple.Solo</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Const.html">Data.Functor.Const</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Product.html">Data.Functor.Product</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Sum.html">Data.Functor.Sum</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Classes.html">Data.Functor.Classes</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Compose.html">Data.Functor.Compose</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Ix.html">Data.Ix</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Semigroup.html">Data.Semigroup</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-STRef.html">Data.STRef</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Word-ByteSwap.html">Data.Word.ByteSwap</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Complex.html">Data.Complex</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Proxy.html">Data.Proxy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Fixed.html">Data.Fixed</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Void.html">Data.Void</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Tree.html">Data.Tree</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Monoid.html">Data.Monoid</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Ord-Down.html">Data.Ord.Down</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Bifoldable.html">Data.Bifoldable</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array.html">Data.Array</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Bits-Sized.html">Data.Bits.Sized</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Semigroup-Idempotent.html">Data.Semigroup.Idempotent</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Semigroup-Internal.html">Data.Semigroup.Internal</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Data-Rep.html">Data.Data.Rep</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Bifunctor.html">Data.Bifunctor</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array-IArray.html">Data.Array.IArray</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array-Byte.html">Data.Array.Byte</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array-Unboxed.html">Data.Array.Unboxed</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Type-Coercion.html">Data.Type.Coercion</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Category.html">BHC.Control.Category</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Arrow.html">BHC.Control.Arrow</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Exception.html">BHC.Control.Exception</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Applicative.html">BHC.Control.Applicative</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad.html">BHC.Control.Monad</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Char.html">BHC.Data.Char</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Ord.html">BHC.Data.Ord</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Either.html">BHC.Data.Either</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Function.html">BHC.Data.Function</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Tuple.html">BHC.Data.Tuple</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Maybe.html">BHC.Data.Maybe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-String.html">BHC.Data.String</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-List.html">BHC.Data.List</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Type-Reflection-Unsafe.html">Type.Reflection.Unsafe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Type-Reflection.html">Type.Reflection</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-JSON.html">BHC.Data.JSON</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Random.html">BHC.Data.Random</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Time.html">BHC.Data.Time</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Internal-View.html">Data.ByteString.Internal.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Short-View.html">Data.ByteString.Short.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Builder-Extra.html">Data.ByteString.Builder.Extra</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Builder-Prim.html">Data.ByteString.Builder.Prim</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Text-Internal-View.html">Data.Text.Internal.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Text-Lazy-Chunks.html">Data.Text.Lazy.Chunks</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Text-Array.html">Data.Text.Array</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text.html">BHC.Data.Text</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString.html">BHC.Data.ByteString</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString-Char8.html">BHC.Data.ByteString.Char8</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString-Lazy.html">BHC.Data.ByteString.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString-Builder.html">BHC.Data.ByteString.Builder</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Lazy-Encoding.html">BHC.Data.Text.Lazy.Encoding</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Lazy-IO.html">BHC.Data.Text.Lazy.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Lazy.html">BHC.Data.Text.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Encoding.html">BHC.Data.Text.Encoding</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-IO.html">BHC.Data.Text.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-STM.html">Control.Monad.STM</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-STM-Internal.html">Control.Monad.STM.Internal</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM.html">Control.Concurrent.STM</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TVar.html">Control.Concurrent.STM.TVar</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TMVar.html">Control.Concurrent.STM.TMVar</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TBQueue.html">Control.Concurrent.STM.TBQueue</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TChan.html">Control.Concurrent.STM.TChan</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TSem.html">Control.Concurrent.STM.TSem</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TQueue.html">Control.Concurrent.STM.TQueue</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Concurrent-Scope.html">BHC.Control.Concurrent.Scope</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Concurrent-STM.html">BHC.Control.Concurrent.STM</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-IntSet-Folds.html">Data.IntSet.Folds</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Set.html">BHC.Data.Set</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Map.html">BHC.Data.Map</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Sequence.html">BHC.Data.Sequence</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-IntSet.html">BHC.Data.IntSet</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-IntMap.html">BHC.Data.IntMap</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-FFI.html">H26.FFI</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Text.html">H26.Text</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Vector.html">H26.Vector</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-BLAS.html">H26.BLAS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Concurrency.html">H26.Concurrency</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Numeric.html">H26.Numeric</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-JSON.html">H26.JSON</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Prelude.html">H26.Prelude</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Tensor.html">H26.Tensor</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Bytes.html">H26.Bytes</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Random.html">H26.Random</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Time.html">H26.Time</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Prelude.html">BHC.Prelude</a>
+        </li>
+        
+    </ul>
+</nav>
+
+    </nav>
+
+    <main class="content">
+        
+<article class="module-page">
+    <!-- Module Header Frame -->
+    <div class="page-header">
+        <div class="page-header__bar">
+            <span class="page-header__label">Module</span>
+            
+            <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs" class="source-link" title="View source">
+                <span class="source-icon">{ }</span>
+                <span class="source-path">stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs</span>
+            </a>
+            
+            
+        </div>
+        <div class="page-header__content">
+            <h1>GHC.PrimOps</h1>
+            
+        </div>
+    </div>
+
+    
+
+    
+
+    
+    <!-- Functions Section Frame -->
+    <div id="functions" class="decl-section">
+        <div class="decl-section__header">
+            <span class="decl-section__label">Functions</span>
+        </div>
+        <div class="decl-section__content">
+            
+            <div id="v:isTrue#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">isTrue# :: Int -&gt; Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L85" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:isTrue#" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Whether a comparison primop's result is true (non-zero).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tagToEnum#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tagToEnum# :: (Enum a) =&gt; Int -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L90" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tagToEnum#" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    The constructor of an enumeration with the given tag: GHC's
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:bit" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">bit :: Bool -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L93" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:bit" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:==#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">==# :: Int -&gt; Int -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L97" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:==#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:&#x2F;=#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">&#x2F;=# :: Int -&gt; Int -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L98" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:&#x2F;=#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:&lt;#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">&lt;# :: Int -&gt; Int -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L99" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:&lt;#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:&lt;=#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">&lt;=# :: Int -&gt; Int -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L100" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:&lt;=#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:&gt;#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">&gt;# :: Int -&gt; Int -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L101" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:&gt;#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:&gt;=#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">&gt;=# :: Int -&gt; Int -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L102" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:&gt;=#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:==##" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">==## :: Double -&gt; Double -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L105" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:==##" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:&#x2F;=##" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">&#x2F;=## :: Double -&gt; Double -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L106" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:&#x2F;=##" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:&lt;##" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">&lt;## :: Double -&gt; Double -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L107" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:&lt;##" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:&lt;=##" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">&lt;=## :: Double -&gt; Double -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L108" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:&lt;=##" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:&gt;##" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">&gt;## :: Double -&gt; Double -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L109" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:&gt;##" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:&gt;=##" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">&gt;=## :: Double -&gt; Double -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L110" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:&gt;=##" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:eqChar#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">eqChar# :: Char -&gt; Char -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L113" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:eqChar#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:neChar#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">neChar# :: Char -&gt; Char -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L114" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:neChar#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:ltChar#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">ltChar# :: Char -&gt; Char -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L115" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:ltChar#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:leChar#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">leChar# :: Char -&gt; Char -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L116" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:leChar#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:gtChar#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">gtChar# :: Char -&gt; Char -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L117" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:gtChar#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:geChar#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">geChar# :: Char -&gt; Char -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L118" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:geChar#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:eqWord#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">eqWord# :: Word -&gt; Word -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L121" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:eqWord#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:neWord#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">neWord# :: Word -&gt; Word -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L122" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:neWord#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:ltWord#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">ltWord# :: Word -&gt; Word -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L123" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:ltWord#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:leWord#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">leWord# :: Word -&gt; Word -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L124" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:leWord#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:gtWord#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">gtWord# :: Word -&gt; Word -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L125" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:gtWord#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:geWord#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">geWord# :: Word -&gt; Word -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L126" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:geWord#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:eqFloat#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">eqFloat# :: Float -&gt; Float -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L129" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:eqFloat#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:neFloat#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">neFloat# :: Float -&gt; Float -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L130" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:neFloat#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:ltFloat#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">ltFloat# :: Float -&gt; Float -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L131" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:ltFloat#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:leFloat#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">leFloat# :: Float -&gt; Float -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L132" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:leFloat#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:gtFloat#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">gtFloat# :: Float -&gt; Float -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L133" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:gtFloat#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:geFloat#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">geFloat# :: Float -&gt; Float -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L134" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:geFloat#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:eqAddr#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">eqAddr# :: (Ptr ()) -&gt; (Ptr ()) -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L137" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:eqAddr#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:neAddr#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">neAddr# :: (Ptr ()) -&gt; (Ptr ()) -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L138" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:neAddr#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:ltAddr#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">ltAddr# :: (Ptr ()) -&gt; (Ptr ()) -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L139" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:ltAddr#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:leAddr#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">leAddr# :: (Ptr ()) -&gt; (Ptr ()) -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L140" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:leAddr#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:gtAddr#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">gtAddr# :: (Ptr ()) -&gt; (Ptr ()) -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L141" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:gtAddr#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:geAddr#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">geAddr# :: (Ptr ()) -&gt; (Ptr ()) -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L142" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:geAddr#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:build" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">build :: ((a -&gt; [a] -&gt; [a]) -&gt; [a] -&gt; [a]) -&gt; [a]</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L152" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:build" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    A list from its fold: @build g = g (:) []@ (no fusion in bhc).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:augment" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">augment :: ((a -&gt; [a] -&gt; [a]) -&gt; [a] -&gt; [a]) -&gt; [a] -&gt; [a]</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L156" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:augment" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    A list from its fold, in front of another: @augment g xs = g (:) xs@.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:plusWord#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">plusWord# :: Word -&gt; Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L167" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:plusWord#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:minusWord#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">minusWord# :: Word -&gt; Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L168" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:minusWord#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:timesWord#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">timesWord# :: Word -&gt; Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L169" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:timesWord#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:quotWord#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">quotWord# :: Word -&gt; Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L170" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:quotWord#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:remWord#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">remWord# :: Word -&gt; Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L171" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:remWord#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:quotRemWord#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">quotRemWord# :: Word -&gt; Word -&gt; (Word, Word)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L175" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:quotRemWord#" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Quotient and remainder.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:timesWord2#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">timesWord2# :: Word -&gt; Word -&gt; (Word, Word)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L179" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:timesWord2#" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    The full 128-bit product: (high word, low word).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:plusWord2#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">plusWord2# :: Word -&gt; Word -&gt; (Word, Word)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L195" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:plusWord2#" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    The full sum: (carry, low word).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:and#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">and# :: Word -&gt; Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L198" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:and#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:or#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">or# :: Word -&gt; Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L199" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:or#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:xor#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">xor# :: Word -&gt; Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L200" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:xor#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:not#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">not# :: Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L203" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:not#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:andI#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">andI# :: Int -&gt; Int -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L206" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:andI#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:orI#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">orI# :: Int -&gt; Int -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L207" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:orI#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:xorI#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">xorI# :: Int -&gt; Int -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L208" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:xorI#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:notI#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">notI# :: Int -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L211" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:notI#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:uncheckedShiftL#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">uncheckedShiftL# :: Word -&gt; Int -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L214" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:uncheckedShiftL#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:uncheckedShiftRL#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">uncheckedShiftRL# :: Word -&gt; Int -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L215" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:uncheckedShiftRL#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:uncheckedIShiftL#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">uncheckedIShiftL# :: Int -&gt; Int -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L218" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:uncheckedIShiftL#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:uncheckedIShiftRA#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">uncheckedIShiftRA# :: Int -&gt; Int -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L219" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:uncheckedIShiftRA#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:uncheckedIShiftRL#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">uncheckedIShiftRL# :: Int -&gt; Int -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L220" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:uncheckedIShiftRL#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:int2Word#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">int2Word# :: Int -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L223" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:int2Word#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:word2Int#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">word2Int# :: Word -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L226" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:word2Int#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:narrow8Word#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">narrow8Word# :: Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L231" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:narrow8Word#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:narrow16Word#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">narrow16Word# :: Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L232" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:narrow16Word#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:narrow32Word#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">narrow32Word# :: Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L233" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:narrow32Word#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:narrow8Int#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">narrow8Int# :: Int -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L237" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:narrow8Int#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:narrow16Int#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">narrow16Int# :: Int -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L238" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:narrow16Int#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:narrow32Int#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">narrow32Int# :: Int -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L239" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:narrow32Int#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:signExtend" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">signExtend :: Int -&gt; Int -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L242" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:signExtend" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:popCnt#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">popCnt# :: Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L245" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:popCnt#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:popCnt8#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">popCnt8# :: Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L246" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:popCnt8#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:popCnt16#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">popCnt16# :: Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L247" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:popCnt16#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:popCnt32#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">popCnt32# :: Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L248" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:popCnt32#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:popCnt64#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">popCnt64# :: Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L249" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:popCnt64#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:clz#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">clz# :: Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L252" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:clz#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:clz8#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">clz8# :: Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L253" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:clz8#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:clz16#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">clz16# :: Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L254" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:clz16#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:clz32#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">clz32# :: Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L255" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:clz32#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:clz64#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">clz64# :: Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L256" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:clz64#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:ctz#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">ctz# :: Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L259" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:ctz#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:ctz8#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">ctz8# :: Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L260" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:ctz8#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:ctz16#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">ctz16# :: Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L261" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:ctz16#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:ctz32#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">ctz32# :: Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L262" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:ctz32#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:ctz64#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">ctz64# :: Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L263" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:ctz64#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:byteSwap#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">byteSwap# :: Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L267" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:byteSwap#" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    The bytes of the word in reverse order.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:byteSwap64#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">byteSwap64# :: Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L268" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:byteSwap64#" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    The bytes of the word in reverse order.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:byteSwap16#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">byteSwap16# :: Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L271" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:byteSwap16#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:byteSwap32#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">byteSwap32# :: Word -&gt; Word</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L272" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:byteSwap32#" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:addIntC#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">addIntC# :: Int -&gt; Int -&gt; (Int, Int)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L276" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:addIntC#" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    The sum and whether it overflowed (non-zero).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:subIntC#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">subIntC# :: Int -&gt; Int -&gt; (Int, Int)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L279" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:subIntC#" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    The sum and whether it overflowed (non-zero).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:mulIntMayOflo#" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">mulIntMayOflo# :: Int -&gt; Int -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;GHC&#x2F;PrimOps.hs#L285" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:mulIntMayOflo#" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Non-zero when the product may overflow.
+                </div>
+                
+                
+            </div>
+            
+        </div>
+    </div>
+    
+
+    
+</article>
+
+    </main>
+
+    
+<!-- Right sidebar: On this page -->
+<aside class="toc-sidebar" id="toc-sidebar">
+    <div class="toc-header">
+        <span class="toc-label">On this page</span>
+        <button class="toc-toggle" id="toc-toggle" aria-label="Toggle table of contents">
+            <span class="toc-toggle-icon">▼</span>
+        </button>
+    </div>
+    <nav class="toc-content" id="toc-content">
+        <ul class="toc-list">
+            
+            
+            
+            <li class="toc-section">
+                <a href="#functions" class="toc-section-link">Functions</a>
+                <ul class="toc-items">
+                    
+                    <li><a href="#v:isTrue#">isTrue#</a></li>
+                    
+                    <li><a href="#v:tagToEnum#">tagToEnum#</a></li>
+                    
+                    <li><a href="#v:bit">bit</a></li>
+                    
+                    <li><a href="#v:==#">==#</a></li>
+                    
+                    <li><a href="#v:&#x2F;=#">&#x2F;=#</a></li>
+                    
+                    <li><a href="#v:&lt;#">&lt;#</a></li>
+                    
+                    <li><a href="#v:&lt;=#">&lt;=#</a></li>
+                    
+                    <li><a href="#v:&gt;#">&gt;#</a></li>
+                    
+                    <li><a href="#v:&gt;=#">&gt;=#</a></li>
+                    
+                    <li><a href="#v:==##">==##</a></li>
+                    
+                    <li><a href="#v:&#x2F;=##">&#x2F;=##</a></li>
+                    
+                    <li><a href="#v:&lt;##">&lt;##</a></li>
+                    
+                    <li><a href="#v:&lt;=##">&lt;=##</a></li>
+                    
+                    <li><a href="#v:&gt;##">&gt;##</a></li>
+                    
+                    <li><a href="#v:&gt;=##">&gt;=##</a></li>
+                    
+                    <li><a href="#v:eqChar#">eqChar#</a></li>
+                    
+                    <li><a href="#v:neChar#">neChar#</a></li>
+                    
+                    <li><a href="#v:ltChar#">ltChar#</a></li>
+                    
+                    <li><a href="#v:leChar#">leChar#</a></li>
+                    
+                    <li><a href="#v:gtChar#">gtChar#</a></li>
+                    
+                    <li><a href="#v:geChar#">geChar#</a></li>
+                    
+                    <li><a href="#v:eqWord#">eqWord#</a></li>
+                    
+                    <li><a href="#v:neWord#">neWord#</a></li>
+                    
+                    <li><a href="#v:ltWord#">ltWord#</a></li>
+                    
+                    <li><a href="#v:leWord#">leWord#</a></li>
+                    
+                    <li><a href="#v:gtWord#">gtWord#</a></li>
+                    
+                    <li><a href="#v:geWord#">geWord#</a></li>
+                    
+                    <li><a href="#v:eqFloat#">eqFloat#</a></li>
+                    
+                    <li><a href="#v:neFloat#">neFloat#</a></li>
+                    
+                    <li><a href="#v:ltFloat#">ltFloat#</a></li>
+                    
+                    <li><a href="#v:leFloat#">leFloat#</a></li>
+                    
+                    <li><a href="#v:gtFloat#">gtFloat#</a></li>
+                    
+                    <li><a href="#v:geFloat#">geFloat#</a></li>
+                    
+                    <li><a href="#v:eqAddr#">eqAddr#</a></li>
+                    
+                    <li><a href="#v:neAddr#">neAddr#</a></li>
+                    
+                    <li><a href="#v:ltAddr#">ltAddr#</a></li>
+                    
+                    <li><a href="#v:leAddr#">leAddr#</a></li>
+                    
+                    <li><a href="#v:gtAddr#">gtAddr#</a></li>
+                    
+                    <li><a href="#v:geAddr#">geAddr#</a></li>
+                    
+                    <li><a href="#v:build">build</a></li>
+                    
+                    <li><a href="#v:augment">augment</a></li>
+                    
+                    <li><a href="#v:plusWord#">plusWord#</a></li>
+                    
+                    <li><a href="#v:minusWord#">minusWord#</a></li>
+                    
+                    <li><a href="#v:timesWord#">timesWord#</a></li>
+                    
+                    <li><a href="#v:quotWord#">quotWord#</a></li>
+                    
+                    <li><a href="#v:remWord#">remWord#</a></li>
+                    
+                    <li><a href="#v:quotRemWord#">quotRemWord#</a></li>
+                    
+                    <li><a href="#v:timesWord2#">timesWord2#</a></li>
+                    
+                    <li><a href="#v:plusWord2#">plusWord2#</a></li>
+                    
+                    <li><a href="#v:and#">and#</a></li>
+                    
+                    <li><a href="#v:or#">or#</a></li>
+                    
+                    <li><a href="#v:xor#">xor#</a></li>
+                    
+                    <li><a href="#v:not#">not#</a></li>
+                    
+                    <li><a href="#v:andI#">andI#</a></li>
+                    
+                    <li><a href="#v:orI#">orI#</a></li>
+                    
+                    <li><a href="#v:xorI#">xorI#</a></li>
+                    
+                    <li><a href="#v:notI#">notI#</a></li>
+                    
+                    <li><a href="#v:uncheckedShiftL#">uncheckedShiftL#</a></li>
+                    
+                    <li><a href="#v:uncheckedShiftRL#">uncheckedShiftRL#</a></li>
+                    
+                    <li><a href="#v:uncheckedIShiftL#">uncheckedIShiftL#</a></li>
+                    
+                    <li><a href="#v:uncheckedIShiftRA#">uncheckedIShiftRA#</a></li>
+                    
+                    <li><a href="#v:uncheckedIShiftRL#">uncheckedIShiftRL#</a></li>
+                    
+                    <li><a href="#v:int2Word#">int2Word#</a></li>
+                    
+                    <li><a href="#v:word2Int#">word2Int#</a></li>
+                    
+                    <li><a href="#v:narrow8Word#">narrow8Word#</a></li>
+                    
+                    <li><a href="#v:narrow16Word#">narrow16Word#</a></li>
+                    
+                    <li><a href="#v:narrow32Word#">narrow32Word#</a></li>
+                    
+                    <li><a href="#v:narrow8Int#">narrow8Int#</a></li>
+                    
+                    <li><a href="#v:narrow16Int#">narrow16Int#</a></li>
+                    
+                    <li><a href="#v:narrow32Int#">narrow32Int#</a></li>
+                    
+                    <li><a href="#v:signExtend">signExtend</a></li>
+                    
+                    <li><a href="#v:popCnt#">popCnt#</a></li>
+                    
+                    <li><a href="#v:popCnt8#">popCnt8#</a></li>
+                    
+                    <li><a href="#v:popCnt16#">popCnt16#</a></li>
+                    
+                    <li><a href="#v:popCnt32#">popCnt32#</a></li>
+                    
+                    <li><a href="#v:popCnt64#">popCnt64#</a></li>
+                    
+                    <li><a href="#v:clz#">clz#</a></li>
+                    
+                    <li><a href="#v:clz8#">clz8#</a></li>
+                    
+                    <li><a href="#v:clz16#">clz16#</a></li>
+                    
+                    <li><a href="#v:clz32#">clz32#</a></li>
+                    
+                    <li><a href="#v:clz64#">clz64#</a></li>
+                    
+                    <li><a href="#v:ctz#">ctz#</a></li>
+                    
+                    <li><a href="#v:ctz8#">ctz8#</a></li>
+                    
+                    <li><a href="#v:ctz16#">ctz16#</a></li>
+                    
+                    <li><a href="#v:ctz32#">ctz32#</a></li>
+                    
+                    <li><a href="#v:ctz64#">ctz64#</a></li>
+                    
+                    <li><a href="#v:byteSwap#">byteSwap#</a></li>
+                    
+                    <li><a href="#v:byteSwap64#">byteSwap64#</a></li>
+                    
+                    <li><a href="#v:byteSwap16#">byteSwap16#</a></li>
+                    
+                    <li><a href="#v:byteSwap32#">byteSwap32#</a></li>
+                    
+                    <li><a href="#v:addIntC#">addIntC#</a></li>
+                    
+                    <li><a href="#v:subIntC#">subIntC#</a></li>
+                    
+                    <li><a href="#v:mulIntMayOflo#">mulIntMayOflo#</a></li>
+                    
+                </ul>
+            </li>
+            
+            
+        </ul>
+    </nav>
+</aside>
+
+
+    <div class="search-modal" id="search-modal" hidden>
+        <div class="search-modal-content">
+            <div class="search-modal__header">
+                <span class="search-modal__dot"></span>
+                <span class="search-modal__dot"></span>
+                <span class="search-modal__dot"></span>
+                <span class="search-modal__title">Search</span>
+            </div>
+            <input type="text" id="search-input" placeholder="Type to search...">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+</body>
+</html>

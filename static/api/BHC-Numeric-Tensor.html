@@ -1,0 +1,3448 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BHC.Numeric.Tensor - BHC Documentation</title>
+    <link rel="stylesheet" href="&#x2F;bhc&#x2F;api/css/style.css">
+    <script defer src="&#x2F;bhc&#x2F;api/js/main.js"></script>
+</head>
+<body>
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <a href="&#x2F;bhc&#x2F;api/" class="logo">BHC</a>
+            <div class="header-controls">
+                
+                <div class="version-select">
+                    <select id="version-select" aria-label="Select version">
+                        <option value="main" selected>main</option>
+                        
+                    </select>
+                </div>
+                
+                <button class="theme-toggle" aria-label="Toggle dark mode">
+                    <span class="icon-sun">☀</span>
+                    <span class="icon-moon">☾</span>
+                </button>
+            </div>
+        </div>
+        <div class="search-box">
+            <input type="text" id="search" placeholder="Search (/)..." aria-label="Search">
+        </div>
+        
+<nav class="nav-tree">
+    <h3>Modules</h3>
+    <ul>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Accum.html">Control.Monad.Trans.Accum</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Except.html">Control.Monad.Trans.Except</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-State.html">Control.Monad.Trans.State</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Cont.html">Control.Monad.Trans.Cont</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Class.html">Control.Monad.Trans.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer.html">Control.Monad.Trans.Writer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS-CPS.html">Control.Monad.Trans.RWS.CPS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS-Lazy.html">Control.Monad.Trans.RWS.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS-Strict.html">Control.Monad.Trans.RWS.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Select.html">Control.Monad.Trans.Select</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Reader.html">Control.Monad.Trans.Reader</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Maybe.html">Control.Monad.Trans.Maybe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-State-Lazy.html">Control.Monad.Trans.State.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-State-Strict.html">Control.Monad.Trans.State.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS.html">Control.Monad.Trans.RWS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Identity.html">Control.Monad.Trans.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer-CPS.html">Control.Monad.Trans.Writer.CPS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer-Lazy.html">Control.Monad.Trans.Writer.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer-Strict.html">Control.Monad.Trans.Writer.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Reader-Class.html">Control.Monad.Reader.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans.html">Control.Monad.Trans</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Except.html">Control.Monad.Except</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-State.html">Control.Monad.State</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Cont.html">Control.Monad.Cont</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Writer.html">Control.Monad.Writer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-RWS-Strict.html">Control.Monad.RWS.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Reader.html">Control.Monad.Reader</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-State-Class.html">Control.Monad.State.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-State-Strict.html">Control.Monad.State.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-RWS.html">Control.Monad.RWS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Identity.html">Control.Monad.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Writer-Class.html">Control.Monad.Writer.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Writer-Strict.html">Control.Monad.Writer.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Error-Class.html">Control.Monad.Error.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-IO-Class.html">Control.Monad.IO.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Constant.html">Data.Functor.Constant</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Identity.html">Data.Functor.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Trans.html">BHC.Control.Monad.Trans</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Except.html">BHC.Control.Monad.Except</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-State.html">BHC.Control.Monad.State</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Cont.html">BHC.Control.Monad.Cont</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Writer.html">BHC.Control.Monad.Writer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Reader.html">BHC.Control.Monad.Reader</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Maybe.html">BHC.Control.Monad.Maybe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-RWS.html">BHC.Control.Monad.RWS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Identity.html">BHC.Control.Monad.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Einsum.html">BHC.Numeric.Einsum</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Tensor-Shaped.html">BHC.Numeric.Tensor.Shaped</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Vector.html">BHC.Numeric.Vector</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-BLAS.html">BHC.Numeric.BLAS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-SIMD.html">BHC.Numeric.SIMD</a>
+        </li>
+        
+        <li class="active">
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Tensor.html">BHC.Numeric.Tensor</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Sparse.html">BHC.Numeric.Sparse</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Grad.html">BHC.Numeric.Grad</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Process.html">BHC.System.Process</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-FilePath.html">BHC.System.FilePath</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Directory.html">BHC.System.Directory</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Exit.html">BHC.System.Exit</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Environment.html">BHC.System.Environment</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-IO.html">BHC.System.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Numeric-Natural.html">Numeric.Natural</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Lift.html">Control.Monad.Lift</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Fix.html">Control.Monad.Fix</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST.html">Control.Monad.ST</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Lazy.html">Control.Monad.ST.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Strict.html">Control.Monad.ST.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Unsafe.html">Control.Monad.ST.Unsafe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Internal.html">Control.Monad.ST.Internal</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Applicative-Wrapped.html">Control.Applicative.Wrapped</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Applicative-ZipList.html">Control.Applicative.ZipList</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Async.html">Control.Exception.Async</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Catches.html">Control.Exception.Catches</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Masking.html">Control.Exception.Masking</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Assert.html">Control.Exception.Assert</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-DeepSeq-Lifted.html">Control.DeepSeq.Lifted</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-Yield.html">Control.Concurrent.Yield</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Text-ParserCombinators-ReadP.html">Text.ParserCombinators.ReadP</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Text-ParserCombinators-ReadPrec.html">Text.ParserCombinators.ReadPrec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Text-Read-Lex.html">Text.Read.Lex</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-C-Types.html">Foreign.C.Types</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-C-ConstPtr.html">Foreign.C.ConstPtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-Marshal-Utils.html">Foreign.Marshal.Utils</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-Marshal-Array.html">Foreign.Marshal.Array</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-ForeignPtr.html">Foreign.ForeignPtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-ForeignPtr-Unsafe.html">Foreign.ForeignPtr.Unsafe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-StablePtr.html">Foreign.StablePtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-PrimState.html">GHC.PrimState</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Types-Spec.html">GHC.Types.Spec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Stack-SrcLoc.html">GHC.Stack.SrcLoc</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Foreign.html">GHC.Foreign</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Fingerprint.html">GHC.Fingerprint</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Show-Prec.html">GHC.Show.Prec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IORef-Atomic.html">GHC.IORef.Atomic</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IsList.html">GHC.IsList</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-PrimOps.html">GHC.PrimOps</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-RuntimeRep.html">GHC.RuntimeRep</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Num-Natural.html">GHC.Num.Natural</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Num-Integer-View.html">GHC.Num.Integer.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Num-BigNat.html">GHC.Num.BigNat</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-ForeignPtr.html">GHC.ForeignPtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Read-Prec.html">GHC.Read.Prec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-ST.html">GHC.ST</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO.html">GHC.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Conc-Fork.html">GHC.Conc.Fork</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Conc-Sync.html">GHC.Conc.Sync</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Fingerprint-Type.html">GHC.Fingerprint.Type</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Generics.html">GHC.Generics</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Buffer.html">GHC.IO.Buffer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-Types.html">GHC.IO.Encoding.Types</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-UTF8.html">GHC.IO.Encoding.UTF8</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-Failure.html">GHC.IO.Encoding.Failure</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-UTF16.html">GHC.IO.Encoding.UTF16</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding.html">GHC.IO.Encoding</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Unmask.html">GHC.IO.Unmask</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/System-Mem-StableName.html">System.Mem.StableName</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/System-IO-Fix.html">System.IO.Fix</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Tuple-Solo.html">Data.Tuple.Solo</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Const.html">Data.Functor.Const</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Product.html">Data.Functor.Product</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Sum.html">Data.Functor.Sum</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Classes.html">Data.Functor.Classes</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Compose.html">Data.Functor.Compose</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Ix.html">Data.Ix</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Semigroup.html">Data.Semigroup</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-STRef.html">Data.STRef</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Word-ByteSwap.html">Data.Word.ByteSwap</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Complex.html">Data.Complex</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Proxy.html">Data.Proxy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Fixed.html">Data.Fixed</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Void.html">Data.Void</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Tree.html">Data.Tree</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Monoid.html">Data.Monoid</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Ord-Down.html">Data.Ord.Down</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Bifoldable.html">Data.Bifoldable</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array.html">Data.Array</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Bits-Sized.html">Data.Bits.Sized</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Semigroup-Idempotent.html">Data.Semigroup.Idempotent</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Semigroup-Internal.html">Data.Semigroup.Internal</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Data-Rep.html">Data.Data.Rep</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Bifunctor.html">Data.Bifunctor</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array-IArray.html">Data.Array.IArray</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array-Byte.html">Data.Array.Byte</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array-Unboxed.html">Data.Array.Unboxed</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Type-Coercion.html">Data.Type.Coercion</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Category.html">BHC.Control.Category</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Arrow.html">BHC.Control.Arrow</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Exception.html">BHC.Control.Exception</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Applicative.html">BHC.Control.Applicative</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad.html">BHC.Control.Monad</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Char.html">BHC.Data.Char</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Ord.html">BHC.Data.Ord</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Either.html">BHC.Data.Either</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Function.html">BHC.Data.Function</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Tuple.html">BHC.Data.Tuple</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Maybe.html">BHC.Data.Maybe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-String.html">BHC.Data.String</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-List.html">BHC.Data.List</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Type-Reflection-Unsafe.html">Type.Reflection.Unsafe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Type-Reflection.html">Type.Reflection</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-JSON.html">BHC.Data.JSON</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Random.html">BHC.Data.Random</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Time.html">BHC.Data.Time</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Internal-View.html">Data.ByteString.Internal.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Short-View.html">Data.ByteString.Short.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Builder-Extra.html">Data.ByteString.Builder.Extra</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Builder-Prim.html">Data.ByteString.Builder.Prim</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Text-Internal-View.html">Data.Text.Internal.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Text-Lazy-Chunks.html">Data.Text.Lazy.Chunks</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Text-Array.html">Data.Text.Array</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text.html">BHC.Data.Text</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString.html">BHC.Data.ByteString</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString-Char8.html">BHC.Data.ByteString.Char8</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString-Lazy.html">BHC.Data.ByteString.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString-Builder.html">BHC.Data.ByteString.Builder</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Lazy-Encoding.html">BHC.Data.Text.Lazy.Encoding</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Lazy-IO.html">BHC.Data.Text.Lazy.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Lazy.html">BHC.Data.Text.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Encoding.html">BHC.Data.Text.Encoding</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-IO.html">BHC.Data.Text.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-STM.html">Control.Monad.STM</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-STM-Internal.html">Control.Monad.STM.Internal</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM.html">Control.Concurrent.STM</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TVar.html">Control.Concurrent.STM.TVar</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TMVar.html">Control.Concurrent.STM.TMVar</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TBQueue.html">Control.Concurrent.STM.TBQueue</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TChan.html">Control.Concurrent.STM.TChan</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TSem.html">Control.Concurrent.STM.TSem</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TQueue.html">Control.Concurrent.STM.TQueue</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Concurrent-Scope.html">BHC.Control.Concurrent.Scope</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Concurrent-STM.html">BHC.Control.Concurrent.STM</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-IntSet-Folds.html">Data.IntSet.Folds</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Set.html">BHC.Data.Set</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Map.html">BHC.Data.Map</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Sequence.html">BHC.Data.Sequence</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-IntSet.html">BHC.Data.IntSet</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-IntMap.html">BHC.Data.IntMap</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-FFI.html">H26.FFI</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Text.html">H26.Text</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Vector.html">H26.Vector</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-BLAS.html">H26.BLAS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Concurrency.html">H26.Concurrency</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Numeric.html">H26.Numeric</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-JSON.html">H26.JSON</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Prelude.html">H26.Prelude</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Tensor.html">H26.Tensor</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Bytes.html">H26.Bytes</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Random.html">H26.Random</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Time.html">H26.Time</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Prelude.html">BHC.Prelude</a>
+        </li>
+        
+    </ul>
+</nav>
+
+    </nav>
+
+    <main class="content">
+        
+<article class="module-page">
+    <!-- Module Header Frame -->
+    <div class="page-header">
+        <div class="page-header__bar">
+            <span class="page-header__label">Module</span>
+            
+            <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs" class="source-link" title="View source">
+                <span class="source-icon">{ }</span>
+                <span class="source-path">stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs</span>
+            </a>
+            
+            
+        </div>
+        <div class="page-header__content">
+            <h1>BHC.Numeric.Tensor</h1>
+            
+        </div>
+    </div>
+
+    
+    <!-- Types Section Frame -->
+    <div id="types" class="decl-section">
+        <div class="decl-section__header">
+            <span class="decl-section__label">Types</span>
+        </div>
+        <div class="decl-section__content">
+            
+            <div id="t:Tensor" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">data Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L106" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:Tensor" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>Tensor { tensorData :: !(VU.Vector a), tensorShape :: ![Int], tensorStride :: ![Int], tensorOffset :: !Int }</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    N-dimensional tensor with element type @a@.
+                </div>
+                
+            </div>
+            
+            <div id="t:DType" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">data DType</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L114" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:DType" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>Float16</code>
+                        
+                    </div>
+                    
+                    <div class="constructor">
+                        <code>Float32</code>
+                        
+                    </div>
+                    
+                    <div class="constructor">
+                        <code>Float64</code>
+                        
+                    </div>
+                    
+                    <div class="constructor">
+                        <code>Int8</code>
+                        
+                    </div>
+                    
+                    <div class="constructor">
+                        <code>Int16</code>
+                        
+                    </div>
+                    
+                    <div class="constructor">
+                        <code>Int32</code>
+                        
+                    </div>
+                    
+                    <div class="constructor">
+                        <code>Int64</code>
+                        
+                    </div>
+                    
+                    <div class="constructor">
+                        <code>UInt8</code>
+                        
+                    </div>
+                    
+                    <div class="constructor">
+                        <code>Bool</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    Data type enumeration.
+                </div>
+                
+            </div>
+            
+            <div id="t:Shape" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type Shape = [Int]</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L127" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:Shape" class="anchor">#</a>
+                </div>
+                
+                
+                <div class="decl-doc">
+                    Shape type (list of dimensions).
+                </div>
+                
+            </div>
+            
+        </div>
+    </div>
+    
+
+    
+
+    
+    <!-- Functions Section Frame -->
+    <div id="functions" class="decl-section">
+        <div class="decl-section__header">
+            <span class="decl-section__label">Functions</span>
+        </div>
+        <div class="decl-section__content">
+            
+            <div id="v:zeros" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">zeros :: (Num a, Unbox a) =&gt; Shape -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L141" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:zeros" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Create a tensor filled with zeros.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:ones" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">ones :: (Num a, Unbox a) =&gt; Shape -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L156" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:ones" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Create a tensor filled with ones.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:full" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">full :: (Unbox a) =&gt; Shape -&gt; a -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L168" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:full" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Create a tensor filled with a constant value.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:fromList" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">fromList :: (Unbox a) =&gt; [[a]] -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L180" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:fromList" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Create a 2D tensor from a nested list.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:fromListFlat" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">fromListFlat :: (Unbox a) =&gt; Shape -&gt; [a] -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L195" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:fromListFlat" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Create a tensor from a flat list with specified shape.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:arange" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">arange :: (Num a, Ord a, Unbox a) =&gt; a -&gt; a -&gt; a -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L215" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:arange" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Create a 1D tensor with values in the range [start, end) with given step.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:linspace" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">linspace :: (Fractional a, Unbox a) =&gt; a -&gt; a -&gt; Int -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L233" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:linspace" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Create a 1D tensor with @n@ evenly spaced values from @start@ to @end@ (inclusive).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:eye" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">eye :: (Num a, Unbox a) =&gt; Int -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L254" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:eye" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n²)</em>. Create an n×n identity matrix.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:diag" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">diag :: (Num a, Unbox a) =&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L263" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:diag" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Create diagonal matrix from vector.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:rand" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">rand :: Shape -&gt; IO (Tensor Float)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L275" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:rand" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Create tensor with uniform random values in [0, 1).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:randn" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">randn :: Shape -&gt; IO (Tensor Float)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L287" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:randn" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Create tensor with standard normal random values.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:shape" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">shape :: (Tensor a) -&gt; Shape</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L313" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:shape" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(1)</em>. Get the shape of a tensor (list of dimensions).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:rank" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">rank :: (Tensor a) -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L323" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:rank" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(1)</em>. Get the rank (number of dimensions) of a tensor.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:size" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">size :: (Tensor a) -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L330" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:size" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(1)</em>. Get the total number of elements in a tensor.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:reshape" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">reshape :: (Unbox a) =&gt; Shape -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L343" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:reshape" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Reshape a tensor to a new shape.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:flatten" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">flatten :: (Unbox a) =&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L355" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:flatten" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Flatten a tensor to a 1D tensor.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:squeeze" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">squeeze :: (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L362" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:squeeze" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(1)</em>. Remove all dimensions of size 1.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:unsqueeze" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">unsqueeze :: Int -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L377" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:unsqueeze" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(1)</em>. Add a dimension of size 1 at the specified position.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:transpose" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">transpose :: (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L391" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:transpose" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(1)</em>. Transpose a 2D tensor (swap rows and columns).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:permute" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">permute :: [Int] -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L402" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:permute" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(1)</em>. Permute the dimensions of a tensor.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:broadcast" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">broadcast :: (Unbox a) =&gt; Shape -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L409" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:broadcast" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Broadcast tensor to larger shape.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:expand" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">expand :: (Unbox a) =&gt; Shape -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L427" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:expand" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Expand tensor (alias for broadcast).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:!" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">! :: (Unbox a) =&gt; (Tensor a) -&gt; [Int] -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L438" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:!" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Index into tensor.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:index" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">index :: (Unbox a) =&gt; (Tensor a) -&gt; [Int] -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L442" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:index" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Index into tensor (function form).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:slice" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">slice :: [(Int, Int)] -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L453" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:slice" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Slice tensor along dimensions.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:narrow" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">narrow :: Int -&gt; Int -&gt; Int -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L462" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:narrow" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Narrow tensor along one dimension.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:gather" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">gather :: (Unbox a, Unbox Int) =&gt; Int -&gt; (Tensor Int) -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L473" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:gather" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Gather elements along axis using indices.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:scatter" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">scatter :: (Unbox a, Unbox Int) =&gt; Int -&gt; (Tensor Int) -&gt; (Tensor a) -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L490" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:scatter" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Scatter values into tensor at indices.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:masked" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">masked :: (Unbox a) =&gt; (Tensor Bool) -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L507" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:masked" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Select elements using boolean mask.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tMap" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tMap :: (Unbox a, Unbox b) =&gt; (a -&gt; b) -&gt; (Tensor a) -&gt; Tensor b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L536" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tMap" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Map a function over all tensor elements.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tZipWith" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tZipWith :: (Unbox a, Unbox b, Unbox c) =&gt; (a -&gt; b -&gt; c) -&gt; (Tensor a) -&gt; (Tensor b) -&gt; Tensor c</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L559" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tZipWith" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Combine two tensors element-wise with a binary function.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tAdd" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tAdd :: (Num a, Unbox a) =&gt; (Tensor a) -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L573" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tAdd" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Element-wise addition.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tSub" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tSub :: (Num a, Unbox a) =&gt; (Tensor a) -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L577" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tSub" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Element-wise subtraction.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tMul" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tMul :: (Num a, Unbox a) =&gt; (Tensor a) -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L581" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tMul" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Element-wise multiplication (Hadamard product).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tDiv" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tDiv :: (Fractional a, Unbox a) =&gt; (Tensor a) -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L585" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tDiv" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Element-wise division.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tNeg" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tNeg :: (Num a, Unbox a) =&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L589" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tNeg" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Negate all elements.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tAbs" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tAbs :: (Num a, Unbox a) =&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L593" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tAbs" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Absolute value of all elements.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tSign" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tSign :: (Num a, Unbox a) =&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L597" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tSign" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Sign of each element (-1, 0, or 1).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tSqrt" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tSqrt :: (Floating a, Unbox a) =&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L601" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tSqrt" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Square root of all elements.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tExp" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tExp :: (Floating a, Unbox a) =&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L605" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tExp" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Exponential (e^x) of all elements.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tLog" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tLog :: (Floating a, Unbox a) =&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L609" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tLog" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Natural logarithm of all elements.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tPow" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tPow :: (Floating a, Unbox a) =&gt; (Tensor a) -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L613" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tPow" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Element-wise power.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tSin" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tSin :: (Floating a, Unbox a) =&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L617" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tSin" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Sine of all elements (radians).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tCos" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tCos :: (Floating a, Unbox a) =&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L621" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tCos" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Cosine of all elements (radians).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tTan" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tTan :: (Floating a, Unbox a) =&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L625" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tTan" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Tangent of all elements (radians).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tSinh" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tSinh :: (Floating a, Unbox a) =&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L629" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tSinh" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Hyperbolic sine of all elements.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tCosh" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tCosh :: (Floating a, Unbox a) =&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L633" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tCosh" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Hyperbolic cosine of all elements.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tTanh" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tTanh :: (Floating a, Unbox a) =&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L639" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tTanh" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Hyperbolic tangent of all elements.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tFloor" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tFloor :: (RealFrac a, Unbox a) =&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L643" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tFloor" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Floor of all elements.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tCeil" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tCeil :: (RealFrac a, Unbox a) =&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L647" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tCeil" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Ceiling of all elements.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tRound" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tRound :: (RealFrac a, Unbox a) =&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L651" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tRound" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Round all elements to nearest integer.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tMin" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tMin :: (Ord a, Unbox a) =&gt; (Tensor a) -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L655" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tMin" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Element-wise minimum of two tensors.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tMax" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tMax :: (Ord a, Unbox a) =&gt; (Tensor a) -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L659" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tMax" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Element-wise maximum of two tensors.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tClamp" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tClamp :: (Ord a, Unbox a) =&gt; a -&gt; a -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L666" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tClamp" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Clamp all values to the range [lo, hi].
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tSum" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tSum :: (Num a, Unbox a) =&gt; (Tensor a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L689" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tSum" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Sum of all elements.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tProduct" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tProduct :: (Num a, Unbox a) =&gt; (Tensor a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L699" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tProduct" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Product of all elements.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tMean" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tMean :: (Fractional a, Unbox a) =&gt; (Tensor a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L708" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tMean" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Arithmetic mean of all elements.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tVar" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tVar :: (Floating a, Unbox a) =&gt; (Tensor a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L720" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tVar" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Population variance of all elements.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tStd" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tStd :: (Floating a, Unbox a) =&gt; (Tensor a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L732" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tStd" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Population standard deviation of all elements.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tMin&#x27;" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tMin&#x27; :: (Ord a, Unbox a) =&gt; (Tensor a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L741" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tMin&#x27;" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Minimum element of the tensor.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tMax&#x27;" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tMax&#x27; :: (Ord a, Unbox a) =&gt; (Tensor a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L750" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tMax&#x27;" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Maximum element of the tensor.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tArgmin" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tArgmin :: (Ord a, Unbox a) =&gt; (Tensor a) -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L759" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tArgmin" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Index of the minimum element (flat index).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tArgmax" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tArgmax :: (Ord a, Unbox a) =&gt; (Tensor a) -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L768" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tArgmax" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Index of the maximum element (flat index).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tAny" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tAny :: (Tensor Bool) -&gt; Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L777" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tAny" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. True if any element is True.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tAll" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tAll :: (Tensor Bool) -&gt; Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L786" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tAll" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. True if all elements are True.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tFoldl&#x27;" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tFoldl&#x27; :: (Unbox a) =&gt; (b -&gt; a -&gt; b) -&gt; b -&gt; (Tensor a) -&gt; b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L790" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tFoldl&#x27;" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:sumAxis" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">sumAxis :: (Num a, Unbox a) =&gt; Int -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L809" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:sumAxis" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Sum along a specified axis.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:productAxis" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">productAxis :: (Num a, Unbox a) =&gt; Int -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L818" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:productAxis" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Product along a specified axis.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:meanAxis" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">meanAxis :: (Fractional a, Unbox a) =&gt; Int -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L827" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:meanAxis" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Mean along a specified axis.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:minAxis" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">minAxis :: (Ord a, Unbox a, Bounded a) =&gt; Int -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L837" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:minAxis" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Minimum along a specified axis.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:maxAxis" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">maxAxis :: (Ord a, Unbox a, Bounded a) =&gt; Int -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L844" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:maxAxis" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Maximum along a specified axis.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:argminAxis" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">argminAxis :: (Ord a, Unbox a) =&gt; Int -&gt; (Tensor a) -&gt; Tensor Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L853" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:argminAxis" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Index of minimum along a specified axis.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:argmaxAxis" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">argmaxAxis :: (Ord a, Unbox a) =&gt; Int -&gt; (Tensor a) -&gt; Tensor Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L862" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:argmaxAxis" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Index of maximum along a specified axis.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:reduceAxis" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">reduceAxis :: (Unbox a) =&gt; (a -&gt; a -&gt; a) -&gt; a -&gt; Int -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L866" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:reduceAxis" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:argReduceAxis" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">argReduceAxis :: (Unbox a) =&gt; (a -&gt; a -&gt; Bool) -&gt; Int -&gt; (Tensor a) -&gt; Tensor Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L886" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:argReduceAxis" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:dot" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">dot :: (Num a, Unbox a) =&gt; (Tensor a) -&gt; (Tensor a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L933" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:dot" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Dot product (inner product) of two 1D tensors.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:matmul" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">matmul :: (Num a, Unbox a) =&gt; (Tensor a) -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L953" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:matmul" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n·m·k)</em>. Matrix multiplication.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:outer" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">outer :: (Num a, Unbox a) =&gt; (Tensor a) -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L984" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:outer" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:inner" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">inner :: (Num a, Unbox a) =&gt; (Tensor a) -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1003" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:inner" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Generalized inner product.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:norm" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">norm :: (Floating a, Unbox a) =&gt; (Tensor a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1020" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:norm" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. L2 (Frobenius) norm.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:normalize" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">normalize :: (Floating a, Unbox a) =&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1031" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:normalize" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Normalize tensor to unit norm.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:trace" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">trace :: (Num a, Unbox a) =&gt; (Tensor a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1040" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:trace" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Matrix trace (sum of diagonal elements).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:det" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">det :: (Floating a, Unbox a) =&gt; (Tensor a) -&gt; a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1057" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:det" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n³)</em>. Matrix determinant.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:inv" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">inv :: (Floating a, Ord a, Unbox a) =&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1083" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:inv" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n³)</em>. Matrix inverse using Gauss-Jordan elimination.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:solve" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">solve :: (Floating a, Ord a, Unbox a) =&gt; (Tensor a) -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1130" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:solve" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n³)</em>. Solve linear system Ax = b.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:lstsq" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">lstsq :: (Floating a, Ord a, Unbox a) =&gt; (Tensor a) -&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1143" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:lstsq" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n²m)</em>. Least squares solution.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:eig" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">eig :: (Floating a, Ord a, Unbox a) =&gt; (Tensor a) -&gt; (Tensor a, Tensor a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1158" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:eig" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Eigenvalue decomposition using power iteration.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:svd" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">svd :: (Floating a, Ord a, Unbox a) =&gt; (Tensor a) -&gt; (Tensor a, Tensor a, Tensor a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1191" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:svd" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Singular value decomposition.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:qr" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">qr :: (Floating a, Ord a, Unbox a) =&gt; (Tensor a) -&gt; (Tensor a, Tensor a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1223" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:qr" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n²m)</em>. QR decomposition using Gram-Schmidt orthogonalization.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:cholesky" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">cholesky :: (Floating a, Ord a, Unbox a) =&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1276" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:cholesky" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n³)</em>. Cholesky decomposition.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:luDecomp" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">luDecomp :: (Floating a, Ord a, Unbox a) =&gt; (Tensor a) -&gt; (Tensor a, Tensor a, a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1308" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:luDecomp" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tEq" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tEq :: (Eq a, Unbox a) =&gt; (Tensor a) -&gt; (Tensor a) -&gt; Tensor Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1349" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tEq" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Element-wise equality comparison.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tNe" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tNe :: (Eq a, Unbox a) =&gt; (Tensor a) -&gt; (Tensor a) -&gt; Tensor Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1356" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tNe" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Element-wise inequality comparison.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tLt" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tLt :: (Ord a, Unbox a) =&gt; (Tensor a) -&gt; (Tensor a) -&gt; Tensor Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1363" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tLt" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Element-wise less-than comparison.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tLe" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tLe :: (Ord a, Unbox a) =&gt; (Tensor a) -&gt; (Tensor a) -&gt; Tensor Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1370" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tLe" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Element-wise less-than-or-equal comparison.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tGt" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tGt :: (Ord a, Unbox a) =&gt; (Tensor a) -&gt; (Tensor a) -&gt; Tensor Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1377" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tGt" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Element-wise greater-than comparison.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tGe" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tGe :: (Ord a, Unbox a) =&gt; (Tensor a) -&gt; (Tensor a) -&gt; Tensor Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1384" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tGe" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Element-wise greater-than-or-equal comparison.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tIsNan" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tIsNan :: (RealFloat a, Unbox a) =&gt; (Tensor a) -&gt; Tensor Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1391" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tIsNan" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Check each element for NaN (Not a Number).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tIsInf" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tIsInf :: (RealFloat a, Unbox a) =&gt; (Tensor a) -&gt; Tensor Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1398" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tIsInf" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Check each element for infinity.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:tIsFinite" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">tIsFinite :: (RealFloat a, Unbox a) =&gt; (Tensor a) -&gt; Tensor Bool</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1407" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:tIsFinite" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Check each element for finiteness.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:cast" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">cast :: (Unbox a, Unbox b) =&gt; (a -&gt; b) -&gt; (Tensor a) -&gt; Tensor b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1420" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:cast" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Cast tensor elements using a conversion function.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:asType" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">asType :: (Unbox a, Unbox b, RealFrac a, Num b) =&gt; DType -&gt; (Tensor a) -&gt; Tensor b</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1429" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:asType" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Cast tensor to a specific data type.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:clone" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">clone :: (Unbox a) =&gt; (Tensor a) -&gt; IO (Tensor a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1441" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:clone" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Create a deep copy of the tensor with new memory.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:contiguous" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">contiguous :: (Unbox a) =&gt; (Tensor a) -&gt; Tensor a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1450" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:contiguous" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Ensure tensor data is contiguous in memory.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:toList" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">toList :: (Unbox a) =&gt; (Tensor a) -&gt; [a]</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1470" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:toList" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Convert tensor to a flat list (row-major order).
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:toLists" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">toLists :: (Unbox a) =&gt; (Tensor a) -&gt; [[a]]</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1479" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:toLists" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Convert a 2D tensor to nested lists.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:materialize" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">materialize :: (Unbox a) =&gt; (Tensor a) -&gt; IO (Tensor a)</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1493" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:materialize" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    <em>O(n)</em>. Force materialization to prevent fusion.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:withTensorArena" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">withTensorArena :: (IO a) -&gt; IO a</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1506" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:withTensorArena" class="anchor">#</a>
+                </div>
+                
+                <div class="decl-doc">
+                    Execute tensor operations within an arena scope.
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:product" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">product :: [Int] -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1513" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:product" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:computeStrides" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">computeStrides :: Shape -&gt; [Int]</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1516" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:computeStrides" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:insertAt" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">insertAt :: Int -&gt; a -&gt; [a] -&gt; [a]</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1520" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:insertAt" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:permuteList" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">permuteList :: [Int] -&gt; [a] -&gt; [a]</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1525" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:permuteList" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:unflattenIndex" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">unflattenIndex :: Shape -&gt; Int -&gt; [Int]</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1529" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:unflattenIndex" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="v:flattenIndex" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">flattenIndex :: Shape -&gt; [Int] -&gt; Int</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;2108d75997fd07f00626270ea4a97b879f8601b1&#x2F;stdlib&#x2F;bhc-numeric&#x2F;hs&#x2F;BHC&#x2F;Numeric&#x2F;Tensor.hs#L1538" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#v:flattenIndex" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+        </div>
+    </div>
+    
+
+    
+</article>
+
+    </main>
+
+    
+<!-- Right sidebar: On this page -->
+<aside class="toc-sidebar" id="toc-sidebar">
+    <div class="toc-header">
+        <span class="toc-label">On this page</span>
+        <button class="toc-toggle" id="toc-toggle" aria-label="Toggle table of contents">
+            <span class="toc-toggle-icon">▼</span>
+        </button>
+    </div>
+    <nav class="toc-content" id="toc-content">
+        <ul class="toc-list">
+            
+            <li class="toc-section">
+                <a href="#types" class="toc-section-link">Types</a>
+                <ul class="toc-items">
+                    
+                    <li><a href="#t:Tensor">Tensor</a></li>
+                    
+                    <li><a href="#t:DType">DType</a></li>
+                    
+                    <li><a href="#t:Shape">Shape</a></li>
+                    
+                </ul>
+            </li>
+            
+            
+            
+            <li class="toc-section">
+                <a href="#functions" class="toc-section-link">Functions</a>
+                <ul class="toc-items">
+                    
+                    <li><a href="#v:zeros">zeros</a></li>
+                    
+                    <li><a href="#v:ones">ones</a></li>
+                    
+                    <li><a href="#v:full">full</a></li>
+                    
+                    <li><a href="#v:fromList">fromList</a></li>
+                    
+                    <li><a href="#v:fromListFlat">fromListFlat</a></li>
+                    
+                    <li><a href="#v:arange">arange</a></li>
+                    
+                    <li><a href="#v:linspace">linspace</a></li>
+                    
+                    <li><a href="#v:eye">eye</a></li>
+                    
+                    <li><a href="#v:diag">diag</a></li>
+                    
+                    <li><a href="#v:rand">rand</a></li>
+                    
+                    <li><a href="#v:randn">randn</a></li>
+                    
+                    <li><a href="#v:shape">shape</a></li>
+                    
+                    <li><a href="#v:rank">rank</a></li>
+                    
+                    <li><a href="#v:size">size</a></li>
+                    
+                    <li><a href="#v:reshape">reshape</a></li>
+                    
+                    <li><a href="#v:flatten">flatten</a></li>
+                    
+                    <li><a href="#v:squeeze">squeeze</a></li>
+                    
+                    <li><a href="#v:unsqueeze">unsqueeze</a></li>
+                    
+                    <li><a href="#v:transpose">transpose</a></li>
+                    
+                    <li><a href="#v:permute">permute</a></li>
+                    
+                    <li><a href="#v:broadcast">broadcast</a></li>
+                    
+                    <li><a href="#v:expand">expand</a></li>
+                    
+                    <li><a href="#v:!">!</a></li>
+                    
+                    <li><a href="#v:index">index</a></li>
+                    
+                    <li><a href="#v:slice">slice</a></li>
+                    
+                    <li><a href="#v:narrow">narrow</a></li>
+                    
+                    <li><a href="#v:gather">gather</a></li>
+                    
+                    <li><a href="#v:scatter">scatter</a></li>
+                    
+                    <li><a href="#v:masked">masked</a></li>
+                    
+                    <li><a href="#v:tMap">tMap</a></li>
+                    
+                    <li><a href="#v:tZipWith">tZipWith</a></li>
+                    
+                    <li><a href="#v:tAdd">tAdd</a></li>
+                    
+                    <li><a href="#v:tSub">tSub</a></li>
+                    
+                    <li><a href="#v:tMul">tMul</a></li>
+                    
+                    <li><a href="#v:tDiv">tDiv</a></li>
+                    
+                    <li><a href="#v:tNeg">tNeg</a></li>
+                    
+                    <li><a href="#v:tAbs">tAbs</a></li>
+                    
+                    <li><a href="#v:tSign">tSign</a></li>
+                    
+                    <li><a href="#v:tSqrt">tSqrt</a></li>
+                    
+                    <li><a href="#v:tExp">tExp</a></li>
+                    
+                    <li><a href="#v:tLog">tLog</a></li>
+                    
+                    <li><a href="#v:tPow">tPow</a></li>
+                    
+                    <li><a href="#v:tSin">tSin</a></li>
+                    
+                    <li><a href="#v:tCos">tCos</a></li>
+                    
+                    <li><a href="#v:tTan">tTan</a></li>
+                    
+                    <li><a href="#v:tSinh">tSinh</a></li>
+                    
+                    <li><a href="#v:tCosh">tCosh</a></li>
+                    
+                    <li><a href="#v:tTanh">tTanh</a></li>
+                    
+                    <li><a href="#v:tFloor">tFloor</a></li>
+                    
+                    <li><a href="#v:tCeil">tCeil</a></li>
+                    
+                    <li><a href="#v:tRound">tRound</a></li>
+                    
+                    <li><a href="#v:tMin">tMin</a></li>
+                    
+                    <li><a href="#v:tMax">tMax</a></li>
+                    
+                    <li><a href="#v:tClamp">tClamp</a></li>
+                    
+                    <li><a href="#v:tSum">tSum</a></li>
+                    
+                    <li><a href="#v:tProduct">tProduct</a></li>
+                    
+                    <li><a href="#v:tMean">tMean</a></li>
+                    
+                    <li><a href="#v:tVar">tVar</a></li>
+                    
+                    <li><a href="#v:tStd">tStd</a></li>
+                    
+                    <li><a href="#v:tMin&#x27;">tMin&#x27;</a></li>
+                    
+                    <li><a href="#v:tMax&#x27;">tMax&#x27;</a></li>
+                    
+                    <li><a href="#v:tArgmin">tArgmin</a></li>
+                    
+                    <li><a href="#v:tArgmax">tArgmax</a></li>
+                    
+                    <li><a href="#v:tAny">tAny</a></li>
+                    
+                    <li><a href="#v:tAll">tAll</a></li>
+                    
+                    <li><a href="#v:tFoldl&#x27;">tFoldl&#x27;</a></li>
+                    
+                    <li><a href="#v:sumAxis">sumAxis</a></li>
+                    
+                    <li><a href="#v:productAxis">productAxis</a></li>
+                    
+                    <li><a href="#v:meanAxis">meanAxis</a></li>
+                    
+                    <li><a href="#v:minAxis">minAxis</a></li>
+                    
+                    <li><a href="#v:maxAxis">maxAxis</a></li>
+                    
+                    <li><a href="#v:argminAxis">argminAxis</a></li>
+                    
+                    <li><a href="#v:argmaxAxis">argmaxAxis</a></li>
+                    
+                    <li><a href="#v:reduceAxis">reduceAxis</a></li>
+                    
+                    <li><a href="#v:argReduceAxis">argReduceAxis</a></li>
+                    
+                    <li><a href="#v:dot">dot</a></li>
+                    
+                    <li><a href="#v:matmul">matmul</a></li>
+                    
+                    <li><a href="#v:outer">outer</a></li>
+                    
+                    <li><a href="#v:inner">inner</a></li>
+                    
+                    <li><a href="#v:norm">norm</a></li>
+                    
+                    <li><a href="#v:normalize">normalize</a></li>
+                    
+                    <li><a href="#v:trace">trace</a></li>
+                    
+                    <li><a href="#v:det">det</a></li>
+                    
+                    <li><a href="#v:inv">inv</a></li>
+                    
+                    <li><a href="#v:solve">solve</a></li>
+                    
+                    <li><a href="#v:lstsq">lstsq</a></li>
+                    
+                    <li><a href="#v:eig">eig</a></li>
+                    
+                    <li><a href="#v:svd">svd</a></li>
+                    
+                    <li><a href="#v:qr">qr</a></li>
+                    
+                    <li><a href="#v:cholesky">cholesky</a></li>
+                    
+                    <li><a href="#v:luDecomp">luDecomp</a></li>
+                    
+                    <li><a href="#v:tEq">tEq</a></li>
+                    
+                    <li><a href="#v:tNe">tNe</a></li>
+                    
+                    <li><a href="#v:tLt">tLt</a></li>
+                    
+                    <li><a href="#v:tLe">tLe</a></li>
+                    
+                    <li><a href="#v:tGt">tGt</a></li>
+                    
+                    <li><a href="#v:tGe">tGe</a></li>
+                    
+                    <li><a href="#v:tIsNan">tIsNan</a></li>
+                    
+                    <li><a href="#v:tIsInf">tIsInf</a></li>
+                    
+                    <li><a href="#v:tIsFinite">tIsFinite</a></li>
+                    
+                    <li><a href="#v:cast">cast</a></li>
+                    
+                    <li><a href="#v:asType">asType</a></li>
+                    
+                    <li><a href="#v:clone">clone</a></li>
+                    
+                    <li><a href="#v:contiguous">contiguous</a></li>
+                    
+                    <li><a href="#v:toList">toList</a></li>
+                    
+                    <li><a href="#v:toLists">toLists</a></li>
+                    
+                    <li><a href="#v:materialize">materialize</a></li>
+                    
+                    <li><a href="#v:withTensorArena">withTensorArena</a></li>
+                    
+                    <li><a href="#v:product">product</a></li>
+                    
+                    <li><a href="#v:computeStrides">computeStrides</a></li>
+                    
+                    <li><a href="#v:insertAt">insertAt</a></li>
+                    
+                    <li><a href="#v:permuteList">permuteList</a></li>
+                    
+                    <li><a href="#v:unflattenIndex">unflattenIndex</a></li>
+                    
+                    <li><a href="#v:flattenIndex">flattenIndex</a></li>
+                    
+                </ul>
+            </li>
+            
+            
+        </ul>
+    </nav>
+</aside>
+
+
+    <div class="search-modal" id="search-modal" hidden>
+        <div class="search-modal-content">
+            <div class="search-modal__header">
+                <span class="search-modal__dot"></span>
+                <span class="search-modal__dot"></span>
+                <span class="search-modal__dot"></span>
+                <span class="search-modal__title">Search</span>
+            </div>
+            <input type="text" id="search-input" placeholder="Type to search...">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+</body>
+</html>
