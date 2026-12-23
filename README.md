@@ -1,4 +1,6 @@
-# bhc.arcanist.sh-docs
+<a href="https://docs.arcanist.sh/bhc/">
+  <img src=".github/assets/banner.png" alt="bhc docs at docs.arcanist.sh/bhc: the bhc manual and API reference.">
+</a>
 
 The documentation for [bhc](https://github.com/arcanist-sh/bhc), the Basel Haskell Compiler,
 served at **[docs.arcanist.sh/bhc](https://docs.arcanist.sh/bhc/)**: installation, the quick start,
@@ -7,6 +9,8 @@ and the generated standard library [API reference](https://docs.arcanist.sh/bhc/
 
 The product page, status, roadmap, playground and blog are on [arcanist.sh/bhc](https://arcanist.sh/bhc/)
 (in the arcanist.sh website repository).
+
+<p align="center"><a href="https://docs.arcanist.sh/bhc/docs/profiles/numeric/"><img src=".github/assets/docs.png" alt="The numeric profile page at docs.arcanist.sh/bhc: what the profile does today, when to use it and how, with the table of contents and the page outline beside it." width="760"></a></p>
 
 ## Working on it
 
