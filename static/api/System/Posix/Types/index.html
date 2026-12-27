@@ -1,0 +1,2261 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System.Posix.Types - BHC Documentation</title>
+    <link rel="stylesheet" href="&#x2F;bhc&#x2F;api/css/style.css">
+    <script defer src="&#x2F;bhc&#x2F;api/js/main.js"></script>
+</head>
+<body>
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <a href="&#x2F;bhc&#x2F;api/" class="logo">BHC</a>
+            <div class="header-controls">
+                
+                <div class="version-select">
+                    <select id="version-select" aria-label="Select version">
+                        <option value="main" selected>main</option>
+                        
+                    </select>
+                </div>
+                
+                <button class="theme-toggle" aria-label="Toggle dark mode">
+                    <span class="icon-sun">☀</span>
+                    <span class="icon-moon">☾</span>
+                </button>
+            </div>
+        </div>
+        <div class="search-box">
+            <input type="text" id="search" placeholder="Search (/)..." aria-label="Search">
+        </div>
+        
+<nav class="nav-tree">
+    <h3>Modules</h3>
+    <ul>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Accum.html">Control.Monad.Trans.Accum</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Except.html">Control.Monad.Trans.Except</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-State.html">Control.Monad.Trans.State</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Cont.html">Control.Monad.Trans.Cont</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Class.html">Control.Monad.Trans.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer.html">Control.Monad.Trans.Writer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS-CPS.html">Control.Monad.Trans.RWS.CPS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS-Lazy.html">Control.Monad.Trans.RWS.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS-Strict.html">Control.Monad.Trans.RWS.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Select.html">Control.Monad.Trans.Select</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Reader.html">Control.Monad.Trans.Reader</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Maybe.html">Control.Monad.Trans.Maybe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-State-Lazy.html">Control.Monad.Trans.State.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-State-Strict.html">Control.Monad.Trans.State.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-RWS.html">Control.Monad.Trans.RWS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Identity.html">Control.Monad.Trans.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer-CPS.html">Control.Monad.Trans.Writer.CPS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer-Lazy.html">Control.Monad.Trans.Writer.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans-Writer-Strict.html">Control.Monad.Trans.Writer.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Reader-Class.html">Control.Monad.Reader.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Trans.html">Control.Monad.Trans</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Except.html">Control.Monad.Except</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-State.html">Control.Monad.State</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Cont.html">Control.Monad.Cont</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Writer.html">Control.Monad.Writer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-RWS-Strict.html">Control.Monad.RWS.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Reader.html">Control.Monad.Reader</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-State-Class.html">Control.Monad.State.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-State-Strict.html">Control.Monad.State.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-RWS.html">Control.Monad.RWS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Identity.html">Control.Monad.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Writer-Class.html">Control.Monad.Writer.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Writer-Strict.html">Control.Monad.Writer.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Error-Class.html">Control.Monad.Error.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-IO-Class.html">Control.Monad.IO.Class</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Applicative-Backwards.html">Control.Applicative.Backwards</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Constant.html">Data.Functor.Constant</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Reverse.html">Data.Functor.Reverse</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Identity.html">Data.Functor.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Trans.html">BHC.Control.Monad.Trans</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Except.html">BHC.Control.Monad.Except</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-State.html">BHC.Control.Monad.State</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Cont.html">BHC.Control.Monad.Cont</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Writer.html">BHC.Control.Monad.Writer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Reader.html">BHC.Control.Monad.Reader</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Maybe.html">BHC.Control.Monad.Maybe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-RWS.html">BHC.Control.Monad.RWS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad-Identity.html">BHC.Control.Monad.Identity</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Einsum.html">BHC.Numeric.Einsum</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Tensor-Shaped.html">BHC.Numeric.Tensor.Shaped</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Vector.html">BHC.Numeric.Vector</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-BLAS.html">BHC.Numeric.BLAS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-SIMD.html">BHC.Numeric.SIMD</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Tensor.html">BHC.Numeric.Tensor</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Sparse.html">BHC.Numeric.Sparse</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Numeric-Grad.html">BHC.Numeric.Grad</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Process.html">BHC.System.Process</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-FilePath.html">BHC.System.FilePath</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Directory.html">BHC.System.Directory</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Exit.html">BHC.System.Exit</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-Environment.html">BHC.System.Environment</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-System-IO.html">BHC.System.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Numeric-Natural.html">Numeric.Natural</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Lift.html">Control.Monad.Lift</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-Fix.html">Control.Monad.Fix</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST.html">Control.Monad.ST</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Lazy.html">Control.Monad.ST.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Strict.html">Control.Monad.ST.Strict</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Unsafe.html">Control.Monad.ST.Unsafe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-ST-Internal.html">Control.Monad.ST.Internal</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Applicative-Wrapped.html">Control.Applicative.Wrapped</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Applicative-ZipList.html">Control.Applicative.ZipList</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Async.html">Control.Exception.Async</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Catches.html">Control.Exception.Catches</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Masking.html">Control.Exception.Masking</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Exception-Assert.html">Control.Exception.Assert</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-DeepSeq-Lifted.html">Control.DeepSeq.Lifted</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Category.html">Control.Category</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Arrow.html">Control.Arrow</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-Capabilities.html">Control.Concurrent.Capabilities</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-Yield.html">Control.Concurrent.Yield</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Text-ParserCombinators-ReadP.html">Text.ParserCombinators.ReadP</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Text-ParserCombinators-ReadPrec.html">Text.ParserCombinators.ReadPrec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Text-Read-Lex.html">Text.Read.Lex</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-C-Types.html">Foreign.C.Types</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-C-ConstPtr.html">Foreign.C.ConstPtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-Marshal-Utils.html">Foreign.Marshal.Utils</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-Marshal-Array.html">Foreign.Marshal.Array</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-ForeignPtr.html">Foreign.ForeignPtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-ForeignPtr-Unsafe.html">Foreign.ForeignPtr.Unsafe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Foreign-StablePtr.html">Foreign.StablePtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-PrimState.html">GHC.PrimState</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Types-Spec.html">GHC.Types.Spec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Ix.html">GHC.Ix</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Stack-SrcLoc.html">GHC.Stack.SrcLoc</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Foreign.html">GHC.Foreign</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Arr.html">GHC.Arr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Fingerprint.html">GHC.Fingerprint</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Show-Prec.html">GHC.Show.Prec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IORef-Atomic.html">GHC.IORef.Atomic</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IsList.html">GHC.IsList</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-PrimOps.html">GHC.PrimOps</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-RuntimeRep.html">GHC.RuntimeRep</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Num-Natural.html">GHC.Num.Natural</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Num-Integer-View.html">GHC.Num.Integer.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Num-BigNat.html">GHC.Num.BigNat</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-ForeignPtr.html">GHC.ForeignPtr</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Read-Prec.html">GHC.Read.Prec</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-ST.html">GHC.ST</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO.html">GHC.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Conc-Fork.html">GHC.Conc.Fork</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Conc-Sync.html">GHC.Conc.Sync</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Fingerprint-Type.html">GHC.Fingerprint.Type</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-Generics.html">GHC.Generics</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Buffer.html">GHC.IO.Buffer</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-Types.html">GHC.IO.Encoding.Types</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-UTF8.html">GHC.IO.Encoding.UTF8</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-Failure.html">GHC.IO.Encoding.Failure</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding-UTF16.html">GHC.IO.Encoding.UTF16</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Encoding.html">GHC.IO.Encoding</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/GHC-IO-Unmask.html">GHC.IO.Unmask</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/System-Mem-StableName.html">System.Mem.StableName</a>
+        </li>
+        
+        <li class="active">
+            <a href="&#x2F;bhc&#x2F;api/System-Posix-Types.html">System.Posix.Types</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/System-IO-Fix.html">System.IO.Fix</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Tuple-Solo.html">Data.Tuple.Solo</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Const.html">Data.Functor.Const</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Product.html">Data.Functor.Product</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Sum.html">Data.Functor.Sum</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Classes.html">Data.Functor.Classes</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Functor-Compose.html">Data.Functor.Compose</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Ix.html">Data.Ix</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Semigroup.html">Data.Semigroup</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-STRef.html">Data.STRef</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Word-ByteSwap.html">Data.Word.ByteSwap</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Typeable-Rep.html">Data.Typeable.Rep</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Complex.html">Data.Complex</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-List-NonEmpty.html">Data.List.NonEmpty</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Proxy.html">Data.Proxy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Fixed.html">Data.Fixed</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Void.html">Data.Void</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Bool-More.html">Data.Bool.More</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Tree.html">Data.Tree</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Monoid.html">Data.Monoid</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Ord-Down.html">Data.Ord.Down</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Bifoldable.html">Data.Bifoldable</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Foldable1.html">Data.Foldable1</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array.html">Data.Array</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Bits-Sized.html">Data.Bits.Sized</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Semigroup-Idempotent.html">Data.Semigroup.Idempotent</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Semigroup-Internal.html">Data.Semigroup.Internal</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Data-Rep.html">Data.Data.Rep</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Bifunctor.html">Data.Bifunctor</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array-IArray.html">Data.Array.IArray</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array-Byte.html">Data.Array.Byte</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array-Base.html">Data.Array.Base</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Array-Unboxed.html">Data.Array.Unboxed</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Type-Coercion.html">Data.Type.Coercion</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Category.html">BHC.Control.Category</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Arrow.html">BHC.Control.Arrow</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Exception.html">BHC.Control.Exception</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Applicative.html">BHC.Control.Applicative</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Monad.html">BHC.Control.Monad</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Char.html">BHC.Data.Char</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Ord.html">BHC.Data.Ord</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Either.html">BHC.Data.Either</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Function.html">BHC.Data.Function</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Tuple.html">BHC.Data.Tuple</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Maybe.html">BHC.Data.Maybe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-String.html">BHC.Data.String</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-List.html">BHC.Data.List</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Type-Reflection-Unsafe.html">Type.Reflection.Unsafe</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Type-Reflection.html">Type.Reflection</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-JSON.html">BHC.Data.JSON</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Random.html">BHC.Data.Random</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Time.html">BHC.Data.Time</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Internal-View.html">Data.ByteString.Internal.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Internal-Create.html">Data.ByteString.Internal.Create</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Lazy-More.html">Data.ByteString.Lazy.More</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Lazy-Char8-More.html">Data.ByteString.Lazy.Char8.More</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-More.html">Data.ByteString.More</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Short-View.html">Data.ByteString.Short.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Builder-Extra.html">Data.ByteString.Builder.Extra</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Builder-Prim.html">Data.ByteString.Builder.Prim</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-ByteString-Char8-More.html">Data.ByteString.Char8.More</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Text-Internal-View.html">Data.Text.Internal.View</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Text-Lazy-Chunks.html">Data.Text.Lazy.Chunks</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Text-Lazy-More.html">Data.Text.Lazy.More</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Text-More.html">Data.Text.More</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Text-Array.html">Data.Text.Array</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text.html">BHC.Data.Text</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString.html">BHC.Data.ByteString</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString-Char8.html">BHC.Data.ByteString.Char8</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString-Lazy.html">BHC.Data.ByteString.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-ByteString-Builder.html">BHC.Data.ByteString.Builder</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Lazy-Encoding.html">BHC.Data.Text.Lazy.Encoding</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Lazy-IO.html">BHC.Data.Text.Lazy.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Lazy.html">BHC.Data.Text.Lazy</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-Encoding.html">BHC.Data.Text.Encoding</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Text-IO.html">BHC.Data.Text.IO</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-STM.html">Control.Monad.STM</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Monad-STM-Internal.html">Control.Monad.STM.Internal</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM.html">Control.Concurrent.STM</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TVar.html">Control.Concurrent.STM.TVar</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TMVar.html">Control.Concurrent.STM.TMVar</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TBQueue.html">Control.Concurrent.STM.TBQueue</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TChan.html">Control.Concurrent.STM.TChan</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TSem.html">Control.Concurrent.STM.TSem</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Control-Concurrent-STM-TQueue.html">Control.Concurrent.STM.TQueue</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Concurrent-Scope.html">BHC.Control.Concurrent.Scope</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Control-Concurrent-STM.html">BHC.Control.Concurrent.STM</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Set-More.html">Data.Set.More</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Sequence-More.html">Data.Sequence.More</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-IntMap-More.html">Data.IntMap.More</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-Map-More.html">Data.Map.More</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-IntSet-More.html">Data.IntSet.More</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/Data-IntSet-Folds.html">Data.IntSet.Folds</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Set.html">BHC.Data.Set</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Map.html">BHC.Data.Map</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-Sequence.html">BHC.Data.Sequence</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-IntSet.html">BHC.Data.IntSet</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Data-IntMap.html">BHC.Data.IntMap</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-FFI.html">H26.FFI</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Text.html">H26.Text</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Vector.html">H26.Vector</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-BLAS.html">H26.BLAS</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Concurrency.html">H26.Concurrency</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Numeric.html">H26.Numeric</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-JSON.html">H26.JSON</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Prelude.html">H26.Prelude</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Tensor.html">H26.Tensor</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Bytes.html">H26.Bytes</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Random.html">H26.Random</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/H26-Time.html">H26.Time</a>
+        </li>
+        
+        <li >
+            <a href="&#x2F;bhc&#x2F;api/BHC-Prelude.html">BHC.Prelude</a>
+        </li>
+        
+    </ul>
+</nav>
+
+    </nav>
+
+    <main class="content">
+        
+<article class="module-page">
+    <!-- Module Header Frame -->
+    <div class="page-header">
+        <div class="page-header__bar">
+            <span class="page-header__label">Module</span>
+            
+            <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs" class="source-link" title="View source">
+                <span class="source-icon">{ }</span>
+                <span class="source-path">stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs</span>
+            </a>
+            
+            
+        </div>
+        <div class="page-header__content">
+            <h1>System.Posix.Types</h1>
+            
+        </div>
+    </div>
+
+    
+    <!-- Types Section Frame -->
+    <div id="types" class="decl-section">
+        <div class="decl-section__header">
+            <span class="decl-section__label">Types</span>
+        </div>
+        <div class="decl-section__content">
+            
+            <div id="t:CBlkCnt" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CBlkCnt</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L60" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CBlkCnt" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CBlkCnt Int64</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    POSIX's type of that name, as a <a href="#Int64">Int64</a>.
+                </div>
+                
+            </div>
+            
+            <div id="t:CBlkSize" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CBlkSize</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L67" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CBlkSize" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CBlkSize Int32</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    POSIX's type of that name, as a <a href="#Int32">Int32</a>.
+                </div>
+                
+            </div>
+            
+            <div id="t:CCc" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CCc</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L74" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CCc" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CCc Word8</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    POSIX's type of that name, as a <a href="#Word8">Word8</a>.
+                </div>
+                
+            </div>
+            
+            <div id="t:CClockId" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CClockId</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L81" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CClockId" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CClockId Word32</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    POSIX's type of that name, as a <a href="#Word32">Word32</a>.
+                </div>
+                
+            </div>
+            
+            <div id="t:CDev" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CDev</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L88" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CDev" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CDev Int32</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    POSIX's type of that name, as a <a href="#Int32">Int32</a>.
+                </div>
+                
+            </div>
+            
+            <div id="t:CFsBlkCnt" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CFsBlkCnt</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L95" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CFsBlkCnt" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CFsBlkCnt Word32</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    POSIX's type of that name, as a <a href="#Word32">Word32</a>.
+                </div>
+                
+            </div>
+            
+            <div id="t:CFsFilCnt" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CFsFilCnt</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L102" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CFsFilCnt" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CFsFilCnt Word32</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    POSIX's type of that name, as a <a href="#Word32">Word32</a>.
+                </div>
+                
+            </div>
+            
+            <div id="t:CGid" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CGid</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L109" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CGid" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CGid Word32</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    POSIX's type of that name, as a <a href="#Word32">Word32</a>.
+                </div>
+                
+            </div>
+            
+            <div id="t:CId" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CId</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L116" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CId" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CId Word32</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    POSIX's type of that name, as a <a href="#Word32">Word32</a>.
+                </div>
+                
+            </div>
+            
+            <div id="t:CIno" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CIno</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L123" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CIno" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CIno Word64</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    POSIX's type of that name, as a <a href="#Word64">Word64</a>.
+                </div>
+                
+            </div>
+            
+            <div id="t:CKey" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CKey</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L130" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CKey" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CKey Int32</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    POSIX's type of that name, as a <a href="#Int32">Int32</a>.
+                </div>
+                
+            </div>
+            
+            <div id="t:CMode" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CMode</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L137" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CMode" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CMode Word16</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    POSIX's type of that name, as a <a href="#Word16">Word16</a>.
+                </div>
+                
+            </div>
+            
+            <div id="t:CNfds" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CNfds</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L144" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CNfds" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CNfds Word32</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    POSIX's type of that name, as a <a href="#Word32">Word32</a>.
+                </div>
+                
+            </div>
+            
+            <div id="t:CNlink" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CNlink</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L151" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CNlink" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CNlink Word16</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    POSIX's type of that name, as a <a href="#Word16">Word16</a>.
+                </div>
+                
+            </div>
+            
+            <div id="t:COff" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype COff</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L158" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:COff" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>COff Int64</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    POSIX's type of that name, as a <a href="#Int64">Int64</a>.
+                </div>
+                
+            </div>
+            
+            <div id="t:CPid" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CPid</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L165" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CPid" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CPid Int32</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    POSIX's type of that name, as a <a href="#Int32">Int32</a>.
+                </div>
+                
+            </div>
+            
+            <div id="t:CRLim" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CRLim</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L172" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CRLim" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CRLim Word64</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    POSIX's type of that name, as a <a href="#Word64">Word64</a>.
+                </div>
+                
+            </div>
+            
+            <div id="t:CSocklen" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CSocklen</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L179" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CSocklen" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CSocklen Word32</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    POSIX's type of that name, as a <a href="#Word32">Word32</a>.
+                </div>
+                
+            </div>
+            
+            <div id="t:CSpeed" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CSpeed</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L186" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CSpeed" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CSpeed Word64</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    POSIX's type of that name, as a <a href="#Word64">Word64</a>.
+                </div>
+                
+            </div>
+            
+            <div id="t:CSsize" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CSsize</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L193" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CSsize" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CSsize Int64</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    POSIX's type of that name, as a <a href="#Int64">Int64</a>.
+                </div>
+                
+            </div>
+            
+            <div id="t:CTcflag" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CTcflag</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L200" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CTcflag" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CTcflag Word64</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    POSIX's type of that name, as a <a href="#Word64">Word64</a>.
+                </div>
+                
+            </div>
+            
+            <div id="t:CUid" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype CUid</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L207" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:CUid" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>CUid Word32</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    POSIX's type of that name, as a <a href="#Word32">Word32</a>.
+                </div>
+                
+            </div>
+            
+            <div id="t:Fd" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">newtype Fd</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L214" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:Fd" class="anchor">#</a>
+                </div>
+                
+                <div class="constructors">
+                    
+                    <div class="constructor">
+                        <code>Fd CInt</code>
+                        
+                    </div>
+                    
+                </div>
+                
+                
+                <div class="decl-doc">
+                    A file descriptor.
+                </div>
+                
+            </div>
+            
+            <div id="t:ByteCount" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type ByteCount = CSize</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L220" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:ByteCount" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="t:ClockTick" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type ClockTick = CClock</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L221" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:ClockTick" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="t:DeviceID" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type DeviceID = CDev</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L222" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:DeviceID" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="t:EpochTime" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type EpochTime = CTime</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L223" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:EpochTime" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="t:FileID" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type FileID = CIno</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L224" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:FileID" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="t:FileMode" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type FileMode = CMode</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L225" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:FileMode" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="t:FileOffset" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type FileOffset = COff</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L226" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:FileOffset" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="t:GroupID" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type GroupID = CGid</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L227" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:GroupID" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="t:Limit" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type Limit = CLong</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L228" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:Limit" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="t:LinkCount" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type LinkCount = CNlink</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L229" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:LinkCount" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="t:ProcessGroupID" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type ProcessGroupID = CPid</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L230" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:ProcessGroupID" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="t:ProcessID" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type ProcessID = CPid</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L231" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:ProcessID" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+            <div id="t:UserID" class="decl">
+                <div class="decl-header">
+                    <code class="decl-name">type UserID = CUid</code>
+                    
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L232" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                    <a href="#t:UserID" class="anchor">#</a>
+                </div>
+                
+                
+            </div>
+            
+        </div>
+    </div>
+    
+
+    
+
+    
+
+    
+    <!-- Instances Section Frame -->
+    <div id="instances" class="decl-section">
+        <div class="decl-section__header">
+            <span class="decl-section__label">Instances</span>
+        </div>
+        <div class="decl-section__content">
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show CBlkCnt</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L63" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show CBlkSize</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L70" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show CCc</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L77" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show CClockId</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L84" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show CDev</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L91" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show CFsBlkCnt</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L98" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show CFsFilCnt</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L105" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show CGid</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L112" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show CId</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L119" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show CIno</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L126" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show CKey</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L133" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show CMode</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L140" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show CNfds</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L147" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show CNlink</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L154" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show COff</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L161" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show CPid</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L168" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show CRLim</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L175" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show CSocklen</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L182" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show CSpeed</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L189" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show CSsize</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L196" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show CTcflag</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L203" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show CUid</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L210" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+            <div class="decl instance">
+                <div class="decl-header">
+                    <code class="decl-name">instance Show Fd</code>
+                    
+                    <a href="https:&#x2F;&#x2F;github.com&#x2F;arcanist-sh&#x2F;bhc&#x2F;blob&#x2F;51f65b7e705ba1c71f80209d5fc943d7217530a7&#x2F;stdlib&#x2F;bhc-base&#x2F;hs&#x2F;System&#x2F;Posix&#x2F;Types.hs#L217" class="source-link-small" title="View source">
+                        <span class="source-icon-small">{ }</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+            
+        </div>
+    </div>
+    
+</article>
+
+    </main>
+
+    
+<!-- Right sidebar: On this page -->
+<aside class="toc-sidebar" id="toc-sidebar">
+    <div class="toc-header">
+        <span class="toc-label">On this page</span>
+        <button class="toc-toggle" id="toc-toggle" aria-label="Toggle table of contents">
+            <span class="toc-toggle-icon">▼</span>
+        </button>
+    </div>
+    <nav class="toc-content" id="toc-content">
+        <ul class="toc-list">
+            
+            <li class="toc-section">
+                <a href="#types" class="toc-section-link">Types</a>
+                <ul class="toc-items">
+                    
+                    <li><a href="#t:CBlkCnt">CBlkCnt</a></li>
+                    
+                    <li><a href="#t:CBlkSize">CBlkSize</a></li>
+                    
+                    <li><a href="#t:CCc">CCc</a></li>
+                    
+                    <li><a href="#t:CClockId">CClockId</a></li>
+                    
+                    <li><a href="#t:CDev">CDev</a></li>
+                    
+                    <li><a href="#t:CFsBlkCnt">CFsBlkCnt</a></li>
+                    
+                    <li><a href="#t:CFsFilCnt">CFsFilCnt</a></li>
+                    
+                    <li><a href="#t:CGid">CGid</a></li>
+                    
+                    <li><a href="#t:CId">CId</a></li>
+                    
+                    <li><a href="#t:CIno">CIno</a></li>
+                    
+                    <li><a href="#t:CKey">CKey</a></li>
+                    
+                    <li><a href="#t:CMode">CMode</a></li>
+                    
+                    <li><a href="#t:CNfds">CNfds</a></li>
+                    
+                    <li><a href="#t:CNlink">CNlink</a></li>
+                    
+                    <li><a href="#t:COff">COff</a></li>
+                    
+                    <li><a href="#t:CPid">CPid</a></li>
+                    
+                    <li><a href="#t:CRLim">CRLim</a></li>
+                    
+                    <li><a href="#t:CSocklen">CSocklen</a></li>
+                    
+                    <li><a href="#t:CSpeed">CSpeed</a></li>
+                    
+                    <li><a href="#t:CSsize">CSsize</a></li>
+                    
+                    <li><a href="#t:CTcflag">CTcflag</a></li>
+                    
+                    <li><a href="#t:CUid">CUid</a></li>
+                    
+                    <li><a href="#t:Fd">Fd</a></li>
+                    
+                    <li><a href="#t:ByteCount">ByteCount</a></li>
+                    
+                    <li><a href="#t:ClockTick">ClockTick</a></li>
+                    
+                    <li><a href="#t:DeviceID">DeviceID</a></li>
+                    
+                    <li><a href="#t:EpochTime">EpochTime</a></li>
+                    
+                    <li><a href="#t:FileID">FileID</a></li>
+                    
+                    <li><a href="#t:FileMode">FileMode</a></li>
+                    
+                    <li><a href="#t:FileOffset">FileOffset</a></li>
+                    
+                    <li><a href="#t:GroupID">GroupID</a></li>
+                    
+                    <li><a href="#t:Limit">Limit</a></li>
+                    
+                    <li><a href="#t:LinkCount">LinkCount</a></li>
+                    
+                    <li><a href="#t:ProcessGroupID">ProcessGroupID</a></li>
+                    
+                    <li><a href="#t:ProcessID">ProcessID</a></li>
+                    
+                    <li><a href="#t:UserID">UserID</a></li>
+                    
+                </ul>
+            </li>
+            
+            
+            
+            
+            <li class="toc-section">
+                <a href="#instances" class="toc-section-link">Instances</a>
+            </li>
+            
+        </ul>
+    </nav>
+</aside>
+
+
+    <div class="search-modal" id="search-modal" hidden>
+        <div class="search-modal-content">
+            <div class="search-modal__header">
+                <span class="search-modal__dot"></span>
+                <span class="search-modal__dot"></span>
+                <span class="search-modal__dot"></span>
+                <span class="search-modal__title">Search</span>
+            </div>
+            <input type="text" id="search-input" placeholder="Type to search...">
+            <div class="search-results" id="search-results"></div>
+        </div>
+    </div>
+</body>
+</html>
