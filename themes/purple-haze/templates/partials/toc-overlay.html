@@ -22,7 +22,7 @@
             {% if root_section %}
             <ul class="toc-overlay__list">
                 {% for pg in root_section.pages %}
-                {% if pg.extra.hide_from_toc is not defined or not pg.extra.hide_from_toc %}
+                {% if pg.extra?.hide_from_toc is not defined or not pg.extra?.hide_from_toc %}
                 <li class="toc-overlay__item">
                     <a href="{{ pg.permalink | safe }}" class="toc-overlay__link{% if current_path is defined and current_path == pg.path %} toc-overlay__link--active{% endif %}">
                         <span class="toc-overlay__chapter">{{ loop.index0 }}.</span>
@@ -63,11 +63,11 @@
                     </a>
                 </li>
                 {% for page in root_section.pages %}
-                {% if page.extra.hide_from_toc is not defined or not page.extra.hide_from_toc %}
+                {% if page?.extra?.hide_from_toc is not defined or not page?.extra?.hide_from_toc %}
                 <li class="toc-overlay__item">
-                    <a href="{{ page.permalink | safe }}" class="toc-overlay__link{% if current_path is defined and current_path == page.path %} toc-overlay__link--active{% endif %}">
+                    <a href="{{ page?.permalink | safe }}" class="toc-overlay__link{% if current_path is defined and current_path == page?.path %} toc-overlay__link--active{% endif %}">
                         <span class="toc-overlay__chapter">Chapter {{ loop.index }}</span>
-                        <span class="toc-overlay__page-title">{{ page.title }}</span>
+                        <span class="toc-overlay__page-title">{{ page?.title }}</span>
                     </a>
                 </li>
                 {% endif %}
@@ -84,9 +84,9 @@
             <div class="toc-overlay__action">
                 <span class="toc-overlay__action-label">Version</span>
                 <div class="toc-overlay__version">
-                    <span class="toc-overlay__version-current">v{{ config.extra.versions.current }}</span>
-                    {% for v in config.extra.versions.list %}
-                    {% if v.version != config.extra.versions.current %}
+                    <span class="toc-overlay__version-current">v{{ config.extra.versions?.current }}</span>
+                    {% for v in config.extra.versions?.list %}
+                    {% if v.version != config.extra.versions?.current %}
                     <a href="{{ v.url | safe }}" class="toc-overlay__version-link">v{{ v.version }}</a>
                     {% endif %}
                     {% endfor %}

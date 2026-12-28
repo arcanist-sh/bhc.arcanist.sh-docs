@@ -234,14 +234,13 @@ pre.giallo,
 // Syntax colours (override the theme's Catppuccin class rules)
 pre.giallo code {
   span { font-style: normal; }
-  .z-comment { color: var(--tk-cmt); }
-  .z-string { color: var(--tk-str); }
-  .z-keyword, .z-storage { color: var(--tk-kw); }
-  .z-keyword.z-operator { color: var(--tk-kw); }
-  .z-entity.z-name.z-function { color: var(--tk-cmd); font-weight: 500; }
-  .z-entity.z-name.z-type, .z-support, .z-constant { color: var(--tk-type); }
-  .z-punctuation { color: var(--tk-punct); }
-  .z-variable, .z-source { color: inherit; }
+  // The numbers follow the order of the groups in arcanist-syntax.json
+  .z-1 { color: var(--tk-cmt); }
+  .z-2 { color: var(--tk-str); }
+  .z-3 { color: var(--tk-kw); }
+  .z-4 { color: var(--tk-cmd); font-weight: 500; }
+  .z-5 { color: var(--tk-type); }
+  .z-6 { color: var(--tk-punct); }
 }
 
 // Inline code: neutral chip, no accent colour

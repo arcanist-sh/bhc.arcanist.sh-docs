@@ -1,8 +1,8 @@
 {#- "On this page" as a right rail beside the page (docs mode, wide screens), styled like the article rail on
     arcanist.sh: mono label, small muted links, the section in view in the accent. Supports pages and sections. -#}
-{% set toc_items = page.toc | default(value=[]) %}
+{% set toc_items = page?.toc | default(value=[]) %}
 {% if not toc_items and section %}
-    {% set toc_items = section.toc | default(value=[]) %}
+    {% set toc_items = section?.toc | default(value=[]) %}
 {% endif %}
 
 {% if toc_items | length > 1 %}

@@ -24,11 +24,12 @@ external_links_no_follow = true
 external_links_no_referrer = true
 
 [markdown.highlighting]
-enabled = true
-# Emit scope classes; the arcanist.sh palette lives in themes/purple-haze/sass/components/_arcanist.scss
+# arcanist-syntax.json groups the scopes and gives each group a placeholder colour; Zola numbers the groups
+# in the order of those colours (z-1, z-2, …). The real colours are in themes/purple-haze/sass/components/_arcanist.scss,
+# so code follows the site's theme switch.
 style = "class"
-light_theme = "catppuccin-latte"
-dark_theme = "catppuccin-mocha"
+theme = "arcanist"
+extra_themes = ["arcanist-syntax.json"]
 
 [slugify]
 paths = "on"

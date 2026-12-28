@@ -27,7 +27,7 @@
                 {% endif %}
                 {% if page.taxonomies.tags %}
                 <div class="blog-card__tags">
-                    {% for tag in page.taxonomies.tags | slice(end=3) %}
+                    {% for tag in page.taxonomies.tags[:3] %}
                     <a href="{{ get_taxonomy_url(kind='tags', name=tag) | safe }}" class="tag">{{ tag }}</a>
                     {% endfor %}
                 </div>

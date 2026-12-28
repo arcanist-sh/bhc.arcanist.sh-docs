@@ -5,23 +5,23 @@
 
 {# -----------------------------------------------------------------------------
    Nav Links - Header navigation links
-   Usage: {{ macros::nav_links(nav=config.extra.nav, current_path=current_path) }}
+   Usage: {{ <nav.nav_links nav={config.extra.nav} current_path={current_path} /> }}
    ----------------------------------------------------------------------------- #}
-{% macro nav_links(nav, current_path="") %}
+{% component nav.nav_links(nav, current_path="") %}
 {% if nav %}
 {% for link in nav %}
-<a href="{% if link.external %}{{ link.url | safe }}{% else %}{{ get_url(path=link.url | trim_start_matches(pat='/')) | safe }}{% endif %}" class="header__link {% if current_path == link.url %}active{% endif %}">
+<a href="{% if link.external %}{{ link.url | safe }}{% else %}{{ get_url(path=link.url | trim_start(pat='/')) | safe }}{% endif %}" class="header__link {% if current_path == link.url %}active{% endif %}">
     {{ link.name }}
 </a>
 {% endfor %}
 {% endif %}
-{% endmacro %}
+{% endcomponent nav.nav_links %}
 
 {# -----------------------------------------------------------------------------
    Sidebar Nav - Hierarchical sidebar navigation
-   Usage: {{ macros::sidebar_nav(pages=section.pages, current_path=current_path) }}
+   Usage: {{ <nav.sidebar_nav pages={section.pages} current_path={current_path} /> }}
    ----------------------------------------------------------------------------- #}
-{% macro sidebar_nav(pages, current_path="") %}
+{% component nav.sidebar_nav(pages, current_path="") %}
 <nav class="sidebar__nav" role="navigation" aria-label="Table of contents">
     <ul class="nav-list">
         {% for page in pages %}
@@ -33,13 +33,13 @@
         {% endfor %}
     </ul>
 </nav>
-{% endmacro %}
+{% endcomponent nav.sidebar_nav %}
 
 {# -----------------------------------------------------------------------------
    Breadcrumbs - Breadcrumb navigation
-   Usage: {{ macros::breadcrumbs(items=[{name: "Home", url: "/"}, {name: "Blog", url: "/blog/"}]) }}
+   Usage: {{ <nav.breadcrumbs items={[{name: "Home", url: "/"}, {name: "Blog", url: "/blog/"}]} /> }}
    ----------------------------------------------------------------------------- #}
-{% macro breadcrumbs(items) %}
+{% component nav.breadcrumbs(items) %}
 <nav class="breadcrumbs" aria-label="Breadcrumb">
     <ol>
         {% for item in items %}
@@ -47,20 +47,20 @@
             {% if loop.last %}
             <span aria-current="page">{{ item.name }}</span>
             {% else %}
-            <a href="{% if item.external %}{{ item.url | safe }}{% else %}{{ get_url(path=item.url | trim_start_matches(pat='/')) | safe }}{% endif %}">{{ item.name }}</a>
+            <a href="{% if item.external %}{{ item.url | safe }}{% else %}{{ get_url(path=item.url | trim_start(pat='/')) | safe }}{% endif %}">{{ item.name }}</a>
             <span class="separator" aria-hidden="true">/</span>
             {% endif %}
         </li>
         {% endfor %}
     </ol>
 </nav>
-{% endmacro %}
+{% endcomponent nav.breadcrumbs %}
 
 {# -----------------------------------------------------------------------------
    Table of Contents - Page TOC from headers
-   Usage: {{ macros::toc(toc=page.toc) }}
+   Usage: {{ <nav.toc toc={page.toc} /> }}
    ----------------------------------------------------------------------------- #}
-{% macro toc(toc, title="On this page") %}
+{% component nav.toc(toc, title="On this page") %}
 {% if toc %}
 <nav class="toc" aria-label="Table of contents">
     {% if title %}
@@ -84,13 +84,13 @@
     </ul>
 </nav>
 {% endif %}
-{% endmacro %}
+{% endcomponent nav.toc %}
 
 {# -----------------------------------------------------------------------------
    Prev/Next Navigation - For sequential content (books, docs)
-   Usage: {{ macros::prev_next(prev=page.lower, next=page.higher) }}
+   Usage: {{ <nav.prev_next prev={page.lower} next={page.higher} /> }}
    ----------------------------------------------------------------------------- #}
-{% macro prev_next(prev, next) %}
+{% component nav.prev_next(prev, next) %}
 {% if prev or next %}
 <nav class="prev-next" aria-label="Previous and next pages">
     {% if prev %}
@@ -109,4 +109,4 @@
     {% endif %}
 </nav>
 {% endif %}
-{% endmacro %}
+{% endcomponent nav.prev_next %}

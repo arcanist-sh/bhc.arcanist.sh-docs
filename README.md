@@ -14,8 +14,8 @@ The product page, status, roadmap, playground and blog are on [arcanist.sh/bhc](
 
 ## Working on it
 
-Built with [Zola](https://www.getzola.org/) **0.22** (`mise install` sets it up; newer Zola releases
-reject the config).
+Built with [Zola](https://www.getzola.org/) **0.23** (`mise install` sets it up; older Zola releases
+cannot read the templates).
 
 ```bash
 zola serve    # http://127.0.0.1:1111
